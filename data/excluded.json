@@ -11156,5 +11156,11 @@
   "detail": "18 min to Walmart, Jacksboro",
   "on": "2026-11-26",
   "town": "Jacksboro"
+ },
+ "rf87196669": {
+  "reason": "too far",
+  "detail": "28 min to Kroger, Alcoa",
+  "on": "2026-11-28",
+  "town": "Maryville"
  }
 }

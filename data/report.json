@@ -1,29 +1,59 @@
 {
- "generated": "2026-11-27T21:56:38+00:00",
- "date": "2026-11-27",
- "count": 419,
- "confirmed": 416,
- "new": [],
+ "generated": "2026-11-28T20:53:59+00:00",
+ "date": "2026-11-28",
+ "count": 418,
+ "confirmed": 415,
+ "new": [
+  {
+   "id": "rf87162911",
+   "acres": 0.1,
+   "price": 69900,
+   "ppa": 699000,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/705-Belle-St-37803/home/87162911"
+  }
+ ],
  "priceCuts": [
   {
-   "id": "rf64332929",
-   "from": 79900,
-   "to": 79400,
-   "delta": -500,
-   "acres": 0.73,
-   "town": "Kodak",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Kodak/Lot-16-Sunrise-Blvd-37764/home/64332929"
+   "id": "rf124723143",
+   "from": 239000,
+   "to": 229000,
+   "delta": -10000,
+   "acres": 10.94,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/E-Old-Andrew-Johnson-Hwy-37760/home/124723143"
   },
   {
-   "id": "rf174289545",
-   "from": 79900,
-   "to": 79400,
-   "delta": -500,
-   "acres": 0.8,
-   "town": "Kodak",
+   "id": "rf124700528",
+   "from": 62000,
+   "to": 56000,
+   "delta": -6000,
+   "acres": 1.27,
+   "town": "Strawberry Plains",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Strawberry-Plains/Aspen-Ln-37871/home/124700528"
+  },
+  {
+   "id": "rf203198370",
+   "from": 124900,
+   "to": 114900,
+   "delta": -10000,
+   "acres": 12.36,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/O-Battle-Rdg-37760/home/203198370"
+  },
+  {
+   "id": "rf205569694",
+   "from": 249900,
+   "to": 224900,
+   "delta": -25000,
+   "acres": 0.18,
+   "town": "Gatlinburg",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Kodak/Lot-15-Sunrise-Blvd-37764/home/174289545"
+   "url": "https://www.redfin.com/TN/Gatlinburg/229-Silverbell-Ln-37738/unit-3301/home/205569694"
   }
  ],
  "priceIncreases": [],
@@ -35,16 +65,35 @@
    "town": "Bean Station",
    "county": "Grainger",
    "url": "https://www.redfin.com/TN/Bean-Station/Crosby-Dr-37708/home/119072105",
+   "missCount": 2
+  },
+  {
+   "id": "rf205676554",
+   "acres": 1.33,
+   "price": 79990,
+   "town": "Seymour",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Seymour/Lot-2-E-Union-Valley-Rd-37865/home/205676554",
    "missCount": 1
   },
+  {
+   "id": "rf87185038",
+   "acres": 0.93,
+   "price": 99900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/Alnwick-Blvd-37801/home/87185038",
+   "missCount": 1
+  }
+ ],
+ "retired": [
   {
    "id": "rf203472641",
    "acres": 0.76,
    "price": 62000,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-2/home/203472641",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-2/home/203472641"
   },
   {
    "id": "rf203146151",
@@ -52,46 +101,22 @@
    "price": 62000,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf205386192",
-   "acres": 0.64,
-   "price": 33500,
-   "town": "Sweetwater",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/Merrywood-Ests-37874/unit-30/home/205386192"
-  },
-  {
-   "id": "rf207083138",
-   "acres": 1.0,
-   "price": 65000,
-   "town": "Mascot",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Mascot/McKinney-Rd-37806/unit-3/home/207083138"
-  },
-  {
-   "id": "rf62996562",
-   "acres": 0.52,
-   "price": 79900,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/1417-Joe-Hinton-Rd-37931/home/62996562"
-  },
-  {
-   "id": "rf163381573",
-   "acres": 0.44,
-   "price": 79900,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/1413-Joe-Hinton-Rd-37931/home/163381573"
+   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151"
   }
  ],
  "gone": [],
- "tooFar": [],
+ "tooFar": [
+  {
+   "id": "rf87196669",
+   "acres": 1.95,
+   "price": 69900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/711-Soft-Rush-Way-37803/home/87196669",
+   "drive": 51,
+   "shopMin": 28
+  }
+ ],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
