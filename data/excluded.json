@@ -11162,5 +11162,11 @@
   "detail": "28 min to Kroger, Alcoa",
   "on": "2026-11-28",
   "town": "Maryville"
+ },
+ "rf173759895": {
+  "reason": "too far",
+  "detail": "87 min to Knoxville",
+  "on": "2026-11-29",
+  "town": "Tellico Plains"
  }
 }

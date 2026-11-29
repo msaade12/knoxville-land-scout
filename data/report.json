@@ -1,71 +1,41 @@
 {
- "generated": "2026-11-28T20:53:59+00:00",
- "date": "2026-11-28",
+ "generated": "2026-11-29T21:16:33+00:00",
+ "date": "2026-11-29",
  "count": 418,
  "confirmed": 415,
  "new": [
   {
-   "id": "rf87162911",
-   "acres": 0.1,
+   "id": "rf202073870",
+   "acres": 2.92,
    "price": 69900,
-   "ppa": 699000,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/705-Belle-St-37803/home/87162911"
+   "ppa": 23938,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/4280-Boyds-Creek-Hwy-37876/unit-23/home/202073870"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf124723143",
-   "from": 239000,
-   "to": 229000,
+   "id": "rf62884964",
+   "from": 149900,
+   "to": 139900,
    "delta": -10000,
-   "acres": 10.94,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/E-Old-Andrew-Johnson-Hwy-37760/home/124723143"
-  },
-  {
-   "id": "rf124700528",
-   "from": 62000,
-   "to": 56000,
-   "delta": -6000,
-   "acres": 1.27,
-   "town": "Strawberry Plains",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Strawberry-Plains/Aspen-Ln-37871/home/124700528"
-  },
-  {
-   "id": "rf203198370",
-   "from": 124900,
-   "to": 114900,
-   "delta": -10000,
-   "acres": 12.36,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/O-Battle-Rdg-37760/home/203198370"
-  },
-  {
-   "id": "rf205569694",
-   "from": 249900,
-   "to": 224900,
-   "delta": -25000,
-   "acres": 0.18,
-   "town": "Gatlinburg",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Gatlinburg/229-Silverbell-Ln-37738/unit-3301/home/205569694"
+   "acres": 1.1,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/4801-Mint-Rd-37803/home/62884964"
   }
  ],
  "priceIncreases": [],
  "unconfirmed": [
   {
-   "id": "rf119072105",
-   "acres": 0.5,
-   "price": 28900,
-   "town": "Bean Station",
-   "county": "Grainger",
-   "url": "https://www.redfin.com/TN/Bean-Station/Crosby-Dr-37708/home/119072105",
-   "missCount": 2
+   "id": "cl09a90964b1",
+   "acres": 1.07,
+   "price": 5500,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.craigslist.org/view/d/rockwood-107-acre-lot-rockwood-roane/rtkff3NXqm7dSRXMfrBzRL",
+   "missCount": 1
   },
   {
    "id": "rf205676554",
@@ -74,7 +44,7 @@
    "town": "Seymour",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Seymour/Lot-2-E-Union-Valley-Rd-37865/home/205676554",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87185038",
@@ -83,38 +53,30 @@
    "town": "Maryville",
    "county": "Blount",
    "url": "https://www.redfin.com/TN/Maryville/Alnwick-Blvd-37801/home/87185038",
-   "missCount": 1
+   "missCount": 2
   }
  ],
  "retired": [
   {
-   "id": "rf203472641",
-   "acres": 0.76,
-   "price": 62000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-2/home/203472641"
-  },
-  {
-   "id": "rf203146151",
-   "acres": 0.76,
-   "price": 62000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151"
+   "id": "rf119072105",
+   "acres": 0.5,
+   "price": 28900,
+   "town": "Bean Station",
+   "county": "Grainger",
+   "url": "https://www.redfin.com/TN/Bean-Station/Crosby-Dr-37708/home/119072105"
   }
  ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf87196669",
-   "acres": 1.95,
-   "price": 69900,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/711-Soft-Rush-Way-37803/home/87196669",
-   "drive": 51,
-   "shopMin": 28
+   "id": "rf173759895",
+   "acres": 0.98,
+   "price": 32900,
+   "town": "Tellico Plains",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Tellico-Plains/135-Shields-Branch-Rd-37385/home/173759895",
+   "drive": 87,
+   "shopMin": 26
   }
  ],
  "tooSteep": [],
