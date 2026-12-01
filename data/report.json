@@ -1,50 +1,156 @@
 {
- "generated": "2026-11-29T21:16:33+00:00",
- "date": "2026-11-29",
- "count": 418,
- "confirmed": 415,
+ "generated": "2026-12-01T03:49:22+00:00",
+ "date": "2026-12-01",
+ "count": 421,
+ "confirmed": 418,
  "new": [
   {
-   "id": "rf202073870",
-   "acres": 2.92,
-   "price": 69900,
-   "ppa": 23938,
+   "id": "rf102118425",
+   "acres": 0.16,
+   "price": 25000,
+   "ppa": 156250,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/1530-Iowa-Ave-37921/home/102118425"
+  },
+  {
+   "id": "rf192692715",
+   "acres": 2.25,
+   "price": 139900,
+   "ppa": 62178,
+   "town": "Corryton",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Corryton/8012-Corryton-Rd-37721/home/192692715"
+  },
+  {
+   "id": "rf87157344",
+   "acres": 1.06,
+   "price": 35000,
+   "ppa": 33019,
+   "town": "Rockford",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Rockford/Williams-Hill-Dr-37853/home/87157344"
+  },
+  {
+   "id": "rf182527507",
+   "acres": 0.35,
+   "price": 40000,
+   "ppa": 114286,
    "town": "Sevierville",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/4280-Boyds-Creek-Hwy-37876/unit-23/home/202073870"
+   "url": "https://www.redfin.com/TN/Sevierville/Lot-152-Honeysuckle-Ln-37876/home/182527507"
+  },
+  {
+   "id": "rf102117022",
+   "acres": 0.52,
+   "price": 15000,
+   "ppa": 28846,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/119-Baker-Rd-37854/home/102117022"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf62884964",
-   "from": 149900,
-   "to": 139900,
+   "id": "rf163373229",
+   "from": 90000,
+   "to": 83000,
+   "delta": -7000,
+   "acres": 0.61,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Beaman-St-37914/home/163373229"
+  },
+  {
+   "id": "rf163606422",
+   "from": 45000,
+   "to": 43500,
+   "delta": -1500,
+   "acres": 0.16,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/827-Vermont-Ave-37921/home/163606422"
+  },
+  {
+   "id": "rf206132668",
+   "from": 239898,
+   "to": 239897,
+   "delta": -1,
+   "acres": 1.12,
+   "town": "Hardin Valley",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-2/home/206132668"
+  },
+  {
+   "id": "rf206132524",
+   "from": 239898,
+   "to": 239897,
+   "delta": -1,
+   "acres": 1.04,
+   "town": "Hardin Valley",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-1/home/206132524"
+  },
+  {
+   "id": "rf62899215",
+   "from": 109000,
+   "to": 99000,
    "delta": -10000,
-   "acres": 1.1,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/4801-Mint-Rd-37803/home/62884964"
+   "acres": 1.82,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/339-Riverview-Rd-37807/home/62899215"
   }
  ],
- "priceIncreases": [],
+ "priceIncreases": [
+  {
+   "id": "rf200797824",
+   "from": 69900,
+   "to": 79900,
+   "delta": 10000,
+   "acres": 5.5,
+   "town": "Ten Mile",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Ten-Mile/5-5-Acres-Pleasant-Hill-Rd-37880/unit-1/home/200797824"
+  }
+ ],
  "unconfirmed": [
   {
-   "id": "cl09a90964b1",
-   "acres": 1.07,
-   "price": 5500,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/rockwood-107-acre-lot-rockwood-roane/rtkff3NXqm7dSRXMfrBzRL",
+   "id": "rf87705466",
+   "acres": 5.06,
+   "price": 99900,
+   "town": "Clinton",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Clinton/Bunch-Ln-37716/home/87705466",
    "missCount": 1
   },
+  {
+   "id": "rf63025339",
+   "acres": 1.51,
+   "price": 74900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/1253-Chesty-Puller-Cir-37803/home/63025339",
+   "missCount": 1
+  },
+  {
+   "id": "rf87187803",
+   "acres": 0.19,
+   "price": 29900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/Bonnie-Brae-Dr-37801/home/87187803",
+   "missCount": 1
+  }
+ ],
+ "retired": [
   {
    "id": "rf205676554",
    "acres": 1.33,
    "price": 79990,
    "town": "Seymour",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Seymour/Lot-2-E-Union-Valley-Rd-37865/home/205676554",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Seymour/Lot-2-E-Union-Valley-Rd-37865/home/205676554"
   },
   {
    "id": "rf87185038",
@@ -52,31 +158,30 @@
    "price": 99900,
    "town": "Maryville",
    "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/Alnwick-Blvd-37801/home/87185038",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf119072105",
-   "acres": 0.5,
-   "price": 28900,
-   "town": "Bean Station",
-   "county": "Grainger",
-   "url": "https://www.redfin.com/TN/Bean-Station/Crosby-Dr-37708/home/119072105"
+   "url": "https://www.redfin.com/TN/Maryville/Alnwick-Blvd-37801/home/87185038"
   }
  ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf173759895",
-   "acres": 0.98,
-   "price": 32900,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/135-Shields-Branch-Rd-37385/home/173759895",
-   "drive": 87,
-   "shopMin": 26
+   "id": "rf197965257",
+   "acres": 21.86,
+   "price": 210000,
+   "town": "Lancing",
+   "county": "Morgan",
+   "url": "https://www.redfin.com/TN/Lancing/Landrum-Hill-Rd-37770/home/197965257",
+   "drive": 58,
+   "shopMin": 23
+  },
+  {
+   "id": "rf105454215",
+   "acres": 33.87,
+   "price": 199950,
+   "town": "Lancing",
+   "county": "Morgan",
+   "url": "https://www.redfin.com/TN/Lancing/Nashville-Hwy-37770/home/105454215",
+   "drive": 65,
+   "shopMin": 30
   }
  ],
  "tooSteep": [],
