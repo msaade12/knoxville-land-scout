@@ -11180,5 +11180,41 @@
   "detail": "65 min to Knoxville",
   "on": "2026-12-01",
   "town": "Lancing"
+ },
+ "rf87164439": {
+  "reason": "too far",
+  "detail": "61 min to Knoxville",
+  "on": "2026-12-02",
+  "town": "Townsend"
+ },
+ "rf103870551": {
+  "reason": "too far",
+  "detail": "30 min to Food City, Loudon",
+  "on": "2026-12-02",
+  "town": "Kingston"
+ },
+ "rf103861446": {
+  "reason": "too far",
+  "detail": "61 min to Knoxville",
+  "on": "2026-12-02",
+  "town": "Kingston"
+ },
+ "rf204421484": {
+  "reason": "too far",
+  "detail": "80 min to Knoxville",
+  "on": "2026-12-02",
+  "town": "Deer Lodge"
+ },
+ "rf207145879": {
+  "reason": "too far",
+  "detail": "82 min to Knoxville",
+  "on": "2026-12-02",
+  "town": "Deer Lodge"
+ },
+ "rf103001617": {
+  "reason": "too steep",
+  "slope": 20.2,
+  "on": "2026-12-02",
+  "town": "Maynardville"
  }
 }
