@@ -1,196 +1,61 @@
 {
- "generated": "2026-12-02T11:47:12+00:00",
- "date": "2026-12-02",
+ "generated": "2026-12-03T15:52:03+00:00",
+ "date": "2026-12-03",
  "count": 438,
- "confirmed": 409,
+ "confirmed": 408,
  "new": [
   {
-   "id": "rf205592492",
-   "acres": 0.18,
-   "price": 55000,
-   "ppa": 305556,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/2459-Adams-Ave-37917/home/205592492"
-  },
-  {
-   "id": "rf205592477",
-   "acres": 0.16,
-   "price": 45000,
-   "ppa": 281250,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/2455-Adams-Ave-37917/home/205592477"
-  },
-  {
-   "id": "rf205592512",
-   "acres": 0.2,
-   "price": 45000,
-   "ppa": 225000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/2463-Adams-Ave-37917/home/205592512"
-  },
-  {
-   "id": "rf205592449",
-   "acres": 0.18,
-   "price": 48000,
-   "ppa": 266667,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/2451-Adams-Ave-37917/home/205592449"
-  },
-  {
-   "id": "rf87558824",
-   "acres": 4.5,
+   "id": "rf163455851",
+   "acres": 0.17,
    "price": 35000,
-   "ppa": 7778,
-   "town": "Rocky Top",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Rocky-Top/Mountain-Side-Ln-37769/home/87558824"
+   "ppa": 205882,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Richmond-Ave-37921/home/163455851"
   },
   {
-   "id": "rf87566372",
-   "acres": 10.59,
-   "price": 199000,
-   "ppa": 18791,
-   "town": "Oak Ridge",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Oak-Ridge/Tuskegee-Dr-37830/home/87566372"
+   "id": "rf87189826",
+   "acres": 2.84,
+   "price": 197500,
+   "ppa": 69542,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/535-Peterson-Ln-37803/home/87189826"
   },
   {
-   "id": "rf87917816",
-   "acres": 7.69,
-   "price": 169900,
-   "ppa": 22094,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Hubbs-Grove-Rd-37807/home/87917816"
-  },
-  {
-   "id": "rf87918462",
-   "acres": 1.21,
-   "price": 249900,
-   "ppa": 206529,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Maynardville-Hwy-37807/home/87918462"
-  },
-  {
-   "id": "rf103001053",
-   "acres": 1.1,
-   "price": 188000,
-   "ppa": 170909,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Cove-Rd-37807/home/103001053"
-  },
-  {
-   "id": "rf103864842",
-   "acres": 0.34,
-   "price": 37500,
-   "ppa": 110294,
-   "town": "Harriman",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Harriman/Vann-Dr-37748/home/103864842"
-  },
-  {
-   "id": "rf62860807",
-   "acres": 5.4,
-   "price": 219900,
-   "ppa": 40722,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/Spring-City-Hwy-37854/home/62860807"
-  },
-  {
-   "id": "rf87524096",
-   "acres": 0.58,
-   "price": 20000,
-   "ppa": 34483,
-   "town": "Harriman",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Harriman/360-Circle-Dr-37748/home/87524096"
-  },
-  {
-   "id": "rf103871641",
-   "acres": 0.45,
-   "price": 15000,
-   "ppa": 33333,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/Balboa-Dr-37854/home/103871641"
-  },
-  {
-   "id": "rf62964145",
-   "acres": 0.68,
-   "price": 150000,
-   "ppa": 220588,
-   "town": "Harriman",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Harriman/104-Azalea-Cir-37748/home/62964145"
-  },
-  {
-   "id": "rf62967998",
-   "acres": 2.17,
-   "price": 126500,
-   "ppa": 58295,
-   "town": "Kingston",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Kingston/1811-James-Ferry-Rd-37763/home/62967998"
-  },
-  {
-   "id": "rf207199997",
-   "acres": 0.51,
-   "price": 24000,
-   "ppa": 47059,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/N-5th-St-37766/home/207199997"
-  },
-  {
-   "id": "rf207198253",
-   "acres": 0.14,
-   "price": 29900,
-   "ppa": 213571,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/N-27th-St-37766/home/207198253"
+   "id": "rf194508737",
+   "acres": 1.22,
+   "price": 125000,
+   "ppa": 102459,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-11-Gay-St-37725/home/194508737"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf207020376",
-   "from": 135000,
-   "to": 129000,
-   "delta": -6000,
-   "acres": 0.87,
-   "town": "Bean Station",
-   "county": "Grainger",
-   "url": "https://www.redfin.com/TN/Bean-Station/37-Logans-Blf-37708/home/207020376"
+   "id": "rf101642562",
+   "from": 125000,
+   "to": 124500,
+   "delta": -500,
+   "acres": 5.05,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/4907-Parva-Dr-37914/home/101642562"
   },
   {
-   "id": "rf87497248",
-   "from": 23850,
-   "to": 17700,
-   "delta": -6150,
-   "acres": 0.38,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/S-Sudenny-Ln-37766/home/87497248"
+   "id": "rf103863096",
+   "from": 219990,
+   "to": 219909,
+   "delta": -81,
+   "acres": 8.5,
+   "town": "Oliver Springs",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Oliver-Springs/779-Old-Harriman-Hwy-37840/home/103863096"
   }
  ],
  "priceIncreases": [],
  "unconfirmed": [
-  {
-   "id": "cl09a90964b1",
-   "acres": 1.07,
-   "price": 5500,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/rockwood-107-acre-lot-rockwood-roane/rtkff3NXqm7dSRXMfrBzRL",
-   "missCount": 1
-  },
   {
    "id": "cl1f992afea9",
    "acres": 10.7,
@@ -198,7 +63,7 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.craigslist.org/view/d/rockwood-107-acres-wooded-land-for-sale/kyCcuQmQFrAUeKkDGsZs9z",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87567218",
@@ -207,7 +72,7 @@
    "town": "Lake City",
    "county": "Campbell",
    "url": "https://www.redfin.com/TN/Lake-City/Mountain-Side-Ln-37769/home/87567218",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf163132096",
@@ -216,15 +81,6 @@
    "town": "Oak Ridge",
    "county": "Anderson",
    "url": "https://www.redfin.com/TN/Oak-Ridge/Tuskeegee-Dr-37830/home/163132096",
-   "missCount": 1
-  },
-  {
-   "id": "rf87705466",
-   "acres": 5.06,
-   "price": 99900,
-   "town": "Clinton",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Clinton/Bunch-Ln-37716/home/87705466",
    "missCount": 2
   },
   {
@@ -234,7 +90,7 @@
    "town": "Maynardville",
    "county": "Union",
    "url": "https://www.redfin.com/TN/Maynardville/Hubbs-Grove-Rd-37807/home/62972457",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf204477979",
@@ -243,7 +99,7 @@
    "town": "Sevierville",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Sevierville/Lot-3-Gnatty-Branch-Rd-37876/home/204477979",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf204478204",
@@ -252,7 +108,7 @@
    "town": "Sevierville",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Sevierville/Lot-4-Gnatty-Branch-Rd-37876/home/204478204",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87498741",
@@ -261,7 +117,7 @@
    "town": "Sweetwater",
    "county": "Monroe",
    "url": "https://www.redfin.com/TN/Sweetwater/Hidden-Brook-Dr-37874/home/87498741",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf62847979",
@@ -270,7 +126,7 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/139-Balboa-Dr-37854/home/62847979",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf204678783",
@@ -279,7 +135,7 @@
    "town": "Harriman",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Harriman/360-Circle-Dr-37748/home/204678783",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf103870456",
@@ -288,7 +144,7 @@
    "town": "Kingston",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Kingston/4th-St-37763/home/103870456",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf103379293",
@@ -297,15 +153,6 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/Spring-City-Hwy-37854/home/103379293",
-   "missCount": 1
-  },
-  {
-   "id": "rf63025339",
-   "acres": 1.51,
-   "price": 74900,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/1253-Chesty-Puller-Cir-37803/home/63025339",
    "missCount": 2
   },
   {
@@ -315,7 +162,7 @@
    "town": "Kingston",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Kingston/1811-James-Ferry-Rd-37763/home/201143978",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf103357559",
@@ -324,7 +171,7 @@
    "town": "Sweetwater",
    "county": "Monroe",
    "url": "https://www.redfin.com/TN/Sweetwater/Linwood-Dr-37874/home/103357559",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf200954345",
@@ -333,6 +180,24 @@
    "town": "Jefferson City",
    "county": "Jefferson",
    "url": "https://www.redfin.com/TN/Jefferson-City/Constitution-Dr-37760/unit-4/home/200954345",
+   "missCount": 2
+  },
+  {
+   "id": "rf63021210",
+   "acres": 0.79,
+   "price": 75000,
+   "town": "Norris",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Norris/Ridgeway-Ct-37828/home/63021210",
+   "missCount": 1
+  },
+  {
+   "id": "rf104554406",
+   "acres": 0.46,
+   "price": 45000,
+   "town": "Jacksboro",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/Jacksboro/Unknown-37757/home/104554406",
    "missCount": 1
   },
   {
@@ -342,6 +207,15 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/3901-Greenway-Dr-37918/home/62868120",
+   "missCount": 2
+  },
+  {
+   "id": "rf182527507",
+   "acres": 0.35,
+   "price": 40000,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/Lot-152-Honeysuckle-Ln-37876/home/182527507",
    "missCount": 1
   },
   {
@@ -351,16 +225,16 @@
    "town": "Luttrell",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Luttrell/10728-Mountain-Rd-37779/home/87458444",
-   "missCount": 1
+   "missCount": 2
   },
   {
-   "id": "rf87187803",
-   "acres": 0.19,
-   "price": 29900,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/Bonnie-Brae-Dr-37801/home/87187803",
-   "missCount": 2
+   "id": "rf163179976",
+   "acres": 0.5,
+   "price": 99900,
+   "town": "New Market",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/New-Market/1739-Westward-Rd-37820/home/163179976",
+   "missCount": 1
   },
   {
    "id": "rf87920231",
@@ -369,7 +243,7 @@
    "town": "Maynardville",
    "county": "Union",
    "url": "https://www.redfin.com/TN/Maynardville/Maynardville-Hwy-37807/home/87920231",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf163542085",
@@ -378,7 +252,7 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/Dutchtown-Rd-37923/home/163542085",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf111137691",
@@ -387,7 +261,7 @@
    "town": "Gatlinburg",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Gatlinburg/Ownby-Cir-37738/home/111137691",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf104020079",
@@ -396,7 +270,7 @@
    "town": "Harriman",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Harriman/104-Azalea-Cir-37748/home/104020079",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf63023792",
@@ -405,7 +279,7 @@
    "town": "Oak Ridge",
    "county": "Anderson",
    "url": "https://www.redfin.com/TN/Oak-Ridge/205-N-Taube-Ln-37830/home/63023792",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87175901",
@@ -414,7 +288,7 @@
    "town": "Louisville",
    "county": "Blount",
    "url": "https://www.redfin.com/TN/Louisville/1541-Chandler-Station-Rd-37777/home/87175901",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87138740",
@@ -423,7 +297,7 @@
    "town": "Loudon",
    "county": "Loudon",
    "url": "https://www.redfin.com/TN/Loudon/568-Hawks-Bnd-37774/home/87138740",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87138749",
@@ -432,7 +306,7 @@
    "town": "Loudon",
    "county": "Loudon",
    "url": "https://www.redfin.com/TN/Loudon/1097-Black-Cove-Ln-37774/home/87138749",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf62964596",
@@ -441,74 +315,58 @@
    "town": "Loudon",
    "county": "Loudon",
    "url": "https://www.redfin.com/TN/Loudon/1031-Black-Cove-Ln-37774/home/62964596",
+   "missCount": 2
+  },
+  {
+   "id": "rf87162911",
+   "acres": 0.1,
+   "price": 69900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/705-Belle-St-37803/home/87162911",
    "missCount": 1
   }
  ],
- "retired": [],
+ "retired": [
+  {
+   "id": "rf87705466",
+   "acres": 5.06,
+   "price": 99900,
+   "town": "Clinton",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Clinton/Bunch-Ln-37716/home/87705466"
+  },
+  {
+   "id": "rf63025339",
+   "acres": 1.51,
+   "price": 74900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/1253-Chesty-Puller-Cir-37803/home/63025339"
+  },
+  {
+   "id": "rf87187803",
+   "acres": 0.19,
+   "price": 29900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/Bonnie-Brae-Dr-37801/home/87187803"
+  }
+ ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf87164439",
-   "acres": 5.0,
-   "price": 195000,
-   "town": "Townsend",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Townsend/Carrs-Creek-Rd-37882/home/87164439",
-   "drive": 61,
-   "shopMin": 46
-  },
-  {
-   "id": "rf103870551",
-   "acres": 1.01,
-   "price": 38000,
-   "town": "Kingston",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Kingston/Fourth-St-37763/home/103870551",
-   "drive": 60,
-   "shopMin": 30
-  },
-  {
-   "id": "rf103861446",
-   "acres": 2.04,
-   "price": 130000,
-   "town": "Kingston",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Kingston/Melea-Ln-37763/home/103861446",
-   "drive": 61,
-   "shopMin": 31
-  },
-  {
-   "id": "rf204421484",
-   "acres": 14.59,
-   "price": 220000,
-   "town": "Deer Lodge",
-   "county": "Morgan",
-   "url": "https://www.redfin.com/TN/Deer-Lodge/Twin-Bridge-Rd-37726/home/204421484",
-   "drive": 80,
-   "shopMin": 44
-  },
-  {
-   "id": "rf207145879",
-   "acres": 12.5,
-   "price": 139900,
-   "town": "Deer Lodge",
-   "county": "Morgan",
-   "url": "https://www.redfin.com/TN/Deer-Lodge/Nashville-Ave-37726/home/207145879",
-   "drive": 82,
-   "shopMin": 46
+   "id": "rf111252615",
+   "acres": 0.55,
+   "price": 49900,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/Burchfiel-Way-37876/home/111252615",
+   "drive": 55,
+   "shopMin": 26
   }
  ],
- "tooSteep": [
-  {
-   "id": "rf103001617",
-   "acres": 0.68,
-   "price": 250000,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Jessee-Rd-37807/home/103001617",
-   "slope": 20.2
-  }
- ],
+ "tooSteep": [],
  "rejected": [],
  "baseline": false
 }

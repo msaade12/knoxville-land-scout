@@ -11216,5 +11216,11 @@
   "slope": 20.2,
   "on": "2026-12-02",
   "town": "Maynardville"
+ },
+ "rf111252615": {
+  "reason": "too far",
+  "detail": "26 min to Aldi, Sevierville",
+  "on": "2026-12-03",
+  "town": "Sevierville"
  }
 }
