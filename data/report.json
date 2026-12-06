@@ -1,97 +1,38 @@
 {
- "generated": "2026-12-05T21:16:39+00:00",
- "date": "2026-12-05",
- "count": 417,
- "confirmed": 412,
- "new": [
-  {
-   "id": "rf207257981",
-   "acres": 1.38,
-   "price": 65000,
-   "ppa": 47101,
-   "town": "Mascot",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Mascot/3780-Strong-Rd-37806/home/207257981"
-  },
-  {
-   "id": "rf87486218",
-   "acres": 4.45,
-   "price": 55000,
-   "ppa": 12360,
-   "town": "Mascot",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Mascot/3824-Strong-Rd-37806/home/87486218"
-  },
-  {
-   "id": "rf207257932",
-   "acres": 0.82,
-   "price": 139900,
-   "ppa": 170610,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Lot-3A-Ridge-Rd-37862/home/207257932"
-  },
-  {
-   "id": "rf202538675",
-   "acres": 0.6,
-   "price": 179900,
-   "ppa": 299833,
-   "town": "Pigeon Forge",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Pigeon-Forge/201-Cherry-Laurel-Dr-37863/unit-201/home/202538675"
-  }
- ],
- "priceCuts": [
-  {
-   "id": "rf103354988",
-   "from": 149900,
-   "to": 145900,
-   "delta": -4000,
-   "acres": 5.25,
-   "town": "Sweetwater",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/145-Walden-Grove-Rd-37874/home/103354988"
-  }
- ],
- "priceIncreases": [
-  {
-   "id": "rf186509091",
-   "from": 104900,
-   "to": 154900,
-   "delta": 50000,
-   "acres": 0.55,
-   "town": "Bean Station",
-   "county": "Grainger",
-   "url": "https://www.redfin.com/TN/Bean-Station/39-Logans-Blf-37708/home/186509091"
-  }
- ],
+ "generated": "2026-12-06T21:15:11+00:00",
+ "date": "2026-12-06",
+ "count": 413,
+ "confirmed": 409,
+ "new": [],
+ "priceCuts": [],
+ "priceIncreases": [],
  "unconfirmed": [
   {
-   "id": "cl09a90964b1",
-   "acres": 1.07,
-   "price": 5500,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/rockwood-107-acre-lot-rockwood-roane/rtkff3NXqm7dSRXMfrBzRL",
-   "missCount": 2
+   "id": "rf199612920",
+   "acres": 0.49,
+   "price": 9900,
+   "town": "Lafollette",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/LaFollette/Lot-476-The-Villages-II-37766/home/199612920",
+   "missCount": 1
   },
   {
-   "id": "rf163605119",
-   "acres": 2.94,
-   "price": 100000,
+   "id": "rf111304316",
+   "acres": 0.77,
+   "price": 62000,
+   "town": "Seymour",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Seymour/Bobbie-Jean-Ln-37865/home/111304316",
+   "missCount": 1
+  },
+  {
+   "id": "rf189943876",
+   "acres": 0.38,
+   "price": 79900,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Wilson-Rd-37912/home/163605119",
-   "missCount": 2
-  },
-  {
-   "id": "rf124435064",
-   "acres": 1.2,
-   "price": 79900,
-   "town": "White Pine",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/White-Pine/1222-Bolling-St-37890/home/124435064",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Knoxville/704-Hamid-Pl-37920/home/189943876",
+   "missCount": 1
   },
   {
    "id": "rf62989544",
@@ -100,7 +41,33 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/1233-Ohio-Ave-37921/home/62989544",
-   "missCount": 1
+   "missCount": 2
+  }
+ ],
+ "retired": [
+  {
+   "id": "cl09a90964b1",
+   "acres": 1.07,
+   "price": 5500,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.craigslist.org/view/d/rockwood-107-acre-lot-rockwood-roane/rtkff3NXqm7dSRXMfrBzRL"
+  },
+  {
+   "id": "rf163605119",
+   "acres": 2.94,
+   "price": 100000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Wilson-Rd-37912/home/163605119"
+  },
+  {
+   "id": "rf124435064",
+   "acres": 1.2,
+   "price": 79900,
+   "town": "White Pine",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/White-Pine/1222-Bolling-St-37890/home/124435064"
   },
   {
    "id": "cld573ab2d52",
@@ -108,50 +75,7 @@
    "price": 195000,
    "town": "Sevierville",
    "county": "Sevier",
-   "url": "https://www.craigslist.org/view/d/sevierville-land-05-acres-bird-nest-way/rg-FHhfk8RG9wIizYXH8hg",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf63021210",
-   "acres": 0.79,
-   "price": 75000,
-   "town": "Norris",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Norris/Ridgeway-Ct-37828/home/63021210"
-  },
-  {
-   "id": "rf104554406",
-   "acres": 0.46,
-   "price": 45000,
-   "town": "Jacksboro",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/Jacksboro/Unknown-37757/home/104554406"
-  },
-  {
-   "id": "rf182527507",
-   "acres": 0.35,
-   "price": 40000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Lot-152-Honeysuckle-Ln-37876/home/182527507"
-  },
-  {
-   "id": "rf163179976",
-   "acres": 0.5,
-   "price": 99900,
-   "town": "New Market",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/New-Market/1739-Westward-Rd-37820/home/163179976"
-  },
-  {
-   "id": "rf87162911",
-   "acres": 0.1,
-   "price": 69900,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/705-Belle-St-37803/home/87162911"
+   "url": "https://www.craigslist.org/view/d/sevierville-land-05-acres-bird-nest-way/rg-FHhfk8RG9wIizYXH8hg"
   }
  ],
  "gone": [],
