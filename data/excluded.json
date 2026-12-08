@@ -11240,5 +11240,11 @@
   "detail": "61 min to Knoxville",
   "on": "2026-12-04",
   "town": "Madisonville"
+ },
+ "cladec2833a7": {
+  "reason": "too far",
+  "detail": "18 min to Walmart, Clinton",
+  "on": "2026-12-08",
+  "town": "Heiskell"
  }
 }

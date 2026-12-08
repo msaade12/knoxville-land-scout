@@ -1,10 +1,31 @@
 {
- "generated": "2026-12-06T21:15:11+00:00",
- "date": "2026-12-06",
+ "generated": "2026-12-08T02:57:14+00:00",
+ "date": "2026-12-08",
  "count": 413,
- "confirmed": 409,
- "new": [],
- "priceCuts": [],
+ "confirmed": 406,
+ "new": [
+  {
+   "id": "rf63025499",
+   "acres": 0.46,
+   "price": 30000,
+   "ppa": 65217,
+   "town": "Friendsville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Friendsville/Main-Ave-37737/home/63025499"
+  }
+ ],
+ "priceCuts": [
+  {
+   "id": "rf206866405",
+   "from": 129900,
+   "to": 124900,
+   "delta": -5000,
+   "acres": 0.94,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/lot-2-Mint-Rd-37803/home/206866405"
+  }
+ ],
  "priceIncreases": [],
  "unconfirmed": [
   {
@@ -14,6 +35,24 @@
    "town": "Lafollette",
    "county": "Campbell",
    "url": "https://www.redfin.com/TN/LaFollette/Lot-476-The-Villages-II-37766/home/199612920",
+   "missCount": 2
+  },
+  {
+   "id": "rf62969908",
+   "acres": 1.92,
+   "price": 49900,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/6402-Spring-View-Ln-37918/home/62969908",
+   "missCount": 1
+  },
+  {
+   "id": "rf62899215",
+   "acres": 1.82,
+   "price": 99000,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/339-Riverview-Rd-37807/home/62899215",
    "missCount": 1
   },
   {
@@ -23,6 +62,15 @@
    "town": "Seymour",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Seymour/Bobbie-Jean-Ln-37865/home/111304316",
+   "missCount": 2
+  },
+  {
+   "id": "rf206898209",
+   "acres": 0.41,
+   "price": 57500,
+   "town": "Lenoir City",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Lenoir-City/Davis-Dr-37772/home/206898209",
    "missCount": 1
   },
   {
@@ -32,54 +80,41 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/704-Hamid-Pl-37920/home/189943876",
-   "missCount": 1
+   "missCount": 2
   },
+  {
+   "id": "rf163527612",
+   "acres": 0.12,
+   "price": 59900,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Oswald-St-37917/home/163527612",
+   "missCount": 1
+  }
+ ],
+ "retired": [
   {
    "id": "rf62989544",
    "acres": 0.16,
    "price": 35000,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/1233-Ohio-Ave-37921/home/62989544",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "cl09a90964b1",
-   "acres": 1.07,
-   "price": 5500,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/rockwood-107-acre-lot-rockwood-roane/rtkff3NXqm7dSRXMfrBzRL"
-  },
-  {
-   "id": "rf163605119",
-   "acres": 2.94,
-   "price": 100000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Wilson-Rd-37912/home/163605119"
-  },
-  {
-   "id": "rf124435064",
-   "acres": 1.2,
-   "price": 79900,
-   "town": "White Pine",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/White-Pine/1222-Bolling-St-37890/home/124435064"
-  },
-  {
-   "id": "cld573ab2d52",
-   "acres": 0.5,
-   "price": 195000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.craigslist.org/view/d/sevierville-land-05-acres-bird-nest-way/rg-FHhfk8RG9wIizYXH8hg"
+   "url": "https://www.redfin.com/TN/Knoxville/1233-Ohio-Ave-37921/home/62989544"
   }
  ],
  "gone": [],
- "tooFar": [],
+ "tooFar": [
+  {
+   "id": "cladec2833a7",
+   "acres": 11.43,
+   "price": 245000,
+   "town": "Heiskell",
+   "county": "Anderson",
+   "url": "https://www.craigslist.org/view/d/heiskell-land-1143-acres-rosenbalm-rd/Rq_7gWDy8RGr_5JaFdrKgw",
+   "drive": 31,
+   "shopMin": 18
+  }
+ ],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
