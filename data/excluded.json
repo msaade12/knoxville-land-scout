@@ -11246,5 +11246,89 @@
   "detail": "18 min to Walmart, Clinton",
   "on": "2026-12-08",
   "town": "Heiskell"
+ },
+ "rf87171335": {
+  "reason": "too far",
+  "detail": "29 min to Kroger, Alcoa",
+  "on": "2026-12-09",
+  "town": "Louisville"
+ },
+ "rf87171780": {
+  "reason": "too far",
+  "detail": "25 min to Food City, Maryville",
+  "on": "2026-12-09",
+  "town": "Townsend"
+ },
+ "rf87168325": {
+  "reason": "too far",
+  "detail": "29 min to Food City, Maryville",
+  "on": "2026-12-09",
+  "town": "Tallassee"
+ },
+ "rf87172437": {
+  "reason": "too far",
+  "detail": "17 min to Food City, Maryville",
+  "on": "2026-12-09",
+  "town": "Walland"
+ },
+ "rf87163375": {
+  "reason": "too far",
+  "detail": "17 min to Food City, Maryville",
+  "on": "2026-12-09",
+  "town": "Walland"
+ },
+ "rf207234597": {
+  "reason": "too far",
+  "detail": "62 min to Knoxville",
+  "on": "2026-12-09",
+  "town": "Maynardville"
+ },
+ "rf111301669": {
+  "reason": "too far",
+  "detail": "62 min to Knoxville",
+  "on": "2026-12-09",
+  "town": "Sevierville"
+ },
+ "rf111322823": {
+  "reason": "too far",
+  "detail": "66 min to Knoxville",
+  "on": "2026-12-09",
+  "town": "Cosby"
+ },
+ "rf111123456": {
+  "reason": "too far",
+  "detail": "22 min to Publix, Pigeon Forge",
+  "on": "2026-12-09",
+  "town": "Sevierville"
+ },
+ "rf111142220": {
+  "reason": "too far",
+  "detail": "22 min to Walmart, Newport",
+  "on": "2026-12-09",
+  "town": "Cosby"
+ },
+ "rf111299817": {
+  "reason": "too far",
+  "detail": "26 min to Aldi, Sevierville",
+  "on": "2026-12-09",
+  "town": "Sevierville"
+ },
+ "rf87503995": {
+  "reason": "too far",
+  "detail": "94 min to Knoxville",
+  "on": "2026-12-09",
+  "town": "Tellico Plains"
+ },
+ "rf190485824": {
+  "reason": "too far",
+  "detail": "94 min to Knoxville",
+  "on": "2026-12-09",
+  "town": "Tellico Plains"
+ },
+ "rf197964965": {
+  "reason": "too far",
+  "detail": "104 min to Knoxville",
+  "on": "2026-12-09",
+  "town": "Sunbright"
  }
 }
