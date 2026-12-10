@@ -1,83 +1,29 @@
 {
- "generated": "2026-12-09T00:05:19+00:00",
- "date": "2026-12-09",
- "count": 417,
- "confirmed": 408,
+ "generated": "2026-12-10T04:05:46+00:00",
+ "date": "2026-12-10",
+ "count": 414,
+ "confirmed": 407,
  "new": [
   {
-   "id": "rf62978374",
-   "acres": 0.74,
-   "price": 38500,
-   "ppa": 52027,
-   "town": "Seymour",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Seymour/Mountain-Grove-Ln-37865/home/62978374"
-  },
-  {
-   "id": "rf62846841",
-   "acres": 1.6,
-   "price": 85000,
-   "ppa": 53125,
-   "town": "Sweetwater",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/Oakland-Rd-37874/home/62846841"
-  },
-  {
-   "id": "rf111239201",
-   "acres": 0.31,
-   "price": 50000,
-   "ppa": 161290,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Love-Rd-37862/home/111239201"
-  },
-  {
-   "id": "rf111414884",
-   "acres": 0.46,
-   "price": 125000,
-   "ppa": 271739,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Walker-Trl-37876/home/111414884"
-  },
-  {
-   "id": "rf111312822",
-   "acres": 6.3,
-   "price": 145000,
-   "ppa": 23016,
-   "town": "Seymour",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Seymour/Cunningham-Rd-37865/home/111312822"
-  },
-  {
-   "id": "rf111376333",
-   "acres": 0.68,
-   "price": 204000,
-   "ppa": 300000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Rock-Ct-37876/home/111376333"
-  },
-  {
-   "id": "rf111304386",
-   "acres": 1.39,
-   "price": 45000,
-   "ppa": 32374,
-   "town": "Kodak",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Kodak/Catherine-Crisp-Dr-37764/home/111304386"
+   "id": "rf163393665",
+   "acres": 11.11,
+   "price": 180000,
+   "ppa": 16202,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/849-Bays-Mountain-Rd-37920/home/163393665"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf111234582",
-   "from": 129000,
-   "to": 120000,
-   "delta": -9000,
-   "acres": 4.41,
-   "town": "Seymour",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Seymour/Community-Park-Rd-37865/home/111234582"
+   "id": "rf63022666",
+   "from": 182000,
+   "to": 181900,
+   "delta": -100,
+   "acres": 9.4,
+   "town": "Luttrell",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Luttrell/Keystown-Rd-37779/home/63022666"
   }
  ],
  "priceIncreases": [],
@@ -89,15 +35,6 @@
    "town": "Seymour",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Seymour/N-Cunningham-Rd-37865/home/111239446",
-   "missCount": 1
-  },
-  {
-   "id": "rf62969908",
-   "acres": 1.92,
-   "price": 49900,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/6402-Spring-View-Ln-37918/home/62969908",
    "missCount": 2
   },
   {
@@ -107,7 +44,7 @@
    "town": "Seymour",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Seymour/Mountain-Grove-Ln-37865/home/111164649",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87497821",
@@ -116,25 +53,25 @@
    "town": "Sweetwater",
    "county": "Monroe",
    "url": "https://www.redfin.com/TN/Sweetwater/Oakland-Rd-37874/home/87497821",
+   "missCount": 2
+  },
+  {
+   "id": "rf62884964",
+   "acres": 1.1,
+   "price": 139900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/4801-Mint-Rd-37803/home/62884964",
    "missCount": 1
   },
   {
-   "id": "rf62899215",
-   "acres": 1.82,
-   "price": 99000,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/339-Riverview-Rd-37807/home/62899215",
-   "missCount": 2
-  },
-  {
-   "id": "rf206898209",
-   "acres": 0.41,
-   "price": 57500,
-   "town": "Lenoir City",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Lenoir-City/Davis-Dr-37772/home/206898209",
-   "missCount": 2
+   "id": "rf206866405",
+   "acres": 0.94,
+   "price": 124900,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/lot-2-Mint-Rd-37803/home/206866405",
+   "missCount": 1
   },
   {
    "id": "rf63120238",
@@ -143,7 +80,7 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/6024-Tennyson-Dr-37909/home/63120238",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf87921961",
@@ -152,7 +89,33 @@
    "town": "Maynardville",
    "county": "Union",
    "url": "https://www.redfin.com/TN/Maynardville/Glen-Rd-37807/home/87921961",
-   "missCount": 1
+   "missCount": 2
+  }
+ ],
+ "retired": [
+  {
+   "id": "rf62969908",
+   "acres": 1.92,
+   "price": 49900,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/6402-Spring-View-Ln-37918/home/62969908"
+  },
+  {
+   "id": "rf62899215",
+   "acres": 1.82,
+   "price": 99000,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/339-Riverview-Rd-37807/home/62899215"
+  },
+  {
+   "id": "rf206898209",
+   "acres": 0.41,
+   "price": 57500,
+   "town": "Lenoir City",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Lenoir-City/Davis-Dr-37772/home/206898209"
   },
   {
    "id": "rf163527612",
@@ -160,177 +123,40 @@
    "price": 59900,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Oswald-St-37917/home/163527612",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf199612920",
-   "acres": 0.49,
-   "price": 9900,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/Lot-476-The-Villages-II-37766/home/199612920"
-  },
-  {
-   "id": "rf111304316",
-   "acres": 0.77,
-   "price": 62000,
-   "town": "Seymour",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Seymour/Bobbie-Jean-Ln-37865/home/111304316"
-  },
-  {
-   "id": "rf189943876",
-   "acres": 0.38,
-   "price": 79900,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/704-Hamid-Pl-37920/home/189943876"
+   "url": "https://www.redfin.com/TN/Knoxville/Oswald-St-37917/home/163527612"
   }
  ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf87171335",
-   "acres": 0.81,
-   "price": 75000,
-   "town": "Louisville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Louisville/4125-Gravelly-Hills-Rd-37777/home/87171335",
-   "drive": 46,
-   "shopMin": 29
-  },
-  {
-   "id": "rf87171780",
-   "acres": 2.25,
-   "price": 199900,
-   "town": "Townsend",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Townsend/523-Rudd-Hollow-Rd-37882/home/87171780",
-   "drive": 50,
-   "shopMin": 25
-  },
-  {
-   "id": "rf87168325",
-   "acres": 0.38,
-   "price": 35000,
-   "town": "Tallassee",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Tallassee/Peterson-Rd-37878/home/87168325",
-   "drive": 52,
-   "shopMin": 29
-  },
-  {
-   "id": "rf87172437",
-   "acres": 0.99,
-   "price": 114900,
-   "town": "Walland",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Walland/Millers-Cove-Rd-37886/home/87172437",
-   "drive": 42,
-   "shopMin": 17
-  },
-  {
-   "id": "rf87163375",
-   "acres": 1.0,
-   "price": 27500,
-   "town": "Walland",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Walland/Millers-Cove-Rd-37886/home/87163375",
-   "drive": 41,
-   "shopMin": 17
-  },
-  {
-   "id": "rf207234597",
-   "acres": 5.02,
-   "price": 250000,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Unknown/River-Ridge-Rd-Unknown/home/207234597",
-   "drive": 62,
-   "shopMin": 28
-  },
-  {
-   "id": "rf111301669",
-   "acres": 0.42,
-   "price": 12000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Maple-Ln-37876/home/111301669",
-   "drive": 62,
-   "shopMin": 25
-  },
-  {
-   "id": "rf111322823",
-   "acres": 2.46,
-   "price": 109900,
-   "town": "Cosby",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Cosby/Old-Smoky-High-Top-Rd-37722/home/111322823",
-   "drive": 66,
-   "shopMin": 18
-  },
-  {
-   "id": "rf111123456",
-   "acres": 1.05,
-   "price": 125000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Misty-Shadows-Dr-37862/home/111123456",
-   "drive": 58,
-   "shopMin": 22
-  },
-  {
-   "id": "rf111142220",
-   "acres": 4.76,
-   "price": 70000,
-   "town": "Cosby",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Cosby/Yellow-Breeches-Rd-37722/home/111142220",
-   "drive": 59,
-   "shopMin": 22
-  },
-  {
-   "id": "rf111299817",
+   "id": "rf202386311",
    "acres": 0.55,
    "price": 49900,
    "town": "Sevierville",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Burchfiel-Way-37876/home/111299817",
+   "url": "https://www.redfin.com/TN/Sevierville/Lot-7-Burchfiel-Way-37876/home/202386311",
    "drive": 55,
-   "shopMin": 26
+   "shopMin": 25
   },
   {
-   "id": "rf87503995",
-   "acres": 6.0,
-   "price": 45000,
+   "id": "rf207295985",
+   "acres": 6.93,
+   "price": 99000,
    "town": "Tellico Plains",
    "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/Black-Mountain-Rd-37385/home/87503995",
-   "drive": 94,
-   "shopMin": 39
+   "url": "https://www.redfin.com/TN/Tellico-Plains/1031-Steer-Creek-Rd-37385/home/207295985",
+   "drive": 85,
+   "shopMin": 24
   },
   {
-   "id": "rf190485824",
-   "acres": 6.0,
-   "price": 45000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/Lot-5-Black-Mountain-Rd-37385/home/190485824",
-   "drive": 94,
-   "shopMin": 39
-  },
-  {
-   "id": "rf197964965",
-   "acres": 48.0,
-   "price": 245000,
+   "id": "rf62848370",
+   "acres": 10.88,
+   "price": 136000,
    "town": "Sunbright",
    "county": "Morgan",
-   "url": "https://www.redfin.com/TN/Sunbright/Hannah-Davidson-Rd-37872/home/197964965",
-   "drive": 104,
-   "shopMin": 38
+   "url": "https://www.redfin.com/TN/Sunbright/Burrville-Rd-37872/home/62848370",
+   "drive": 91,
+   "shopMin": 36
   }
  ],
  "tooSteep": [],

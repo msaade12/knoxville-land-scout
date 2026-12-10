@@ -11330,5 +11330,23 @@
   "detail": "104 min to Knoxville",
   "on": "2026-12-09",
   "town": "Sunbright"
+ },
+ "rf202386311": {
+  "reason": "too far",
+  "detail": "25 min to Aldi, Sevierville",
+  "on": "2026-12-10",
+  "town": "Sevierville"
+ },
+ "rf207295985": {
+  "reason": "too far",
+  "detail": "85 min to Knoxville",
+  "on": "2026-12-10",
+  "town": "Tellico Plains"
+ },
+ "rf62848370": {
+  "reason": "too far",
+  "detail": "91 min to Knoxville",
+  "on": "2026-12-10",
+  "town": "Sunbright"
  }
 }
