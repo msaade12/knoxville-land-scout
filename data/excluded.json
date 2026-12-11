@@ -11348,5 +11348,17 @@
   "detail": "91 min to Knoxville",
   "on": "2026-12-10",
   "town": "Sunbright"
+ },
+ "rf207305693": {
+  "reason": "too far",
+  "detail": "65 min to Knoxville",
+  "on": "2026-12-11",
+  "town": "Thorn Hill"
+ },
+ "rf207310974": {
+  "reason": "too far",
+  "detail": "75 min to Knoxville",
+  "on": "2026-12-11",
+  "town": "Deer Lodge"
  }
 }
