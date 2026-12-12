@@ -11360,5 +11360,23 @@
   "detail": "75 min to Knoxville",
   "on": "2026-12-11",
   "town": "Deer Lodge"
+ },
+ "rf124571926": {
+  "reason": "too far",
+  "detail": "21 min to Food City, Newport",
+  "on": "2026-12-12",
+  "town": "Dandridge"
+ },
+ "rf87502550": {
+  "reason": "too far",
+  "detail": "17 min to Ingles, Sweetwater",
+  "on": "2026-12-12",
+  "town": "Sweetwater"
+ },
+ "rf207323638": {
+  "reason": "too far",
+  "detail": "101 min to Knoxville",
+  "on": "2026-12-12",
+  "town": "Sunbright"
  }
 }
