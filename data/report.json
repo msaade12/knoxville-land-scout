@@ -1,84 +1,120 @@
 {
- "generated": "2026-12-13T05:12:19+00:00",
- "date": "2026-12-13",
- "count": 413,
- "confirmed": 405,
+ "generated": "2026-12-14T04:24:58+00:00",
+ "date": "2026-12-14",
+ "count": 410,
+ "confirmed": 400,
  "new": [
   {
-   "id": "rf207335871",
-   "acres": 0.42,
-   "price": 44999,
-   "ppa": 107140,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/N-Creek-Side-Ln-37876/home/207335871"
+   "id": "rf163443124",
+   "acres": 0.15,
+   "price": 50000,
+   "ppa": 333333,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Murphy-Ave-37921/home/163443124"
   },
   {
-   "id": "cl7db543b26d",
-   "acres": 6.0,
-   "price": 180000,
-   "ppa": 30000,
-   "town": "Seymour",
-   "county": "Sevier",
-   "url": "https://www.craigslist.org/view/d/seymour-acres-unrestricted-sevier-county/tahYfnvK9egCdVKrWXm2Vm"
+   "id": "rf163577764",
+   "acres": 0.16,
+   "price": 50000,
+   "ppa": 312500,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Murphy-Ave-37921/home/163577764"
+  },
+  {
+   "id": "rf163443125",
+   "acres": 0.12,
+   "price": 50000,
+   "ppa": 416667,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Murphy-Ave-37921/home/163443125"
+  },
+  {
+   "id": "rf103002969",
+   "acres": 0.98,
+   "price": 50000,
+   "ppa": 51020,
+   "town": "Luttrell",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Luttrell/137-S-Ridge-View-Rd-37779/home/103002969"
   }
  ],
  "priceCuts": [],
  "priceIncreases": [],
  "unconfirmed": [
   {
-   "id": "rf63025499",
-   "acres": 0.46,
-   "price": 30000,
-   "town": "Friendsville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Friendsville/Main-Ave-37737/home/63025499",
-   "missCount": 2
+   "id": "rf190544580",
+   "acres": 10.72,
+   "price": 199900,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/2534-Muddy-Hollow-Rd-37725/home/190544580",
+   "missCount": 1
   },
   {
-   "id": "rf204541178",
-   "acres": 0.45,
-   "price": 34900,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4636-Westover-Ter-37914/home/204541178",
-   "missCount": 2
+   "id": "rf206672066",
+   "acres": 1.2,
+   "price": 89900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R3-Crooke-Rd-37760/home/206672066",
+   "missCount": 1
   },
   {
-   "id": "rf207306719",
-   "acres": 0.55,
-   "price": 45000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22801/home/207306719",
-   "missCount": 2
+   "id": "rf206672323",
+   "acres": 1.11,
+   "price": 89900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R2-Crooke-Rd-37760/home/206672323",
+   "missCount": 1
   },
   {
-   "id": "rf102116620",
-   "acres": 0.64,
-   "price": 60000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/422-Kendall-Rd-37919/home/102116620",
-   "missCount": 2
+   "id": "cl503d127b06",
+   "acres": 1.41,
+   "price": 129999,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.craigslist.org/view/d/loudon-land-141-acres-wood-duck-ln/mqtMhNfS8RG3gMYqZ9TcFg",
+   "missCount": 1
   },
   {
-   "id": "rf207311040",
-   "acres": 0.38,
-   "price": 45000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22802/home/207311040",
-   "missCount": 2
+   "id": "rf206978975",
+   "acres": 0.76,
+   "price": 99900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R-76-acre/home/206978975",
+   "missCount": 1
   },
   {
-   "id": "rf206643802",
-   "acres": 0.46,
-   "price": 60000,
-   "town": "Pigeon Forge",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Pigeon-Forge/River-Bank-Rd-37863/unit-27/home/206643802",
-   "missCount": 2
+   "id": "rf206979773",
+   "acres": 0.74,
+   "price": 99900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R1/home/206979773",
+   "missCount": 1
+  },
+  {
+   "id": "rf207091528",
+   "acres": 0.18,
+   "price": 24900,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/736-S-Kingston-Ave-37854/home/207091528",
+   "missCount": 1
+  },
+  {
+   "id": "rf207091527",
+   "acres": 0.18,
+   "price": 24900,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/726-S-Kingston-Ave-37854/home/207091527",
+   "missCount": 1
   },
   {
    "id": "rf63003770",
@@ -87,7 +123,66 @@
    "town": "Jacksboro",
    "county": "Campbell",
    "url": "https://www.redfin.com/TN/Jacksboro/Main-St-37757/home/63003770",
+   "missCount": 2
+  },
+  {
+   "id": "cl4c5ab6898e",
+   "acres": 0.22,
+   "price": 140000,
+   "town": "Pigeon Forge",
+   "county": "Sevier",
+   "url": "https://www.craigslist.org/view/d/pigeon-forge-land-022-acres-lot/IhMeMOjS8RGjEv3cYb8geg",
    "missCount": 1
+  }
+ ],
+ "retired": [
+  {
+   "id": "rf63025499",
+   "acres": 0.46,
+   "price": 30000,
+   "town": "Friendsville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Friendsville/Main-Ave-37737/home/63025499"
+  },
+  {
+   "id": "rf204541178",
+   "acres": 0.45,
+   "price": 34900,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/4636-Westover-Ter-37914/home/204541178"
+  },
+  {
+   "id": "rf207306719",
+   "acres": 0.55,
+   "price": 45000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22801/home/207306719"
+  },
+  {
+   "id": "rf102116620",
+   "acres": 0.64,
+   "price": 60000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/422-Kendall-Rd-37919/home/102116620"
+  },
+  {
+   "id": "rf207311040",
+   "acres": 0.38,
+   "price": 45000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22802/home/207311040"
+  },
+  {
+   "id": "rf206643802",
+   "acres": 0.46,
+   "price": 60000,
+   "town": "Pigeon Forge",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Pigeon-Forge/River-Bank-Rd-37863/unit-27/home/206643802"
   },
   {
    "id": "rf207257932",
@@ -95,42 +190,7 @@
    "price": 139900,
    "town": "Sevierville",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Lot-3A-Ridge-Rd-37862/home/207257932",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf87498459",
-   "acres": 2.4,
-   "price": 23000,
-   "town": "Sweetwater",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/136-Linwood-Dr-37874/home/87498459"
-  },
-  {
-   "id": "rf103863188",
-   "acres": 0.3,
-   "price": 12500,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/Black-Jack-Rd-37854/home/103863188"
-  },
-  {
-   "id": "rf207257981",
-   "acres": 1.38,
-   "price": 65000,
-   "town": "Mascot",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Mascot/3780-Strong-Rd-37806/home/207257981"
-  },
-  {
-   "id": "rf201390912",
-   "acres": 1.16,
-   "price": 110000,
-   "town": "Caryville",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/Caryville/471-Park-Rd-37714/home/201390912"
+   "url": "https://www.redfin.com/TN/Sevierville/Lot-3A-Ridge-Rd-37862/home/207257932"
   }
  ],
  "gone": [],
