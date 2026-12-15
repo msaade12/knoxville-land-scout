@@ -11378,5 +11378,83 @@
   "detail": "101 min to Knoxville",
   "on": "2026-12-12",
   "town": "Sunbright"
+ },
+ "rf207362477": {
+  "reason": "too far",
+  "detail": "33 min to Food City, Maryville",
+  "on": "2026-12-15",
+  "town": "Tallassee"
+ },
+ "rf207362274": {
+  "reason": "too far",
+  "detail": "33 min to Food City, Maryville",
+  "on": "2026-12-15",
+  "town": "Maryville"
+ },
+ "rf62883495": {
+  "reason": "too far",
+  "detail": "77 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf194153020": {
+  "reason": "too far",
+  "detail": "84 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf194153022": {
+  "reason": "too far",
+  "detail": "84 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf194153021": {
+  "reason": "too far",
+  "detail": "84 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf194153018": {
+  "reason": "too far",
+  "detail": "84 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf194153016": {
+  "reason": "too far",
+  "detail": "85 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf194153014": {
+  "reason": "too far",
+  "detail": "84 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Tellico Plains"
+ },
+ "rf87493856": {
+  "reason": "too far",
+  "detail": "63 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Lafollette"
+ },
+ "rf104524723": {
+  "reason": "too far",
+  "detail": "70 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "La Follette"
+ },
+ "rf207373682": {
+  "reason": "too far",
+  "detail": "73 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Sunbright"
+ },
+ "rf105452170": {
+  "reason": "too far",
+  "detail": "69 min to Knoxville",
+  "on": "2026-12-15",
+  "town": "Oakdale"
  }
 }
