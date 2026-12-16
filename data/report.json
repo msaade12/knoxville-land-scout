@@ -1,92 +1,58 @@
 {
- "generated": "2026-12-16T06:31:54+00:00",
+ "generated": "2026-12-16T21:41:49+00:00",
  "date": "2026-12-16",
- "count": 414,
- "confirmed": 411,
+ "count": 416,
+ "confirmed": 413,
  "new": [
   {
-   "id": "rf207375267",
-   "acres": 0.17,
-   "price": 45000,
-   "ppa": 264706,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/3516-Meg-Dr-37914/home/207375267"
-  },
-  {
-   "id": "rf163375224",
-   "acres": 0.17,
-   "price": 49000,
-   "ppa": 288235,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Sunrose-Rd-37914/home/163375224"
-  },
-  {
-   "id": "rf207311040",
-   "acres": 0.38,
-   "price": 45000,
-   "ppa": 118421,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22802/home/207311040"
-  },
-  {
-   "id": "rf207306719",
-   "acres": 0.55,
-   "price": 45000,
-   "ppa": 81818,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22801/home/207306719"
-  },
-  {
-   "id": "rf193513081",
-   "acres": 5.0,
-   "price": 199900,
-   "ppa": 39980,
-   "town": "Maryville",
+   "id": "rf62977391",
+   "acres": 0.63,
+   "price": 79000,
+   "ppa": 125397,
+   "town": "Greenback",
    "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/4217-Highway-411-37801/home/193513081"
+   "url": "https://www.redfin.com/TN/Greenback/1055-Houston-Springs-Rd-37742/home/62977391"
   },
   {
-   "id": "rf207378614",
-   "acres": 5.5,
-   "price": 250000,
-   "ppa": 45455,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/108-Binfield-Rd-37801/home/207378614"
-  },
-  {
-   "id": "rf62855376",
-   "acres": 5.77,
-   "price": 244900,
-   "ppa": 42444,
-   "town": "Andersonville",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Andersonville/River-Rd-37705/home/62855376"
-  },
-  {
-   "id": "rf198696554",
-   "acres": 1.1,
-   "price": 89000,
-   "ppa": 80909,
-   "town": "Madisonville",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Madisonville/E-Crestview-Dr-37354/home/198696554"
+   "id": "rf207402769",
+   "acres": 8.11,
+   "price": 74900,
+   "ppa": 9236,
+   "town": "Rutledge",
+   "county": "Grainger",
+   "url": "https://www.redfin.com/TN/Rutledge/Dunville-Gap-Rd-37861/unit-067-004-01/home/207402769"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf206985617",
-   "from": 250000,
-   "to": 225000,
-   "delta": -25000,
-   "acres": 5.05,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/1094-Old-Newport-Hwy-37725/home/206985617"
+   "id": "rf206132668",
+   "from": 239897,
+   "to": 229327,
+   "delta": -10570,
+   "acres": 1.12,
+   "town": "Hardin Valley",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-2/home/206132668"
+  },
+  {
+   "id": "rf206132524",
+   "from": 239897,
+   "to": 229327,
+   "delta": -10570,
+   "acres": 1.04,
+   "town": "Hardin Valley",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-1/home/206132524"
+  },
+  {
+   "id": "rf62852703",
+   "from": 45000,
+   "to": 40000,
+   "delta": -5000,
+   "acres": 3.5,
+   "town": "Harriman",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Harriman/3734-Sugar-Grove-Valley-Rd-37748/home/62852703"
   }
  ],
  "priceIncreases": [],
@@ -119,80 +85,7 @@
    "missCount": 2
   }
  ],
- "retired": [
-  {
-   "id": "rf190544580",
-   "acres": 10.72,
-   "price": 199900,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/2534-Muddy-Hollow-Rd-37725/home/190544580"
-  },
-  {
-   "id": "rf206672066",
-   "acres": 1.2,
-   "price": 89900,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R3-Crooke-Rd-37760/home/206672066"
-  },
-  {
-   "id": "rf206672323",
-   "acres": 1.11,
-   "price": 89900,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R2-Crooke-Rd-37760/home/206672323"
-  },
-  {
-   "id": "cl503d127b06",
-   "acres": 1.41,
-   "price": 129999,
-   "town": "Loudon",
-   "county": "Loudon",
-   "url": "https://www.craigslist.org/view/d/loudon-land-141-acres-wood-duck-ln/mqtMhNfS8RG3gMYqZ9TcFg"
-  },
-  {
-   "id": "rf206978975",
-   "acres": 0.76,
-   "price": 99900,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R-76-acre/home/206978975"
-  },
-  {
-   "id": "rf206979773",
-   "acres": 0.74,
-   "price": 99900,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R1/home/206979773"
-  },
-  {
-   "id": "rf207091528",
-   "acres": 0.18,
-   "price": 24900,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/736-S-Kingston-Ave-37854/home/207091528"
-  },
-  {
-   "id": "rf207091527",
-   "acres": 0.18,
-   "price": 24900,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/726-S-Kingston-Ave-37854/home/207091527"
-  },
-  {
-   "id": "cl4c5ab6898e",
-   "acres": 0.22,
-   "price": 140000,
-   "town": "Pigeon Forge",
-   "county": "Sevier",
-   "url": "https://www.craigslist.org/view/d/pigeon-forge-land-022-acres-lot/IhMeMOjS8RGjEv3cYb8geg"
-  }
- ],
+ "retired": [],
  "gone": [],
  "tooFar": [],
  "tooSteep": [],

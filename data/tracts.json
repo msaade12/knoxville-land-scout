@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T06:31:54+00:00",
+ "generated": "2026-12-16T21:41:49+00:00",
  "date": "2026-12-16",
- "count": 414,
+ "count": 416,
  "criteria": {
   "maxPrice": 250000,
   "minAcres": 0.1,
@@ -35,7 +35,7 @@
    "lon": -83.306045,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 25,
+   "domSource": 26,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -107,7 +107,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 25
+   "daysListed": 26
   },
   {
    "id": "rf87558824",
@@ -123,7 +123,7 @@
    "lon": -84.16757,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 395,
+   "domSource": 396,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -195,7 +195,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 395
+   "daysListed": 396
   },
   {
    "id": "rf170016417",
@@ -211,7 +211,7 @@
    "lon": -84.05923,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 191,
+   "domSource": 192,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -286,7 +286,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 191
+   "daysListed": 192
   },
   {
    "id": "rf206257685",
@@ -302,7 +302,7 @@
    "lon": -84.078179,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 62,
+   "domSource": 63,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -379,7 +379,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 62
+   "daysListed": 63
   },
   {
    "id": "rf184917339",
@@ -395,7 +395,7 @@
    "lon": -84.121651,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 63,
+   "domSource": 64,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -472,7 +472,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 63
+   "daysListed": 64
   },
   {
    "id": "rf203198370",
@@ -488,7 +488,7 @@
    "lon": -83.480341,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 148,
+   "domSource": 149,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -571,7 +571,93 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 148
+   "daysListed": 149
+  },
+  {
+   "id": "rf207402769",
+   "mls": "1364439",
+   "acres": 8.11,
+   "price": 74900,
+   "address": "Dunville Gap Rd Unit 067 004 01",
+   "town": "Rutledge",
+   "zip": "37861",
+   "url": "https://www.redfin.com/TN/Rutledge/Dunville-Gap-Rd-37861/unit-067-004-01/home/207402769",
+   "photo": "https://ssl.cdn-redfin.com/photo/177/islphoto/439/genIslnoResize.1364439_0.webp",
+   "lat": 36.251409,
+   "lon": -83.583411,
+   "hoa": 0,
+   "hoaKnown": true,
+   "domSource": 1,
+   "source": "Knoxville MLS",
+   "geo": "parcel",
+   "county": "Grainger",
+   "ppa": 9236,
+   "miles": 27.5,
+   "drive": 31,
+   "groceryMi": 10.6,
+   "groceryMin": 17,
+   "groceryName": "Walmart Supercenter",
+   "status": "active",
+   "bandIdx": 2,
+   "color": "#C9A227",
+   "bandLabel": "$8-12k",
+   "missCount": 0,
+   "firstSeen": "2026-12-16",
+   "priceHistory": [
+    {
+     "date": "2026-12-16",
+     "price": 74900
+    }
+   ],
+   "lastSeen": "2026-12-16",
+   "driveRoad": 36.5,
+   "driveReal": true,
+   "shopRoad": 14.4,
+   "shopMin": 12,
+   "shopName": "Food City",
+   "shopCity": "Blaine",
+   "shopMi": 10.9,
+   "cityRoad": 29.2,
+   "cityMin": 25,
+   "cityName": "Jefferson City",
+   "cityPop": 8028,
+   "slope": 2.9,
+   "elev": 296,
+   "relief": 24,
+   "flood": "sfha",
+   "floodZone": "A",
+   "floodSub": "",
+   "parcel": {},
+   "water": {
+    "streams": [
+     {
+      "name": null,
+      "kind": "year-round"
+     }
+    ],
+    "lakes": [],
+    "how": "near pin",
+    "stream": true
+   },
+   "townName": "Jefferson City",
+   "townPop": 8028,
+   "townKind": "town",
+   "townMi": 10.3,
+   "hospitalMi": null,
+   "clinicMi": 9.2,
+   "pharmacyMi": null,
+   "hardwareMi": 3.3,
+   "farmMi": 9.6,
+   "fuelMi": 3.8,
+   "restaurants10": 2,
+   "schools10": 14,
+   "fuel5": 1,
+   "convenience": 2,
+   "convenienceLabel": "quiet",
+   "_convShop": 12,
+   "_convV": 3,
+   "img": "photos/rf207402769.webp",
+   "daysListed": 1
   },
   {
    "id": "rf87529599",
@@ -587,7 +673,7 @@
    "lon": -84.729739,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 443,
+   "domSource": 444,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -676,7 +762,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 443
+   "daysListed": 444
   },
   {
    "id": "rf87527311",
@@ -692,7 +778,7 @@
    "lon": -84.400272,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 33,
+   "domSource": 34,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -769,7 +855,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 33
+   "daysListed": 34
   },
   {
    "id": "rf196243886",
@@ -785,7 +871,7 @@
    "lon": -83.316394,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 532,
+   "domSource": 533,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -861,7 +947,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 532
+   "daysListed": 533
   },
   {
    "id": "rf104530112",
@@ -877,7 +963,7 @@
    "lon": -84.087989,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 308,
+   "domSource": 309,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -962,7 +1048,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 308
+   "daysListed": 309
   },
   {
    "id": "rf124512505",
@@ -978,7 +1064,7 @@
    "lon": -83.300592,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 5,
+   "domSource": 6,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -1050,7 +1136,99 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 5
+   "daysListed": 6
+  },
+  {
+   "id": "rf62852703",
+   "mls": "2604440",
+   "acres": 3.5,
+   "price": 40000,
+   "address": "3734 Sugar Grove Valley Rd",
+   "town": "Harriman",
+   "zip": "37748",
+   "url": "https://www.redfin.com/TN/Harriman/3734-Sugar-Grove-Valley-Rd-37748/home/62852703",
+   "photo": "https://ssl.cdn-redfin.com/photo/145/islphoto/440/genIslnoResize.2604440_0.webp",
+   "lat": 35.948634,
+   "lon": -84.416497,
+   "hoa": 0,
+   "hoaKnown": true,
+   "domSource": 89,
+   "source": "CWTAR",
+   "geo": "parcel",
+   "county": "Roane",
+   "ppa": 11429,
+   "miles": 27.7,
+   "drive": 43,
+   "groceryMi": 6.3,
+   "groceryMin": 10,
+   "groceryName": "Food City",
+   "status": "active",
+   "bandIdx": 2,
+   "color": "#C9A227",
+   "bandLabel": "$8-12k",
+   "missCount": 0,
+   "firstSeen": "2026-09-19",
+   "priceHistory": [
+    {
+     "date": "2026-09-19",
+     "price": 45000
+    },
+    {
+     "date": "2026-12-16",
+     "price": 40000
+    }
+   ],
+   "img": "photos/rf62852703.webp",
+   "parcel": {
+    "deedAc": 3.5,
+    "owner": "TURNER CHRISTINE",
+    "parcelId": "073 020    05103 000 2026",
+    "assessor": "https://tnmap.tn.gov/assessment/#/parcel/073020%20%20%20%2005103",
+    "match": "acreage match",
+    "hasGeom": true
+   },
+   "water": {
+    "streams": [],
+    "lakes": [],
+    "how": "near pin",
+    "stream": false
+   },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 16.0,
+   "cityMin": 14,
+   "cityName": "Oliver Springs",
+   "cityPop": 3297,
+   "slope": 12.9,
+   "elev": 257,
+   "relief": 87,
+   "shopRoad": 17.5,
+   "shopMin": 15,
+   "shopName": "Food City",
+   "shopCity": "Oliver Springs",
+   "shopMi": 7.7,
+   "driveRoad": 50.2,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
+   "townName": "Harriman",
+   "townPop": 5892,
+   "townKind": "town",
+   "townMi": 7.7,
+   "hospitalMi": 8.8,
+   "clinicMi": 9.7,
+   "pharmacyMi": 7.6,
+   "hardwareMi": 3.9,
+   "farmMi": null,
+   "fuelMi": 5.4,
+   "restaurants10": 26,
+   "schools10": 30,
+   "fuel5": 0,
+   "convenience": 3,
+   "convenienceLabel": "workable",
+   "_convShop": 15,
+   "_convV": 3,
+   "daysListed": 89
   },
   {
    "id": "rf87527060",
@@ -1066,7 +1244,7 @@
    "lon": -84.693155,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 83,
+   "domSource": 84,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -1138,7 +1316,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 83
+   "daysListed": 84
   },
   {
    "id": "rf201534247",
@@ -1154,7 +1332,7 @@
    "lon": -84.064308,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 237,
+   "domSource": 238,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -1219,7 +1397,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 237
+   "daysListed": 238
   },
   {
    "id": "rf87486218",
@@ -1235,7 +1413,7 @@
    "lon": -83.713017,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 11,
+   "domSource": 12,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -1300,7 +1478,7 @@
    "convenienceLabel": "workable",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 11
+   "daysListed": 12
   },
   {
    "id": "rf196243825",
@@ -1316,7 +1494,7 @@
    "lon": -83.313798,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 532,
+   "domSource": 533,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -1397,7 +1575,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 532
+   "daysListed": 533
   },
   {
    "id": "rf107659268",
@@ -1413,7 +1591,7 @@
    "lon": -84.568749,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 151,
+   "domSource": 152,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -1507,95 +1685,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 151
-  },
-  {
-   "id": "rf62852703",
-   "mls": "2604440",
-   "acres": 3.5,
-   "price": 45000,
-   "address": "3734 Sugar Grove Valley Rd",
-   "town": "Harriman",
-   "zip": "37748",
-   "url": "https://www.redfin.com/TN/Harriman/3734-Sugar-Grove-Valley-Rd-37748/home/62852703",
-   "photo": "https://ssl.cdn-redfin.com/photo/145/islphoto/440/genIslnoResize.2604440_0.webp",
-   "lat": 35.948634,
-   "lon": -84.416497,
-   "hoa": 0,
-   "hoaKnown": true,
-   "domSource": 88,
-   "source": "CWTAR",
-   "geo": "parcel",
-   "county": "Roane",
-   "ppa": 12857,
-   "miles": 27.7,
-   "drive": 43,
-   "groceryMi": 6.3,
-   "groceryMin": 10,
-   "groceryName": "Food City",
-   "status": "active",
-   "bandIdx": 3,
-   "color": "#B4652A",
-   "bandLabel": "$12-17k",
-   "missCount": 0,
-   "firstSeen": "2026-09-19",
-   "priceHistory": [
-    {
-     "date": "2026-09-19",
-     "price": 45000
-    }
-   ],
-   "img": "photos/rf62852703.webp",
-   "parcel": {
-    "deedAc": 3.5,
-    "owner": "TURNER CHRISTINE",
-    "parcelId": "073 020    05103 000 2026",
-    "assessor": "https://tnmap.tn.gov/assessment/#/parcel/073020%20%20%20%2005103",
-    "match": "acreage match",
-    "hasGeom": true
-   },
-   "water": {
-    "streams": [],
-    "lakes": [],
-    "how": "near pin",
-    "stream": false
-   },
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
-   "cityRoad": 16.0,
-   "cityMin": 14,
-   "cityName": "Oliver Springs",
-   "cityPop": 3297,
-   "slope": 12.9,
-   "elev": 257,
-   "relief": 87,
-   "shopRoad": 17.5,
-   "shopMin": 15,
-   "shopName": "Food City",
-   "shopCity": "Oliver Springs",
-   "shopMi": 7.7,
-   "driveRoad": 50.2,
-   "driveReal": true,
-   "lastSeen": "2026-12-16",
-   "townName": "Harriman",
-   "townPop": 5892,
-   "townKind": "town",
-   "townMi": 7.7,
-   "hospitalMi": 8.8,
-   "clinicMi": 9.7,
-   "pharmacyMi": 7.6,
-   "hardwareMi": 3.9,
-   "farmMi": null,
-   "fuelMi": 5.4,
-   "restaurants10": 26,
-   "schools10": 30,
-   "fuel5": 0,
-   "convenience": 3,
-   "convenienceLabel": "workable",
-   "_convShop": 15,
-   "_convV": 3,
-   "daysListed": 88
+   "daysListed": 152
   },
   {
    "id": "rf102131659",
@@ -1611,7 +1701,7 @@
    "lon": -83.724567,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 128,
+   "domSource": 129,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -1702,7 +1792,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 128
+   "daysListed": 129
   },
   {
    "id": "rf200797824",
@@ -1718,7 +1808,7 @@
    "lon": -84.513483,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 230,
+   "domSource": 231,
    "source": "GCAR",
    "geo": "parcel",
    "county": "Roane",
@@ -1794,7 +1884,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 230
+   "daysListed": 231
   },
   {
    "id": "rf203564137",
@@ -1810,7 +1900,7 @@
    "lon": -84.434034,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 137,
+   "domSource": 138,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -1890,7 +1980,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 137
+   "daysListed": 138
   },
   {
    "id": "rf190392419",
@@ -1906,7 +1996,7 @@
    "lon": -83.732765,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 628,
+   "domSource": 629,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -1994,7 +2084,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 628
+   "daysListed": 629
   },
   {
    "id": "rf196243882",
@@ -2010,7 +2100,7 @@
    "lon": -83.314667,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 532,
+   "domSource": 533,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -2086,7 +2176,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 532
+   "daysListed": 533
   },
   {
    "id": "rf163393665",
@@ -2102,7 +2192,7 @@
    "lon": -83.788158,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 6,
+   "domSource": 7,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -2172,7 +2262,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 6
+   "daysListed": 7
   },
   {
    "id": "rf203564150",
@@ -2188,7 +2278,7 @@
    "lon": -84.434034,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 137,
+   "domSource": 138,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -2268,7 +2358,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 137
+   "daysListed": 138
   },
   {
    "id": "rf195153668",
@@ -2284,7 +2374,7 @@
    "lon": -83.840035,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 630,
+   "domSource": 631,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -2372,7 +2462,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 630
+   "daysListed": 631
   },
   {
    "id": "rf124520358",
@@ -2388,7 +2478,7 @@
    "lon": -83.333428,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 129,
+   "domSource": 130,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -2475,7 +2565,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 129
+   "daysListed": 130
   },
   {
    "id": "rf103864708",
@@ -2491,7 +2581,7 @@
    "lon": -84.325909,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 972,
+   "domSource": 973,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -2568,7 +2658,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 972
+   "daysListed": 973
   },
   {
    "id": "rf163361323",
@@ -2584,7 +2674,7 @@
    "lon": -83.967471,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 154,
+   "domSource": 155,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -2662,7 +2752,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 154
+   "daysListed": 155
   },
   {
    "id": "rf205993876",
@@ -2678,7 +2768,7 @@
    "lon": -83.789288,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 141,
+   "domSource": 142,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -2755,7 +2845,7 @@
    "convenienceLabel": "workable",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 141
+   "daysListed": 142
   },
   {
    "id": "rf202550028",
@@ -2771,7 +2861,7 @@
    "lon": -84.314334,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 167,
+   "domSource": 168,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -2856,7 +2946,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 167
+   "daysListed": 168
   },
   {
    "id": "rf146135710",
@@ -2872,7 +2962,7 @@
    "lon": -84.145992,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 57,
+   "domSource": 58,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -2944,7 +3034,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 57
+   "daysListed": 58
   },
   {
    "id": "rf205532765",
@@ -2960,7 +3050,7 @@
    "lon": -84.530771,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -3051,7 +3141,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf87566372",
@@ -3067,7 +3157,7 @@
    "lon": -84.266654,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 427,
+   "domSource": 428,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -3139,7 +3229,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 427
+   "daysListed": 428
   },
   {
    "id": "rf192322729",
@@ -3155,7 +3245,7 @@
    "lon": -84.446516,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 834,
+   "domSource": 835,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -3242,7 +3332,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 834
+   "daysListed": 835
   },
   {
    "id": "rf63022666",
@@ -3258,7 +3348,7 @@
    "lon": -83.75636,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 185,
+   "domSource": 186,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -3353,7 +3443,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 185
+   "daysListed": 186
   },
   {
    "id": "rf124463397",
@@ -3369,7 +3459,7 @@
    "lon": -83.327254,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 80,
+   "domSource": 81,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -3446,7 +3536,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 80
+   "daysListed": 81
   },
   {
    "id": "rf190924600",
@@ -3462,7 +3552,7 @@
    "lon": -83.865983,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 172,
+   "domSource": 173,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -3543,7 +3633,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 172
+   "daysListed": 173
   },
   {
    "id": "rf205587511",
@@ -3559,7 +3649,7 @@
    "lon": -84.454339,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 89,
+   "domSource": 90,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -3624,7 +3714,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 89
+   "daysListed": 90
   },
   {
    "id": "rf205540910",
@@ -3640,7 +3730,7 @@
    "lon": -83.368447,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 92,
+   "domSource": 93,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -3716,7 +3806,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 92
+   "daysListed": 93
   },
   {
    "id": "rf193217944",
@@ -3732,7 +3822,7 @@
    "lon": -83.695386,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 75,
+   "domSource": 76,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -3820,7 +3910,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 75
+   "daysListed": 76
   },
   {
    "id": "rf207366810",
@@ -3836,7 +3926,7 @@
    "lon": -84.144807,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 1,
+   "domSource": 2,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -3908,7 +3998,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 1
+   "daysListed": 2
   },
   {
    "id": "rf204442142",
@@ -3924,7 +4014,7 @@
    "lon": -84.430178,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 129,
+   "domSource": 130,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -4001,7 +4091,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 129
+   "daysListed": 130
   },
   {
    "id": "rf124589807",
@@ -4112,7 +4202,7 @@
    "lon": -83.470395,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 39,
+   "domSource": 40,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -4196,7 +4286,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 39
+   "daysListed": 40
   },
   {
    "id": "rf87523666",
@@ -4212,7 +4302,7 @@
    "lon": -84.542283,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 86,
+   "domSource": 87,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -4288,7 +4378,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 86
+   "daysListed": 87
   },
   {
    "id": "rf196243951",
@@ -4304,7 +4394,7 @@
    "lon": -83.319309,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 532,
+   "domSource": 533,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -4373,7 +4463,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 532
+   "daysListed": 533
   },
   {
    "id": "rf204682617",
@@ -4389,7 +4479,7 @@
    "lon": -84.537728,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 116,
+   "domSource": 117,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -4471,7 +4561,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 116
+   "daysListed": 117
   },
   {
    "id": "rf87917816",
@@ -4487,7 +4577,7 @@
    "lon": -83.735693,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 120,
+   "domSource": 121,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -4559,7 +4649,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 120
+   "daysListed": 121
   },
   {
    "id": "rf185051962",
@@ -4575,7 +4665,7 @@
    "lon": -83.681278,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 249,
+   "domSource": 250,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Grainger",
@@ -4652,7 +4742,7 @@
    "convenienceLabel": "workable",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 249
+   "daysListed": 250
   },
   {
    "id": "rf87141275",
@@ -4668,7 +4758,7 @@
    "lon": -84.298641,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 68,
+   "domSource": 69,
    "source": "GCAR",
    "geo": "parcel",
    "county": "Loudon",
@@ -4740,7 +4830,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 68
+   "daysListed": 69
   },
   {
    "id": "rf201106242",
@@ -4756,7 +4846,7 @@
    "lon": -84.59352,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 257,
+   "domSource": 258,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -4839,7 +4929,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 257
+   "daysListed": 258
   },
   {
    "id": "rf111312822",
@@ -4855,7 +4945,7 @@
    "lon": -83.774996,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 45,
+   "domSource": 46,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -4927,7 +5017,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 45
+   "daysListed": 46
   },
   {
    "id": "rf204715516",
@@ -4943,7 +5033,7 @@
    "lon": -83.350402,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 115,
+   "domSource": 116,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -5026,7 +5116,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 115
+   "daysListed": 116
   },
   {
    "id": "rf191304878",
@@ -5042,7 +5132,7 @@
    "lon": -83.542662,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 161,
+   "domSource": 162,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Grainger",
@@ -5115,7 +5205,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 161
+   "daysListed": 162
   },
   {
    "id": "rf63015546",
@@ -5131,7 +5221,7 @@
    "lon": -84.403211,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 22,
+   "domSource": 23,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -5203,7 +5293,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 22
+   "daysListed": 23
   },
   {
    "id": "rf202073870",
@@ -5219,7 +5309,7 @@
    "lon": -83.5876,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 17,
+   "domSource": 18,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -5291,7 +5381,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 17
+   "daysListed": 18
   },
   {
    "id": "rf104524595",
@@ -5307,7 +5397,7 @@
    "lon": -84.114375,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -5390,7 +5480,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf194328172",
@@ -5406,7 +5496,7 @@
    "lon": -83.304643,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 1,
+   "domSource": 2,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -5478,7 +5568,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 1
+   "daysListed": 2
   },
   {
    "id": "rf184792199",
@@ -5494,7 +5584,7 @@
    "lon": -83.975422,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 214,
+   "domSource": 215,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -5575,7 +5665,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 214
+   "daysListed": 215
   },
   {
    "id": "clb0121274ef",
@@ -5674,7 +5764,7 @@
    "lon": -83.855409,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 146,
+   "domSource": 147,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -5766,7 +5856,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 146
+   "daysListed": 147
   },
   {
    "id": "rf87495121",
@@ -5782,7 +5872,7 @@
    "lon": -84.114137,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -5860,7 +5950,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf77279098",
@@ -5876,7 +5966,7 @@
    "lon": -83.807476,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 284,
+   "domSource": 285,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -5948,7 +6038,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 284
+   "daysListed": 285
   },
   {
    "id": "rf168776763",
@@ -5964,7 +6054,7 @@
    "lon": -83.528387,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 33,
+   "domSource": 34,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -6041,7 +6131,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 33
+   "daysListed": 34
   },
   {
    "id": "rf63007226",
@@ -6057,7 +6147,7 @@
    "lon": -84.267348,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 209,
+   "domSource": 210,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -6135,7 +6225,7 @@
    "convenienceLabel": "workable",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 209
+   "daysListed": 210
   },
   {
    "id": "rf87495562",
@@ -6151,7 +6241,7 @@
    "lon": -84.113898,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -6229,7 +6319,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf205524336",
@@ -6245,7 +6335,7 @@
    "lon": -84.610169,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 95,
+   "domSource": 96,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -6317,7 +6407,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 95
+   "daysListed": 96
   },
   {
    "id": "rf103863096",
@@ -6333,7 +6423,7 @@
    "lon": -84.347601,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 20,
+   "domSource": 21,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -6413,7 +6503,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 20
+   "daysListed": 21
   },
   {
    "id": "rf87525357",
@@ -6429,7 +6519,7 @@
    "lon": -84.70161,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 53,
+   "domSource": 54,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -6506,7 +6596,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 53
+   "daysListed": 54
   },
   {
    "id": "rf204636975",
@@ -6522,7 +6612,7 @@
    "lon": -83.618443,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 119,
+   "domSource": 120,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -6613,7 +6703,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 119
+   "daysListed": 120
   },
   {
    "id": "rf87921931",
@@ -6629,7 +6719,7 @@
    "lon": -83.764727,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 210,
+   "domSource": 211,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -6711,7 +6801,7 @@
    "convenienceLabel": "workable",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 210
+   "daysListed": 211
   },
   {
    "id": "rf111234582",
@@ -6727,7 +6817,7 @@
    "lon": -83.736914,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 90,
+   "domSource": 91,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -6816,7 +6906,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 90
+   "daysListed": 91
   },
   {
    "id": "rf87524231",
@@ -6832,7 +6922,7 @@
    "lon": -84.541518,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 270,
+   "domSource": 271,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -6909,7 +6999,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 270
+   "daysListed": 271
   },
   {
    "id": "rf179308779",
@@ -6925,7 +7015,7 @@
    "lon": -84.178523,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 57,
+   "domSource": 58,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -6997,7 +7087,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 57
+   "daysListed": 58
   },
   {
    "id": "rf163368312",
@@ -7013,7 +7103,7 @@
    "lon": -83.837074,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 244,
+   "domSource": 245,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -7079,7 +7169,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 244
+   "daysListed": 245
   },
   {
    "id": "rf206774468",
@@ -7095,7 +7185,7 @@
    "lon": -83.627991,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 44,
+   "domSource": 45,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -7172,7 +7262,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 44
+   "daysListed": 45
   },
   {
    "id": "rf104529133",
@@ -7188,7 +7278,7 @@
    "lon": -84.113888,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -7266,7 +7356,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf103354988",
@@ -7282,7 +7372,7 @@
    "lon": -84.443219,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 168,
+   "domSource": 169,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -7358,7 +7448,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 168
+   "daysListed": 169
   },
   {
    "id": "rf202551905",
@@ -7374,7 +7464,7 @@
    "lon": -83.472106,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 167,
+   "domSource": 168,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -7456,7 +7546,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 167
+   "daysListed": 168
   },
   {
    "id": "rf87497248",
@@ -7472,7 +7562,7 @@
    "lon": -84.107405,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -7578,7 +7668,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf206697768",
@@ -7594,7 +7684,7 @@
    "lon": -83.455484,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 85,
+   "domSource": 86,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -7671,7 +7761,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 85
+   "daysListed": 86
   },
   {
    "id": "rf192349853",
@@ -7687,7 +7777,7 @@
    "lon": -84.640047,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 182,
+   "domSource": 183,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -7770,7 +7860,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 182
+   "daysListed": 183
   },
   {
    "id": "rf205384549",
@@ -7786,7 +7876,7 @@
    "lon": -83.738555,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 102,
+   "domSource": 103,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -7862,7 +7952,7 @@
    "convenienceLabel": "workable",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 102
+   "daysListed": 103
   },
   {
    "id": "rf102117022",
@@ -7878,7 +7968,7 @@
    "lon": -84.651014,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 74,
+   "domSource": 75,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -7950,7 +8040,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 74
+   "daysListed": 75
   },
   {
    "id": "rf202551851",
@@ -7966,7 +8056,7 @@
    "lon": -83.472459,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 167,
+   "domSource": 168,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -8049,7 +8139,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 167
+   "daysListed": 168
   },
   {
    "id": "rf103871194",
@@ -8065,7 +8155,7 @@
    "lon": -84.723748,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 74,
+   "domSource": 75,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -8142,7 +8232,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 74
+   "daysListed": 75
   },
   {
    "id": "rf104527960",
@@ -8158,7 +8248,7 @@
    "lon": -84.117021,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 159,
+   "domSource": 160,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -8236,7 +8326,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 159
+   "daysListed": 160
   },
   {
    "id": "rf87499294",
@@ -8252,7 +8342,7 @@
    "lon": -84.335232,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 782,
+   "domSource": 783,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -8335,7 +8425,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 782
+   "daysListed": 783
   },
   {
    "id": "rf205521155",
@@ -8351,7 +8441,7 @@
    "lon": -83.314291,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 95,
+   "domSource": 96,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -8438,7 +8528,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 95
+   "daysListed": 96
   },
   {
    "id": "rf87527086",
@@ -8454,7 +8544,7 @@
    "lon": -84.666391,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 100,
+   "domSource": 101,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -8527,7 +8617,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 100
+   "daysListed": 101
   },
   {
    "id": "cl7db543b26d",
@@ -8633,7 +8723,7 @@
    "lon": -84.427429,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 60,
+   "domSource": 61,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -8698,7 +8788,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 60
+   "daysListed": 61
   },
   {
    "id": "rf62974851",
@@ -8714,7 +8804,7 @@
    "lon": -84.533986,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 20,
+   "domSource": 21,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -8786,7 +8876,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 20
+   "daysListed": 21
   },
   {
    "id": "rf111415049",
@@ -8802,7 +8892,7 @@
    "lon": -83.645605,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 37,
+   "domSource": 38,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -8874,7 +8964,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 37
+   "daysListed": 38
   },
   {
    "id": "rf207023560",
@@ -8890,7 +8980,7 @@
    "lon": -83.80735,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -8967,7 +9057,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf87492170",
@@ -8983,7 +9073,7 @@
    "lon": -84.127459,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 56,
+   "domSource": 57,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -9059,7 +9149,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 56
+   "daysListed": 57
   },
   {
    "id": "rf87525870",
@@ -9075,7 +9165,7 @@
    "lon": -84.691121,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 93,
+   "domSource": 94,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -9164,7 +9254,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 93
+   "daysListed": 94
   },
   {
    "id": "rf174440407",
@@ -9180,7 +9270,7 @@
    "lon": -83.359995,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 575,
+   "domSource": 576,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -9252,7 +9342,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 575
+   "daysListed": 576
   },
   {
    "id": "rf103003647",
@@ -9268,7 +9358,7 @@
    "lon": -83.884699,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 57,
+   "domSource": 58,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -9340,7 +9430,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 57
+   "daysListed": 58
   },
   {
    "id": "rf87491353",
@@ -9356,7 +9446,7 @@
    "lon": -84.107353,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 442,
+   "domSource": 443,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -9428,7 +9518,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 442
+   "daysListed": 443
   },
   {
    "id": "rf185428729",
@@ -9444,7 +9534,7 @@
    "lon": -84.315244,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 209,
+   "domSource": 210,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -9535,7 +9625,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 209
+   "daysListed": 210
   },
   {
    "id": "rf87571185",
@@ -9551,7 +9641,7 @@
    "lon": -84.14431,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 126,
+   "domSource": 127,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -9632,7 +9722,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 126
+   "daysListed": 127
   },
   {
    "id": "rf111304386",
@@ -9648,7 +9738,7 @@
    "lon": -83.634242,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 106,
+   "domSource": 107,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -9720,7 +9810,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 106
+   "daysListed": 107
   },
   {
    "id": "rf87497404",
@@ -9736,7 +9826,7 @@
    "lon": -84.099548,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 41,
+   "domSource": 42,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -9808,7 +9898,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 41
+   "daysListed": 42
   },
   {
    "id": "rf87157344",
@@ -9824,7 +9914,7 @@
    "lon": -83.959673,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 95,
+   "domSource": 96,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -9896,7 +9986,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 95
+   "daysListed": 96
   },
   {
    "id": "rf87152423",
@@ -9912,7 +10002,7 @@
    "lon": -84.202328,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 126,
+   "domSource": 127,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -9994,7 +10084,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 126
+   "daysListed": 127
   },
   {
    "id": "rf103871641",
@@ -10010,7 +10100,7 @@
    "lon": -84.665336,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 100,
+   "domSource": 101,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -10082,7 +10172,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 100
+   "daysListed": 101
   },
   {
    "id": "rf201713987",
@@ -10098,7 +10188,7 @@
    "lon": -84.554519,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 223,
+   "domSource": 224,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -10185,7 +10275,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 223
+   "daysListed": 224
   },
   {
    "id": "rf205993881",
@@ -10201,7 +10291,7 @@
    "lon": -83.765057,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 209,
+   "domSource": 210,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -10273,7 +10363,7 @@
    "convenienceLabel": "workable",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 209
+   "daysListed": 210
   },
   {
    "id": "rf163412526",
@@ -10289,7 +10379,7 @@
    "lon": -84.017085,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 1040,
+   "domSource": 1041,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -10362,7 +10452,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 1040
+   "daysListed": 1041
   },
   {
    "id": "rf87708076",
@@ -10378,7 +10468,7 @@
    "lon": -84.020947,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 111,
+   "domSource": 112,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -10461,7 +10551,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 111
+   "daysListed": 112
   },
   {
    "id": "rf87138456",
@@ -10477,7 +10567,7 @@
    "lon": -84.323416,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -10554,7 +10644,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf87524096",
@@ -10570,7 +10660,7 @@
    "lon": -84.561366,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 73,
+   "domSource": 74,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -10642,7 +10732,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 73
+   "daysListed": 74
   },
   {
    "id": "rf206362989",
@@ -10658,7 +10748,7 @@
    "lon": -84.427429,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 60,
+   "domSource": 61,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -10723,7 +10813,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 60
+   "daysListed": 61
   },
   {
    "id": "rf163596290",
@@ -10739,7 +10829,7 @@
    "lon": -83.713563,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 85,
+   "domSource": 86,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -10804,7 +10894,7 @@
    "convenienceLabel": "workable",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 85
+   "daysListed": 86
   },
   {
    "id": "rf205665498",
@@ -10820,7 +10910,7 @@
    "lon": -83.492051,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 83,
+   "domSource": 84,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -10885,7 +10975,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 83
+   "daysListed": 84
   },
   {
    "id": "rf183946588",
@@ -10901,7 +10991,7 @@
    "lon": -83.448923,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 52,
+   "domSource": 53,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -10978,7 +11068,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 52
+   "daysListed": 53
   },
   {
    "id": "rf197355354",
@@ -10994,7 +11084,7 @@
    "lon": -83.679903,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 477,
+   "domSource": 478,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -11075,7 +11165,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 477
+   "daysListed": 478
   },
   {
    "id": "rf103861509",
@@ -11091,7 +11181,7 @@
    "lon": -84.618439,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 274,
+   "domSource": 275,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -11179,7 +11269,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 274
+   "daysListed": 275
   },
   {
    "id": "rf205702277",
@@ -11195,7 +11285,7 @@
    "lon": -83.31162,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 80,
+   "domSource": 81,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -11272,7 +11362,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 80
+   "daysListed": 81
   },
   {
    "id": "rf196999870",
@@ -11288,7 +11378,7 @@
    "lon": -84.480209,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 161,
+   "domSource": 162,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -11360,7 +11450,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 161
+   "daysListed": 162
   },
   {
    "id": "rf104531664",
@@ -11376,7 +11466,7 @@
    "lon": -84.003405,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 114,
+   "domSource": 115,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -11458,7 +11548,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 114
+   "daysListed": 115
   },
   {
    "id": "rf198188345",
@@ -11474,7 +11564,7 @@
    "lon": -83.287147,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 103,
+   "domSource": 104,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -11561,7 +11651,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 103
+   "daysListed": 104
   },
   {
    "id": "rf206362911",
@@ -11577,7 +11667,7 @@
    "lon": -84.398712,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 60,
+   "domSource": 61,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -11649,7 +11739,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 60
+   "daysListed": 61
   },
   {
    "id": "rf196317845",
@@ -11665,7 +11755,7 @@
    "lon": -83.36518,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 523,
+   "domSource": 524,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -11737,7 +11827,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 523
+   "daysListed": 524
   },
   {
    "id": "rf199891832",
@@ -11753,7 +11843,7 @@
    "lon": -84.582307,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 53,
+   "domSource": 54,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -11825,7 +11915,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 53
+   "daysListed": 54
   },
   {
    "id": "rf104525820",
@@ -11841,7 +11931,7 @@
    "lon": -84.114869,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -11919,7 +12009,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf193513081",
@@ -11957,24 +12047,7 @@
      "price": 199900
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 41.7,
-   "driveReal": true,
-   "shopRoad": 7.7,
-   "shopMin": 7,
-   "shopName": "Walmart",
-   "shopCity": "Maryville",
-   "shopMi": 3.7,
-   "cityRoad": 12.8,
-   "cityMin": 11,
-   "cityName": "Maryville",
-   "cityPop": 31907,
-   "slope": 2.2,
-   "elev": 324,
-   "relief": 43,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf193513081.webp",
    "parcel": {
     "deedAc": 49.66,
     "owner": "LANDERS GRADY & MILDRED",
@@ -11989,6 +12062,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 12.8,
+   "cityMin": 11,
+   "cityName": "Maryville",
+   "cityPop": 31907,
+   "slope": 2.2,
+   "elev": 324,
+   "relief": 43,
+   "shopRoad": 7.7,
+   "shopMin": 7,
+   "shopName": "Walmart",
+   "shopCity": "Maryville",
+   "shopMi": 3.7,
+   "driveRoad": 41.7,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Maryville",
    "townPop": 31907,
    "townKind": "city",
@@ -12006,7 +12097,6 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "img": "photos/rf193513081.webp",
    "daysListed": 1
   },
   {
@@ -12023,7 +12113,7 @@
    "lon": -84.710821,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 69,
+   "domSource": 70,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -12095,7 +12185,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 69
+   "daysListed": 70
   },
   {
    "id": "rf111089726",
@@ -12111,7 +12201,7 @@
    "lon": -83.723642,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -12183,7 +12273,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf62855376",
@@ -12199,7 +12289,7 @@
    "lon": -84.105361,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 176,
+   "domSource": 177,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -12221,24 +12311,7 @@
      "price": 244900
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 36.2,
-   "driveReal": true,
-   "shopRoad": 12.7,
-   "shopMin": 11,
-   "shopName": "Walmart",
-   "shopCity": "Clinton",
-   "shopMi": 2.5,
-   "cityRoad": 19.2,
-   "cityMin": 16,
-   "cityName": "Clinton",
-   "cityPop": 10056,
-   "slope": 18.8,
-   "elev": 334,
-   "relief": 124,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf62855376.webp",
    "parcel": {
     "deedAc": 5.77,
     "owner": "KNAPP JENNIFER",
@@ -12253,6 +12326,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 19.2,
+   "cityMin": 16,
+   "cityName": "Clinton",
+   "cityPop": 10056,
+   "slope": 18.8,
+   "elev": 334,
+   "relief": 124,
+   "shopRoad": 12.7,
+   "shopMin": 11,
+   "shopName": "Walmart",
+   "shopCity": "Clinton",
+   "shopMi": 2.5,
+   "driveRoad": 36.2,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Norris",
    "townPop": 1599,
    "townKind": "village",
@@ -12270,8 +12361,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "img": "photos/rf62855376.webp",
-   "daysListed": 176
+   "daysListed": 177
   },
   {
    "id": "rf202340695",
@@ -12287,7 +12377,7 @@
    "lon": -84.129065,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 176,
+   "domSource": 177,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -12370,7 +12460,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 176
+   "daysListed": 177
   },
   {
    "id": "rf207020707",
@@ -12386,7 +12476,7 @@
    "lon": -83.343695,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Grainger",
@@ -12458,7 +12548,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf104523423",
@@ -12474,7 +12564,7 @@
    "lon": -84.115104,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 179,
+   "domSource": 180,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -12552,7 +12642,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 179
+   "daysListed": 180
   },
   {
    "id": "rf184560023",
@@ -12568,7 +12658,7 @@
    "lon": -83.682133,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 315,
+   "domSource": 316,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Grainger",
@@ -12640,7 +12730,7 @@
    "convenienceLabel": "workable",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 315
+   "daysListed": 316
   },
   {
    "id": "rf87534593",
@@ -12656,7 +12746,7 @@
    "lon": -84.56198,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 267,
+   "domSource": 268,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -12738,7 +12828,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 267
+   "daysListed": 268
   },
   {
    "id": "rf103357012",
@@ -12754,7 +12844,7 @@
    "lon": -84.309508,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 275,
+   "domSource": 276,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -12841,7 +12931,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 275
+   "daysListed": 276
   },
   {
    "id": "rf189634044",
@@ -12857,7 +12947,7 @@
    "lon": -84.100932,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 202,
+   "domSource": 203,
    "source": "TVRMLS",
    "geo": "parcel",
    "county": "Blount",
@@ -12944,7 +13034,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 202
+   "daysListed": 203
   },
   {
    "id": "rf189428105",
@@ -12960,7 +13050,7 @@
    "lon": -84.622196,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 969,
+   "domSource": 970,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -13042,7 +13132,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 969
+   "daysListed": 970
   },
   {
    "id": "rf124700528",
@@ -13058,7 +13148,7 @@
    "lon": -83.670361,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 40,
+   "domSource": 41,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -13134,7 +13224,7 @@
    "convenienceLabel": "workable",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 40
+   "daysListed": 41
   },
   {
    "id": "rf206985617",
@@ -13150,7 +13240,7 @@
    "lon": -83.295601,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -13226,7 +13316,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf202668825",
@@ -13242,7 +13332,7 @@
    "lon": -84.479343,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 162,
+   "domSource": 163,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -13337,7 +13427,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 162
+   "daysListed": 163
   },
   {
    "id": "rf118962823",
@@ -13353,7 +13443,7 @@
    "lon": -83.289731,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 126,
+   "domSource": 127,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Grainger",
@@ -13436,7 +13526,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 126
+   "daysListed": 127
   },
   {
    "id": "rf87140260",
@@ -13452,7 +13542,7 @@
    "lon": -84.319684,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 139,
+   "domSource": 140,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -13529,7 +13619,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 139
+   "daysListed": 140
   },
   {
    "id": "rf206975644",
@@ -13545,7 +13635,7 @@
    "lon": -84.139198,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -13617,7 +13707,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf207378614",
@@ -13655,24 +13745,7 @@
      "price": 250000
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 41.0,
-   "driveReal": true,
-   "shopRoad": 7.0,
-   "shopMin": 6,
-   "shopName": "Walmart",
-   "shopCity": "Maryville",
-   "shopMi": 3.4,
-   "cityRoad": 12.1,
-   "cityMin": 10,
-   "cityName": "Maryville",
-   "cityPop": 31907,
-   "slope": 1.6,
-   "elev": 315,
-   "relief": 29,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf207378614.webp",
    "parcel": {
     "deedAc": 49.66,
     "owner": "LANDERS GRADY & MILDRED",
@@ -13687,6 +13760,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 12.1,
+   "cityMin": 10,
+   "cityName": "Maryville",
+   "cityPop": 31907,
+   "slope": 1.6,
+   "elev": 315,
+   "relief": 29,
+   "shopRoad": 7.0,
+   "shopMin": 6,
+   "shopName": "Walmart",
+   "shopCity": "Maryville",
+   "shopMi": 3.4,
+   "driveRoad": 41.0,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Maryville",
    "townPop": 31907,
    "townKind": "city",
@@ -13704,7 +13795,6 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "img": "photos/rf207378614.webp",
    "daysListed": 1
   },
   {
@@ -13721,7 +13811,7 @@
    "lon": -83.552975,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 46,
+   "domSource": 47,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -13793,7 +13883,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 46
+   "daysListed": 47
   },
   {
    "id": "rf206921654",
@@ -13809,7 +13899,7 @@
    "lon": -84.191133,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 71,
+   "domSource": 72,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -13879,7 +13969,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 71
+   "daysListed": 72
   },
   {
    "id": "rf207040772",
@@ -13895,7 +13985,7 @@
    "lon": -83.499391,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 27,
+   "domSource": 28,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -13967,7 +14057,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 27
+   "daysListed": 28
   },
   {
    "id": "rf62999890",
@@ -13983,7 +14073,7 @@
    "lon": -83.940841,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 78,
+   "domSource": 79,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -14053,7 +14143,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 78
+   "daysListed": 79
   },
   {
    "id": "rf103861514",
@@ -14069,7 +14159,7 @@
    "lon": -84.617121,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 266,
+   "domSource": 267,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -14156,7 +14246,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 266
+   "daysListed": 267
   },
   {
    "id": "rf87495400",
@@ -14172,7 +14262,7 @@
    "lon": -84.048598,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 132,
+   "domSource": 133,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -14254,7 +14344,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 132
+   "daysListed": 133
   },
   {
    "id": "rf205394532",
@@ -14270,7 +14360,7 @@
    "lon": -83.414336,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 102,
+   "domSource": 103,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -14353,7 +14443,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 102
+   "daysListed": 103
   },
   {
    "id": "rf207199997",
@@ -14369,7 +14459,7 @@
    "lon": -84.128733,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 14,
+   "domSource": 15,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -14441,7 +14531,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 14
+   "daysListed": 15
   },
   {
    "id": "rf119022464",
@@ -14457,7 +14547,7 @@
    "lon": -83.667909,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 122,
+   "domSource": 123,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Grainger",
@@ -14543,7 +14633,7 @@
    "convenienceLabel": "workable",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 122
+   "daysListed": 123
   },
   {
    "id": "rf205696884",
@@ -14559,7 +14649,7 @@
    "lon": -83.712605,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 81,
+   "domSource": 82,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -14624,7 +14714,7 @@
    "convenienceLabel": "workable",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 81
+   "daysListed": 82
   },
   {
    "id": "rf201378009",
@@ -14640,7 +14730,7 @@
    "lon": -84.28152,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 245,
+   "domSource": 246,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -14728,7 +14818,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 245
+   "daysListed": 246
   },
   {
    "id": "rf63004811",
@@ -14744,7 +14834,7 @@
    "lon": -83.854442,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 123,
+   "domSource": 124,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -14819,7 +14909,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 123
+   "daysListed": 124
   },
   {
    "id": "rf197635781",
@@ -14835,7 +14925,7 @@
    "lon": -84.054046,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 94,
+   "domSource": 95,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -14917,7 +15007,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 94
+   "daysListed": 95
   },
   {
    "id": "rf87163521",
@@ -14933,7 +15023,7 @@
    "lon": -83.938797,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 302,
+   "domSource": 303,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -15021,7 +15111,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 302
+   "daysListed": 303
   },
   {
    "id": "rf206927146",
@@ -15037,7 +15127,7 @@
    "lon": -84.33329,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 35,
+   "domSource": 36,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -15114,7 +15204,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 35
+   "daysListed": 36
   },
   {
    "id": "rf87182084",
@@ -15130,7 +15220,7 @@
    "lon": -84.057769,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 78,
+   "domSource": 79,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -15202,7 +15292,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 78
+   "daysListed": 79
   },
   {
    "id": "rf87495233",
@@ -15218,7 +15308,7 @@
    "lon": -84.22001,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 235,
+   "domSource": 236,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -15290,7 +15380,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 235
+   "daysListed": 236
   },
   {
    "id": "rf103002969",
@@ -15306,7 +15396,7 @@
    "lon": -83.745643,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 2,
+   "domSource": 3,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -15378,7 +15468,7 @@
    "convenienceLabel": "workable",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 2
+   "daysListed": 3
   },
   {
    "id": "rf103861508",
@@ -15394,7 +15484,7 @@
    "lon": -84.618224,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 274,
+   "domSource": 275,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -15477,7 +15567,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 274
+   "daysListed": 275
   },
   {
    "id": "rf62978374",
@@ -15493,7 +15583,7 @@
    "lon": -83.710124,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 259,
+   "domSource": 260,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -15565,7 +15655,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 259
+   "daysListed": 260
   },
   {
    "id": "rf200123805",
@@ -15581,7 +15671,7 @@
    "lon": -83.433771,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 21,
+   "domSource": 22,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -15653,7 +15743,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 21
+   "daysListed": 22
   },
   {
    "id": "rf62846841",
@@ -15669,7 +15759,7 @@
    "lon": -84.5167,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 770,
+   "domSource": 771,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -15746,7 +15836,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 770
+   "daysListed": 771
   },
   {
    "id": "rf103356313",
@@ -15762,7 +15852,7 @@
    "lon": -84.487133,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 69,
+   "domSource": 70,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -15834,7 +15924,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 69
+   "daysListed": 70
   },
   {
    "id": "rf206921681",
@@ -15850,7 +15940,7 @@
    "lon": -84.165096,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 35,
+   "domSource": 36,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -15922,7 +16012,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 35
+   "daysListed": 36
   },
   {
    "id": "rf104532208",
@@ -15938,7 +16028,7 @@
    "lon": -84.180813,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 193,
+   "domSource": 194,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -16011,7 +16101,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 193
+   "daysListed": 194
   },
   {
    "id": "rf205703126",
@@ -16027,7 +16117,7 @@
    "lon": -83.97101,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 80,
+   "domSource": 81,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -16104,7 +16194,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 80
+   "daysListed": 81
   },
   {
    "id": "rf104531047",
@@ -16120,7 +16210,7 @@
    "lon": -84.180436,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 193,
+   "domSource": 194,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -16196,7 +16286,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 193
+   "daysListed": 194
   },
   {
    "id": "rf102982066",
@@ -16212,7 +16302,7 @@
    "lon": -84.321693,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 308,
+   "domSource": 309,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -16295,7 +16385,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 308
+   "daysListed": 309
   },
   {
    "id": "rf197048683",
@@ -16311,7 +16401,7 @@
    "lon": -83.836235,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 81,
+   "domSource": 82,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -16387,7 +16477,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 81
+   "daysListed": 82
   },
   {
    "id": "rf174440465",
@@ -16403,7 +16493,7 @@
    "lon": -83.358643,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 578,
+   "domSource": 579,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -16485,7 +16575,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 578
+   "daysListed": 579
   },
   {
    "id": "rf196036543",
@@ -16501,7 +16591,7 @@
    "lon": -83.931579,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 553,
+   "domSource": 554,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -16584,7 +16674,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 553
+   "daysListed": 554
   },
   {
    "id": "rf62967998",
@@ -16600,7 +16690,7 @@
    "lon": -84.527003,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 253,
+   "domSource": 254,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -16672,7 +16762,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 253
+   "daysListed": 254
   },
   {
    "id": "rf87573653",
@@ -16688,7 +16778,7 @@
    "lon": -84.172018,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 21,
+   "domSource": 22,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -16760,7 +16850,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 21
+   "daysListed": 22
   },
   {
    "id": "rf124653228",
@@ -16776,7 +16866,7 @@
    "lon": -83.435712,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 358,
+   "domSource": 359,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -16861,7 +16951,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 358
+   "daysListed": 359
   },
   {
    "id": "rf205703108",
@@ -16877,7 +16967,7 @@
    "lon": -83.9706,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 80,
+   "domSource": 81,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -16949,7 +17039,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 80
+   "daysListed": 81
   },
   {
    "id": "rf206233623",
@@ -16965,7 +17055,7 @@
    "lon": -84.532936,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 63,
+   "domSource": 64,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -17037,7 +17127,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 63
+   "daysListed": 64
   },
   {
    "id": "rf62988300",
@@ -17053,7 +17143,7 @@
    "lon": -84.183685,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 77,
+   "domSource": 78,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -17140,7 +17230,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 77
+   "daysListed": 78
   },
   {
    "id": "rf104531046",
@@ -17156,7 +17246,7 @@
    "lon": -84.179184,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 193,
+   "domSource": 194,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -17241,7 +17331,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 193
+   "daysListed": 194
   },
   {
    "id": "rf163516072",
@@ -17257,7 +17347,7 @@
    "lon": -83.964864,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 106,
+   "domSource": 107,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -17338,7 +17428,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 106
+   "daysListed": 107
   },
   {
    "id": "rf87496927",
@@ -17354,7 +17444,7 @@
    "lon": -84.096408,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 536,
+   "domSource": 537,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -17437,7 +17527,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 536
+   "daysListed": 537
   },
   {
    "id": "rf163367925",
@@ -17453,7 +17543,7 @@
    "lon": -83.894948,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 55,
+   "domSource": 56,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -17523,7 +17613,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 55
+   "daysListed": 56
   },
   {
    "id": "rf192207969",
@@ -17539,7 +17629,7 @@
    "lon": -84.143103,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 230,
+   "domSource": 231,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -17622,7 +17712,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 230
+   "daysListed": 231
   },
   {
    "id": "rf105454860",
@@ -17638,7 +17728,7 @@
    "lon": -84.604849,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 75,
+   "domSource": 76,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -17715,7 +17805,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 75
+   "daysListed": 76
   },
   {
    "id": "rf192692715",
@@ -17731,7 +17821,7 @@
    "lon": -83.788404,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 16,
+   "domSource": 17,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -17796,7 +17886,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 16
+   "daysListed": 17
   },
   {
    "id": "rf206697771",
@@ -17812,7 +17902,7 @@
    "lon": -84.482023,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 338,
+   "domSource": 339,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -17884,7 +17974,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 338
+   "daysListed": 339
   },
   {
    "id": "rf182481007",
@@ -17900,7 +17990,7 @@
    "lon": -84.163564,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 100,
+   "domSource": 101,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -17983,7 +18073,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 100
+   "daysListed": 101
   },
   {
    "id": "rf206362910",
@@ -17999,7 +18089,7 @@
    "lon": -84.399441,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 60,
+   "domSource": 61,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -18071,7 +18161,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 60
+   "daysListed": 61
   },
   {
    "id": "rf189430457",
@@ -18087,7 +18177,7 @@
    "lon": -84.429939,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 199,
+   "domSource": 200,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -18169,7 +18259,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 199
+   "daysListed": 200
   },
   {
    "id": "rf103359890",
@@ -18185,7 +18275,7 @@
    "lon": -84.438357,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 44,
+   "domSource": 45,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -18257,7 +18347,7 @@
    "convenienceLabel": "workable",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 44
+   "daysListed": 45
   },
   {
    "id": "rf195670157",
@@ -18273,7 +18363,7 @@
    "lon": -83.876765,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 585,
+   "domSource": 586,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -18356,7 +18446,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 585
+   "daysListed": 586
   },
   {
    "id": "rf179083170",
@@ -18372,7 +18462,7 @@
    "lon": -83.751875,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 215,
+   "domSource": 216,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -18453,7 +18543,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 215
+   "daysListed": 216
   },
   {
    "id": "rf87189826",
@@ -18469,7 +18559,7 @@
    "lon": -84.006063,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 13,
+   "domSource": 14,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -18541,7 +18631,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 13
+   "daysListed": 14
   },
   {
    "id": "rf198592589",
@@ -18557,7 +18647,7 @@
    "lon": -84.122797,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 48,
+   "domSource": 49,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -18634,7 +18724,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 48
+   "daysListed": 49
   },
   {
    "id": "rf191768831",
@@ -18650,7 +18740,7 @@
    "lon": -83.477121,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 166,
+   "domSource": 167,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -18732,7 +18822,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 166
+   "daysListed": 167
   },
   {
    "id": "rf103871248",
@@ -18748,7 +18838,7 @@
    "lon": -84.378749,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 157,
+   "domSource": 158,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -18827,7 +18917,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 157
+   "daysListed": 158
   },
   {
    "id": "rf182524652",
@@ -18843,7 +18933,7 @@
    "lon": -83.488099,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 55,
+   "domSource": 56,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -18915,7 +19005,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 55
+   "daysListed": 56
   },
   {
    "id": "rf206853585",
@@ -18931,7 +19021,7 @@
    "lon": -83.505044,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 41,
+   "domSource": 42,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -19003,7 +19093,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 41
+   "daysListed": 42
   },
   {
    "id": "rf62891220",
@@ -19019,7 +19109,7 @@
    "lon": -84.480946,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 277,
+   "domSource": 278,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -19096,7 +19186,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 277
+   "daysListed": 278
   },
   {
    "id": "rf206919994",
@@ -19112,7 +19202,7 @@
    "lon": -84.317044,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 36,
+   "domSource": 37,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -19184,7 +19274,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 36
+   "daysListed": 37
   },
   {
    "id": "rf189413736",
@@ -19200,7 +19290,7 @@
    "lon": -84.403063,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 392,
+   "domSource": 393,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -19282,7 +19372,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 392
+   "daysListed": 393
   },
   {
    "id": "rf172596293",
@@ -19298,7 +19388,7 @@
    "lon": -83.480227,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 75,
+   "domSource": 76,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -19375,7 +19465,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 75
+   "daysListed": 76
   },
   {
    "id": "rf87569373",
@@ -19391,7 +19481,7 @@
    "lon": -84.144589,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 193,
+   "domSource": 194,
    "source": "GCAR",
    "geo": "parcel",
    "county": "Anderson",
@@ -19474,7 +19564,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 193
+   "daysListed": 194
   },
   {
    "id": "rf87144509",
@@ -19490,7 +19580,7 @@
    "lon": -84.304861,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 54,
+   "domSource": 55,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -19567,7 +19657,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 54
+   "daysListed": 55
   },
   {
    "id": "rf192895764",
@@ -19583,7 +19673,7 @@
    "lon": -84.007492,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 112,
+   "domSource": 113,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -19657,7 +19747,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 112
+   "daysListed": 113
   },
   {
    "id": "rf206019891",
@@ -19673,7 +19763,7 @@
    "lon": -83.814099,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 75,
+   "domSource": 76,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -19761,7 +19851,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 75
+   "daysListed": 76
   },
   {
    "id": "rf87563613",
@@ -19777,7 +19867,7 @@
    "lon": -84.16307,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 177,
+   "domSource": 178,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -19856,7 +19946,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 177
+   "daysListed": 178
   },
   {
    "id": "rf206833185",
@@ -19872,7 +19962,7 @@
    "lon": -84.69288,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 43,
+   "domSource": 44,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -19944,7 +20034,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 43
+   "daysListed": 44
   },
   {
    "id": "rf198696554",
@@ -19960,7 +20050,7 @@
    "lon": -84.34944,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 322,
+   "domSource": 323,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -19982,24 +20072,7 @@
      "price": 89000
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 65.8,
-   "driveReal": true,
-   "shopRoad": 3.6,
-   "shopMin": 3,
-   "shopName": "Walmart",
-   "shopCity": "Madisonville",
-   "shopMi": 0.8,
-   "cityRoad": 3.1,
-   "cityMin": 3,
-   "cityName": "Madisonville",
-   "cityPop": 4464,
-   "slope": 5.5,
-   "elev": 338,
-   "relief": 46,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf198696554.webp",
    "parcel": {
     "deedAc": 1.1,
     "owner": "HARTLEY KRISTINE ETVIR DONALD B BROWDER",
@@ -20014,6 +20087,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 3.1,
+   "cityMin": 3,
+   "cityName": "Madisonville",
+   "cityPop": 4464,
+   "slope": 5.5,
+   "elev": 338,
+   "relief": 46,
+   "shopRoad": 3.6,
+   "shopMin": 3,
+   "shopName": "Walmart",
+   "shopCity": "Madisonville",
+   "shopMi": 0.8,
+   "driveRoad": 65.8,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Madisonville",
    "townPop": 4464,
    "townKind": "village",
@@ -20031,8 +20122,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 3,
    "_convV": 3,
-   "img": "photos/rf198696554.webp",
-   "daysListed": 322
+   "daysListed": 323
   },
   {
    "id": "rf124489613",
@@ -20048,7 +20138,7 @@
    "lon": -83.637767,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 68,
+   "domSource": 69,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -20120,7 +20210,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 68
+   "daysListed": 69
   },
   {
    "id": "rf207306719",
@@ -20136,7 +20226,7 @@
    "lon": -83.78304,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 5,
+   "domSource": 6,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -20158,24 +20248,7 @@
      "price": 45000
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 17.7,
-   "driveReal": true,
-   "shopRoad": 3.1,
-   "shopMin": 3,
-   "shopName": "Food City",
-   "shopCity": "Knoxville",
-   "shopMi": 0.6,
-   "cityRoad": 17.3,
-   "cityMin": 15,
-   "cityName": "Knoxville",
-   "cityPop": 190740,
-   "slope": 2.1,
-   "elev": 294,
-   "relief": 23,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf207306719.webp",
    "parcel": {},
    "water": {
     "streams": [],
@@ -20183,6 +20256,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 17.3,
+   "cityMin": 15,
+   "cityName": "Knoxville",
+   "cityPop": 190740,
+   "slope": 2.1,
+   "elev": 294,
+   "relief": 23,
+   "shopRoad": 3.1,
+   "shopMin": 3,
+   "shopName": "Food City",
+   "shopCity": "Knoxville",
+   "shopMi": 0.6,
+   "driveRoad": 17.7,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Mascot",
    "townPop": 2717,
    "townKind": "village",
@@ -20200,8 +20291,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "img": "photos/rf207306719.webp",
-   "daysListed": 5
+   "daysListed": 6
   },
   {
    "id": "rf206833424",
@@ -20217,7 +20307,7 @@
    "lon": -84.693035,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 43,
+   "domSource": 44,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -20289,7 +20379,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 43
+   "daysListed": 44
   },
   {
    "id": "rf206197728",
@@ -20305,7 +20395,7 @@
    "lon": -83.428849,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 65,
+   "domSource": 66,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -20377,7 +20467,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 65
+   "daysListed": 66
   },
   {
    "id": "rf205325560",
@@ -20393,7 +20483,7 @@
    "lon": -83.870785,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 105,
+   "domSource": 106,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -20466,7 +20556,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 105
+   "daysListed": 106
   },
   {
    "id": "rf124610778",
@@ -20482,7 +20572,7 @@
    "lon": -83.43761,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 361,
+   "domSource": 362,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -20554,7 +20644,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 361
+   "daysListed": 362
   },
   {
    "id": "rf170014546",
@@ -20570,7 +20660,7 @@
    "lon": -83.95927,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 169,
+   "domSource": 170,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -20650,7 +20740,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 169
+   "daysListed": 170
   },
   {
    "id": "rf78792214",
@@ -20666,7 +20756,7 @@
    "lon": -84.031405,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 278,
+   "domSource": 279,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -20749,7 +20839,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 278
+   "daysListed": 279
   },
   {
    "id": "rf102125605",
@@ -20765,7 +20855,7 @@
    "lon": -84.492479,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 110,
+   "domSource": 111,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -20844,7 +20934,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 110
+   "daysListed": 111
   },
   {
    "id": "rf163526254",
@@ -20860,7 +20950,7 @@
    "lon": -84.001437,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 116,
+   "domSource": 117,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -20930,7 +21020,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 116
+   "daysListed": 117
   },
   {
    "id": "rf206636316",
@@ -20946,7 +21036,7 @@
    "lon": -83.570557,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 55,
+   "domSource": 56,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Sevier",
@@ -21027,7 +21117,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 55
+   "daysListed": 56
   },
   {
    "id": "rf199389136",
@@ -21043,7 +21133,7 @@
    "lon": -83.478882,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 383,
+   "domSource": 384,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -21116,7 +21206,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 383
+   "daysListed": 384
   },
   {
    "id": "rf62971287",
@@ -21132,7 +21222,7 @@
    "lon": -84.314547,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 837,
+   "domSource": 838,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -21210,7 +21300,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 837
+   "daysListed": 838
   },
   {
    "id": "rf160509665",
@@ -21226,7 +21316,7 @@
    "lon": -83.957819,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 301,
+   "domSource": 302,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -21304,7 +21394,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 301
+   "daysListed": 302
   },
   {
    "id": "rf163414151",
@@ -21320,7 +21410,7 @@
    "lon": -83.917546,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 144,
+   "domSource": 145,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -21396,7 +21486,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 144
+   "daysListed": 145
   },
   {
    "id": "rf205692533",
@@ -21412,7 +21502,7 @@
    "lon": -83.470095,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 81,
+   "domSource": 82,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -21489,7 +21579,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 81
+   "daysListed": 82
   },
   {
    "id": "rf163359576",
@@ -21505,7 +21595,7 @@
    "lon": -83.93613,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 229,
+   "domSource": 230,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -21585,7 +21675,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 229
+   "daysListed": 230
   },
   {
    "id": "rf201836363",
@@ -21601,7 +21691,7 @@
    "lon": -84.322456,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 215,
+   "domSource": 216,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -21683,7 +21773,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 215
+   "daysListed": 216
   },
   {
    "id": "rf87536940",
@@ -21699,7 +21789,7 @@
    "lon": -84.370016,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 100,
+   "domSource": 101,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Morgan",
@@ -21771,7 +21861,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 100
+   "daysListed": 101
   },
   {
    "id": "rf204427386",
@@ -21787,7 +21877,7 @@
    "lon": -84.085535,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 130,
+   "domSource": 131,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -21879,7 +21969,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 130
+   "daysListed": 131
   },
   {
    "id": "rf163414278",
@@ -21895,7 +21985,7 @@
    "lon": -83.951193,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 192,
+   "domSource": 193,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -21970,7 +22060,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 192
+   "daysListed": 193
   },
   {
    "id": "cl1a18805840",
@@ -22167,7 +22257,7 @@
    "lon": -84.045663,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 50,
+   "domSource": 51,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -22239,7 +22329,7 @@
    "convenienceLabel": "workable",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 50
+   "daysListed": 51
   },
   {
    "id": "rf206921653",
@@ -22255,7 +22345,7 @@
    "lon": -84.191133,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 71,
+   "domSource": 72,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -22325,7 +22415,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 71
+   "daysListed": 72
   },
   {
    "id": "rf193224080",
@@ -22341,7 +22431,7 @@
    "lon": -83.900333,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 250,
+   "domSource": 251,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -22416,7 +22506,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 250
+   "daysListed": 251
   },
   {
    "id": "rf118986242",
@@ -22432,7 +22522,7 @@
    "lon": -83.292157,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 495,
+   "domSource": 496,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Grainger",
@@ -22515,7 +22605,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 495
+   "daysListed": 496
   },
   {
    "id": "rf163481811",
@@ -22531,7 +22621,7 @@
    "lon": -83.908657,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 237,
+   "domSource": 238,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -22606,7 +22696,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 237
+   "daysListed": 238
   },
   {
    "id": "rf63023593",
@@ -22622,7 +22712,7 @@
    "lon": -84.318816,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 137,
+   "domSource": 138,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -22701,7 +22791,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 137
+   "daysListed": 138
   },
   {
    "id": "rf62985971",
@@ -22717,7 +22807,7 @@
    "lon": -84.01243,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 54,
+   "domSource": 55,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -22787,7 +22877,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 54
+   "daysListed": 55
   },
   {
    "id": "rf107682789",
@@ -22803,7 +22893,7 @@
    "lon": -84.18625,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 71,
+   "domSource": 72,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -22891,7 +22981,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 71
+   "daysListed": 72
   },
   {
    "id": "rf124687447",
@@ -22907,7 +22997,7 @@
    "lon": -83.549886,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 223,
+   "domSource": 224,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -22994,7 +23084,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 223
+   "daysListed": 224
   },
   {
    "id": "rf172485139",
@@ -23010,7 +23100,7 @@
    "lon": -84.062002,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 11,
+   "domSource": 12,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -23082,7 +23172,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 11
+   "daysListed": 12
   },
   {
    "id": "rf173309331",
@@ -23098,7 +23188,7 @@
    "lon": -84.062304,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 11,
+   "domSource": 12,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -23170,7 +23260,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 11
+   "daysListed": 12
   },
   {
    "id": "rf195339811",
@@ -23186,7 +23276,7 @@
    "lon": -84.197444,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 134,
+   "domSource": 135,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -23269,7 +23359,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 134
+   "daysListed": 135
   },
   {
    "id": "rf174289545",
@@ -23285,7 +23375,7 @@
    "lon": -83.552775,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 129,
+   "domSource": 130,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -23370,7 +23460,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 129
+   "daysListed": 130
   },
   {
    "id": "rf104531384",
@@ -23386,7 +23476,7 @@
    "lon": -84.07444,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 70,
+   "domSource": 71,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -23463,7 +23553,7 @@
    "convenienceLabel": "workable",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 70
+   "daysListed": 71
   },
   {
    "id": "rf206921648",
@@ -23479,7 +23569,7 @@
    "lon": -84.191133,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 71,
+   "domSource": 72,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -23549,7 +23639,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 71
+   "daysListed": 72
   },
   {
    "id": "rf111323350",
@@ -23565,7 +23655,7 @@
    "lon": -83.75283,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 110,
+   "domSource": 111,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -23640,7 +23730,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 110
+   "daysListed": 111
   },
   {
    "id": "rf206742611",
@@ -23656,7 +23746,7 @@
    "lon": -84.017351,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 46,
+   "domSource": 47,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -23726,7 +23816,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 46
+   "daysListed": 47
   },
   {
    "id": "rf102948167",
@@ -23742,7 +23832,7 @@
    "lon": -84.033583,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -23812,7 +23902,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf192509985",
@@ -23828,7 +23918,7 @@
    "lon": -83.278551,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 134,
+   "domSource": 135,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Grainger",
@@ -23911,7 +24001,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 134
+   "daysListed": 135
   },
   {
    "id": "rf194508737",
@@ -23927,7 +24017,7 @@
    "lon": -83.417652,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 13,
+   "domSource": 14,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Jefferson",
@@ -23992,7 +24082,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 13
+   "daysListed": 14
   },
   {
    "id": "rf87563698",
@@ -24008,7 +24098,7 @@
    "lon": -84.026316,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 342,
+   "domSource": 343,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -24083,7 +24173,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 342
+   "daysListed": 343
   },
   {
    "id": "rf102957383",
@@ -24099,7 +24189,7 @@
    "lon": -83.899744,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 64,
+   "domSource": 65,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -24169,7 +24259,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 64
+   "daysListed": 65
   },
   {
    "id": "rf103354698",
@@ -24185,7 +24275,7 @@
    "lon": -84.321965,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 315,
+   "domSource": 316,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -24268,7 +24358,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 315
+   "daysListed": 316
   },
   {
    "id": "rf102118485",
@@ -24284,7 +24374,7 @@
    "lon": -83.744016,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 75,
+   "domSource": 76,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -24356,7 +24446,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 75
+   "daysListed": 76
   },
   {
    "id": "rf189726494",
@@ -24372,7 +24462,7 @@
    "lon": -84.418279,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 68,
+   "domSource": 69,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -24449,7 +24539,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 68
+   "daysListed": 69
   },
   {
    "id": "rf207335871",
@@ -24465,7 +24555,7 @@
    "lon": -83.529948,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 3,
+   "domSource": 4,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Sevier",
@@ -24537,7 +24627,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 3
+   "daysListed": 4
   },
   {
    "id": "rf119055041",
@@ -24553,7 +24643,7 @@
    "lon": -83.293107,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 266,
+   "domSource": 267,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Grainger",
@@ -24633,7 +24723,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 266
+   "daysListed": 267
   },
   {
    "id": "rf102951711",
@@ -24649,7 +24739,7 @@
    "lon": -83.873005,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 28,
+   "domSource": 29,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -24714,7 +24804,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 28
+   "daysListed": 29
   },
   {
    "id": "rf64332929",
@@ -24730,7 +24820,7 @@
    "lon": -83.552482,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 129,
+   "domSource": 130,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -24814,7 +24904,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 129
+   "daysListed": 130
   },
   {
    "id": "rf163446032",
@@ -24830,7 +24920,7 @@
    "lon": -83.876426,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 140,
+   "domSource": 141,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -24904,7 +24994,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 140
+   "daysListed": 141
   },
   {
    "id": "rf163560086",
@@ -24920,7 +25010,7 @@
    "lon": -83.724803,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 200,
+   "domSource": 201,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -24999,7 +25089,7 @@
    "convenienceLabel": "workable",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 200
+   "daysListed": 201
   },
   {
    "id": "rf103864842",
@@ -25015,7 +25105,7 @@
    "lon": -84.535458,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -25087,7 +25177,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf188373985",
@@ -25103,7 +25193,7 @@
    "lon": -83.845834,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 197,
+   "domSource": 198,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -25173,7 +25263,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 197
+   "daysListed": 198
   },
   {
    "id": "rf207362253",
@@ -25189,7 +25279,7 @@
    "lon": -83.831975,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 1,
+   "domSource": 2,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -25261,7 +25351,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 1
+   "daysListed": 2
   },
   {
    "id": "rf202753987",
@@ -25277,7 +25367,7 @@
    "lon": -84.061733,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 157,
+   "domSource": 158,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -25366,7 +25456,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 157
+   "daysListed": 158
   },
   {
    "id": "rf103359106",
@@ -25382,7 +25472,7 @@
    "lon": -84.249205,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 186,
+   "domSource": 187,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -25463,7 +25553,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 186
+   "daysListed": 187
   },
   {
    "id": "rf206739849",
@@ -25479,7 +25569,7 @@
    "lon": -83.496448,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 47,
+   "domSource": 48,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -25555,7 +25645,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 47
+   "daysListed": 48
   },
   {
    "id": "rf202657561",
@@ -25571,7 +25661,7 @@
    "lon": -83.970156,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 193,
+   "domSource": 194,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -25644,7 +25734,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 193
+   "daysListed": 194
   },
   {
    "id": "rf206617145",
@@ -25749,7 +25839,7 @@
    "lon": -84.3193,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 158,
+   "domSource": 159,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -25821,7 +25911,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 158
+   "daysListed": 159
   },
   {
    "id": "rf206742603",
@@ -25837,7 +25927,7 @@
    "lon": -84.017351,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 46,
+   "domSource": 47,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -25907,7 +25997,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 46
+   "daysListed": 47
   },
   {
    "id": "rf103359111",
@@ -25923,7 +26013,7 @@
    "lon": -84.249918,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 186,
+   "domSource": 187,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -26004,7 +26094,7 @@
    "convenienceLabel": "workable",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 186
+   "daysListed": 187
   },
   {
    "id": "rf87499145",
@@ -26020,7 +26110,7 @@
    "lon": -84.249599,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 186,
+   "domSource": 187,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -26093,7 +26183,7 @@
    "convenienceLabel": "workable",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 186
+   "daysListed": 187
   },
   {
    "id": "rf205388500",
@@ -26109,7 +26199,7 @@
    "lon": -84.069875,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 102,
+   "domSource": 103,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -26185,7 +26275,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 102
+   "daysListed": 103
   },
   {
    "id": "rf132027240",
@@ -26201,7 +26291,7 @@
    "lon": -84.111786,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 69,
+   "domSource": 70,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -26273,7 +26363,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 69
+   "daysListed": 70
   },
   {
    "id": "rf87525044",
@@ -26289,7 +26379,7 @@
    "lon": -84.557477,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 320,
+   "domSource": 321,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -26376,7 +26466,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 320
+   "daysListed": 321
   },
   {
    "id": "rf207311040",
@@ -26392,7 +26482,7 @@
    "lon": -83.783081,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 5,
+   "domSource": 6,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -26414,24 +26504,7 @@
      "price": 45000
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 17.7,
-   "driveReal": true,
-   "shopRoad": 3.1,
-   "shopMin": 3,
-   "shopName": "Food City",
-   "shopCity": "Knoxville",
-   "shopMi": 0.6,
-   "cityRoad": 17.3,
-   "cityMin": 15,
-   "cityName": "Knoxville",
-   "cityPop": 190740,
-   "slope": 2.3,
-   "elev": 297,
-   "relief": 23,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf207311040.webp",
    "parcel": {},
    "water": {
     "streams": [],
@@ -26439,6 +26512,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 17.3,
+   "cityMin": 15,
+   "cityName": "Knoxville",
+   "cityPop": 190740,
+   "slope": 2.3,
+   "elev": 297,
+   "relief": 23,
+   "shopRoad": 3.1,
+   "shopMin": 3,
+   "shopName": "Food City",
+   "shopCity": "Knoxville",
+   "shopMi": 0.6,
+   "driveRoad": 17.7,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Mascot",
    "townPop": 2717,
    "townKind": "village",
@@ -26456,8 +26547,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "img": "photos/rf207311040.webp",
-   "daysListed": 5
+   "daysListed": 6
   },
   {
    "id": "rf103871539",
@@ -26473,7 +26563,7 @@
    "lon": -84.537607,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 172,
+   "domSource": 173,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -26549,7 +26639,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 172
+   "daysListed": 173
   },
   {
    "id": "rf104530143",
@@ -26565,7 +26655,7 @@
    "lon": -84.069929,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 134,
+   "domSource": 135,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -26656,7 +26746,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 134
+   "daysListed": 135
   },
   {
    "id": "rf62999611",
@@ -26672,7 +26762,7 @@
    "lon": -83.991848,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 35,
+   "domSource": 36,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -26737,7 +26827,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 35
+   "daysListed": 36
   },
   {
    "id": "rf207091529",
@@ -26753,7 +26843,7 @@
    "lon": -84.697217,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 24,
+   "domSource": 25,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -26825,7 +26915,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 24
+   "daysListed": 25
   },
   {
    "id": "rf205549088",
@@ -26841,7 +26931,7 @@
    "lon": -83.684719,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 91,
+   "domSource": 92,
    "source": "ForSaleByOwner.com",
    "geo": "parcel",
    "county": "Sevier",
@@ -26913,7 +27003,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 91
+   "daysListed": 92
   },
   {
    "id": "rf163610280",
@@ -26929,7 +27019,7 @@
    "lon": -83.897469,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 180,
+   "domSource": 181,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27002,7 +27092,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 180
+   "daysListed": 181
   },
   {
    "id": "rf62995842",
@@ -27018,7 +27108,7 @@
    "lon": -83.910815,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 25,
+   "domSource": 26,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27083,7 +27173,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 25
+   "daysListed": 26
   },
   {
    "id": "rf142980422",
@@ -27099,7 +27189,7 @@
    "lon": -83.99273,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 192,
+   "domSource": 193,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27172,7 +27262,95 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 192
+   "daysListed": 193
+  },
+  {
+   "id": "rf62977391",
+   "mls": "1361303",
+   "acres": 0.63,
+   "price": 79000,
+   "address": "1055 Houston Springs Rd",
+   "town": "Greenback",
+   "zip": "37742",
+   "url": "https://www.redfin.com/TN/Greenback/1055-Houston-Springs-Rd-37742/home/62977391",
+   "photo": "https://ssl.cdn-redfin.com/photo/177/islphoto/303/genIslnoResize.1361303_0.webp",
+   "lat": 35.688393,
+   "lon": -84.11381,
+   "hoa": 0,
+   "hoaKnown": true,
+   "domSource": 40,
+   "source": "Knoxville MLS",
+   "geo": "parcel",
+   "county": "Blount",
+   "ppa": 125397,
+   "miles": 21.7,
+   "drive": 44,
+   "groceryMi": 6.0,
+   "groceryMin": 10,
+   "groceryName": "Walmart Supercenter",
+   "status": "active",
+   "bandIdx": 4,
+   "color": "#8C3B3B",
+   "bandLabel": "$17k+",
+   "missCount": 0,
+   "firstSeen": "2026-12-16",
+   "priceHistory": [
+    {
+     "date": "2026-12-16",
+     "price": 79000
+    }
+   ],
+   "lastSeen": "2026-12-16",
+   "driveRoad": 51.5,
+   "driveReal": true,
+   "shopRoad": 17.9,
+   "shopMin": 15,
+   "shopName": "Walmart",
+   "shopCity": "Maryville",
+   "shopMi": 6.0,
+   "cityRoad": 22.6,
+   "cityMin": 19,
+   "cityName": "Maryville",
+   "cityPop": 31907,
+   "slope": 1.0,
+   "elev": 300,
+   "relief": 18,
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "parcel": {
+    "deedAc": 0.63,
+    "owner": "ROBERTS BRENT D & KIMBERLY D",
+    "parcelId": "005 089A B 00900 000 2027",
+    "assessor": "https://tnmap.tn.gov/assessment/#/parcel/005089A%20B%2000900",
+    "match": "acreage match",
+    "hasGeom": true
+   },
+   "water": {
+    "streams": [],
+    "lakes": [],
+    "how": "near pin",
+    "stream": false
+   },
+   "townName": "Tellico Village",
+   "townPop": 7311,
+   "townKind": "village",
+   "townMi": 8.2,
+   "hospitalMi": 9.9,
+   "clinicMi": 9.4,
+   "pharmacyMi": 5.9,
+   "hardwareMi": 7.6,
+   "farmMi": null,
+   "fuelMi": 1.9,
+   "restaurants10": 45,
+   "schools10": 29,
+   "fuel5": 2,
+   "convenience": 4,
+   "convenienceLabel": "convenient",
+   "_convShop": 15,
+   "_convV": 3,
+   "img": "photos/rf62977391.webp",
+   "daysListed": 40
   },
   {
    "id": "rf163604160",
@@ -27188,7 +27366,7 @@
    "lon": -84.110605,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 63,
+   "domSource": 64,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27253,7 +27431,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 63
+   "daysListed": 64
   },
   {
    "id": "rf207020203",
@@ -27269,7 +27447,7 @@
    "lon": -83.781706,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 48,
+   "domSource": 49,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -27341,7 +27519,7 @@
    "convenienceLabel": "workable",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 48
+   "daysListed": 49
   },
   {
    "id": "rf87174238",
@@ -27357,7 +27535,7 @@
    "lon": -84.035936,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 257,
+   "domSource": 258,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -27439,7 +27617,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 257
+   "daysListed": 258
   },
   {
    "id": "rf163367816",
@@ -27455,7 +27633,7 @@
    "lon": -83.876534,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 181,
+   "domSource": 182,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27530,7 +27708,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 181
+   "daysListed": 182
   },
   {
    "id": "rf62994500",
@@ -27546,7 +27724,7 @@
    "lon": -84.414101,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 337,
+   "domSource": 338,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -27632,7 +27810,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 337
+   "daysListed": 338
   },
   {
    "id": "rf163372758",
@@ -27648,7 +27826,7 @@
    "lon": -83.952983,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 57,
+   "domSource": 58,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27717,7 +27895,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 57
+   "daysListed": 58
   },
   {
    "id": "rf163373229",
@@ -27733,7 +27911,7 @@
    "lon": -83.879462,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -27807,7 +27985,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf203668521",
@@ -27823,7 +28001,7 @@
    "lon": -84.119947,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 134,
+   "domSource": 135,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -27889,7 +28067,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 134
+   "daysListed": 135
   },
   {
    "id": "rf87502228",
@@ -27905,7 +28083,7 @@
    "lon": -84.360809,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 994,
+   "domSource": 995,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -27988,7 +28166,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 994
+   "daysListed": 995
   },
   {
    "id": "rf207091558",
@@ -28004,7 +28182,7 @@
    "lon": -84.698382,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 24,
+   "domSource": 25,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -28076,7 +28254,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 24
+   "daysListed": 25
   },
   {
    "id": "rf207091542",
@@ -28092,7 +28270,7 @@
    "lon": -84.697026,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 24,
+   "domSource": 25,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -28164,7 +28342,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 24
+   "daysListed": 25
   },
   {
    "id": "rf163551375",
@@ -28180,7 +28358,7 @@
    "lon": -83.864609,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 176,
+   "domSource": 177,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -28256,7 +28434,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 176
+   "daysListed": 177
   },
   {
    "id": "rf205703050",
@@ -28272,7 +28450,7 @@
    "lon": -84.088024,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 80,
+   "domSource": 81,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -28348,7 +28526,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 80
+   "daysListed": 81
   },
   {
    "id": "rf204355026",
@@ -28364,7 +28542,7 @@
    "lon": -84.085535,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 132,
+   "domSource": 133,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -28450,7 +28628,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 132
+   "daysListed": 133
   },
   {
    "id": "rf163407734",
@@ -28466,7 +28644,7 @@
    "lon": -83.954177,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 47,
+   "domSource": 48,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -28531,7 +28709,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 47
+   "daysListed": 48
   },
   {
    "id": "rf163610218",
@@ -28547,7 +28725,7 @@
    "lon": -83.888837,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 21,
+   "domSource": 22,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -28612,7 +28790,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 21
+   "daysListed": 22
   },
   {
    "id": "rf198736279",
@@ -28628,7 +28806,7 @@
    "lon": -84.311017,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 157,
+   "domSource": 158,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -28705,7 +28883,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 157
+   "daysListed": 158
   },
   {
    "id": "rf206107882",
@@ -28721,7 +28899,7 @@
    "lon": -83.63449,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 71,
+   "domSource": 72,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -28793,7 +28971,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 71
+   "daysListed": 72
   },
   {
    "id": "rf163479341",
@@ -28809,7 +28987,7 @@
    "lon": -83.923361,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -28882,7 +29060,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf207020376",
@@ -28898,7 +29076,7 @@
    "lon": -83.343644,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 29,
+   "domSource": 30,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Grainger",
@@ -28973,7 +29151,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 29
+   "daysListed": 30
   },
   {
    "id": "rf207091541",
@@ -28989,7 +29167,7 @@
    "lon": -84.697026,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 24,
+   "domSource": 25,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -29061,7 +29239,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 24
+   "daysListed": 25
   },
   {
    "id": "rf163526942",
@@ -29077,7 +29255,7 @@
    "lon": -84.010678,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 54,
+   "domSource": 55,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29142,7 +29320,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 54
+   "daysListed": 55
   },
   {
    "id": "rf102972584",
@@ -29158,7 +29336,7 @@
    "lon": -83.794892,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 39,
+   "domSource": 40,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29236,7 +29414,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 39
+   "daysListed": 40
   },
   {
    "id": "rf102953129",
@@ -29252,7 +29430,7 @@
    "lon": -83.868459,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 271,
+   "domSource": 272,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29321,7 +29499,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 271
+   "daysListed": 272
   },
   {
    "id": "rf62971001",
@@ -29337,7 +29515,7 @@
    "lon": -83.868831,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29407,7 +29585,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf102118425",
@@ -29423,7 +29601,7 @@
    "lon": -83.952287,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 15,
+   "domSource": 16,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29488,7 +29666,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 15
+   "daysListed": 16
   },
   {
    "id": "rf87160110",
@@ -29504,7 +29682,7 @@
    "lon": -83.94862,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 303,
+   "domSource": 304,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -29595,7 +29773,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 303
+   "daysListed": 304
   },
   {
    "id": "rf163607279",
@@ -29611,7 +29789,7 @@
    "lon": -83.875726,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 12,
+   "domSource": 13,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29676,7 +29854,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 12
+   "daysListed": 13
   },
   {
    "id": "rf206214032",
@@ -29692,7 +29870,7 @@
    "lon": -83.833574,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 64,
+   "domSource": 65,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29762,7 +29940,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 64
+   "daysListed": 65
   },
   {
    "id": "rf206188390",
@@ -29778,7 +29956,7 @@
    "lon": -83.832396,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 67,
+   "domSource": 68,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -29843,7 +30021,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 67
+   "daysListed": 68
   },
   {
    "id": "rf111239201",
@@ -29859,7 +30037,7 @@
    "lon": -83.579883,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 7,
+   "domSource": 8,
    "source": "GCAR",
    "geo": "parcel",
    "county": "Sevier",
@@ -29931,7 +30109,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 7
+   "daysListed": 8
   },
   {
    "id": "rf188197882",
@@ -29947,7 +30125,7 @@
    "lon": -84.251288,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 231,
+   "domSource": 232,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -30029,7 +30207,7 @@
    "convenienceLabel": "workable",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 231
+   "daysListed": 232
   },
   {
    "id": "rf206213429",
@@ -30045,7 +30223,7 @@
    "lon": -83.832765,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 64,
+   "domSource": 65,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -30110,7 +30288,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 64
+   "daysListed": 65
   },
   {
    "id": "rf87146410",
@@ -30126,7 +30304,7 @@
    "lon": -84.222668,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 165,
+   "domSource": 166,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -30203,7 +30381,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 165
+   "daysListed": 166
   },
   {
    "id": "rf200622673",
@@ -30219,7 +30397,7 @@
    "lon": -84.340186,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 294,
+   "domSource": 295,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -30306,7 +30484,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 294
+   "daysListed": 295
   },
   {
    "id": "rf206214175",
@@ -30322,7 +30500,7 @@
    "lon": -83.834172,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 64,
+   "domSource": 65,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -30392,7 +30570,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 64
+   "daysListed": 65
   },
   {
    "id": "rf206213718",
@@ -30408,7 +30586,7 @@
    "lon": -83.833145,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 64,
+   "domSource": 65,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -30473,7 +30651,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 13,
    "_convV": 3,
-   "daysListed": 64
+   "daysListed": 65
   },
   {
    "id": "rf124577779",
@@ -30489,7 +30667,7 @@
    "lon": -83.465617,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 23,
+   "domSource": 24,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -30561,7 +30739,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 23
+   "daysListed": 24
   },
   {
    "id": "rf188374983",
@@ -30577,7 +30755,7 @@
    "lon": -84.087936,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 11,
+   "domSource": 12,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -30642,7 +30820,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 11
+   "daysListed": 12
   },
   {
    "id": "rf63017440",
@@ -30658,7 +30836,7 @@
    "lon": -84.111252,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 104,
+   "domSource": 105,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -30738,7 +30916,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 104
+   "daysListed": 105
   },
   {
    "id": "rf103001053",
@@ -30754,7 +30932,7 @@
    "lon": -83.773987,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 637,
+   "domSource": 638,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -30826,7 +31004,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 637
+   "daysListed": 638
   },
   {
    "id": "rf206875966",
@@ -30842,7 +31020,7 @@
    "lon": -84.390165,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 40,
+   "domSource": 41,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -30919,7 +31097,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 40
+   "daysListed": 41
   },
   {
    "id": "rf103366280",
@@ -30935,7 +31113,7 @@
    "lon": -84.459969,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 295,
+   "domSource": 296,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -31012,7 +31190,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 295
+   "daysListed": 296
   },
   {
    "id": "rf201250791",
@@ -31028,7 +31206,7 @@
    "lon": -84.289374,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 250,
+   "domSource": 251,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -31111,7 +31289,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 12,
    "_convV": 3,
-   "daysListed": 250
+   "daysListed": 251
   },
   {
    "id": "rf87162809",
@@ -31127,7 +31305,7 @@
    "lon": -83.85949,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 30,
+   "domSource": 31,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -31199,7 +31377,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 30
+   "daysListed": 31
   },
   {
    "id": "rf204784748",
@@ -31215,7 +31393,7 @@
    "lon": -84.314265,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 113,
+   "domSource": 114,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -31298,7 +31476,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 113
+   "daysListed": 114
   },
   {
    "id": "rf163414147",
@@ -31314,7 +31492,7 @@
    "lon": -83.917186,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 144,
+   "domSource": 145,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -31390,7 +31568,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 144
+   "daysListed": 145
   },
   {
    "id": "rf87559716",
@@ -31406,7 +31584,7 @@
    "lon": -84.215553,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 50,
+   "domSource": 51,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -31483,7 +31661,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 50
+   "daysListed": 51
   },
   {
    "id": "rf204538713",
@@ -31499,7 +31677,7 @@
    "lon": -84.100015,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 126,
+   "domSource": 127,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -31577,7 +31755,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 126
+   "daysListed": 127
   },
   {
    "id": "rf163589714",
@@ -31593,7 +31771,7 @@
    "lon": -84.064347,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 1,
+   "domSource": 2,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -31663,7 +31841,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 1
+   "daysListed": 2
   },
   {
    "id": "rf197041939",
@@ -31679,7 +31857,7 @@
    "lon": -84.030506,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 5,
+   "domSource": 6,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -31751,7 +31929,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 5
+   "daysListed": 6
   },
   {
    "id": "rf102124321",
@@ -31767,7 +31945,7 @@
    "lon": -84.00171,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 5,
+   "domSource": 6,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -31844,7 +32022,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 5
+   "daysListed": 6
   },
   {
    "id": "rf87491946",
@@ -31860,7 +32038,7 @@
    "lon": -84.135518,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 124,
+   "domSource": 125,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -31948,7 +32126,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 124
+   "daysListed": 125
   },
   {
    "id": "rf206156365",
@@ -31964,7 +32142,7 @@
    "lon": -84.025502,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 68,
+   "domSource": 69,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -32041,7 +32219,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 68
+   "daysListed": 69
   },
   {
    "id": "rf103355322",
@@ -32057,7 +32235,7 @@
    "lon": -84.25375,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 33,
+   "domSource": 34,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -32129,7 +32307,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 33
+   "daysListed": 34
   },
   {
    "id": "rf206194748",
@@ -32145,7 +32323,7 @@
    "lon": -83.868507,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 66,
+   "domSource": 67,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -32210,7 +32388,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 66
+   "daysListed": 67
   },
   {
    "id": "rf163577752",
@@ -32226,7 +32404,7 @@
    "lon": -83.947079,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 86,
+   "domSource": 87,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -32299,7 +32477,104 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 86
+   "daysListed": 87
+  },
+  {
+   "id": "rf206132668",
+   "mls": "1357989",
+   "acres": 1.12,
+   "price": 229327,
+   "address": "Williams Bend Rd Lot 2",
+   "town": "Hardin Valley",
+   "zip": "37932",
+   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-2/home/206132668",
+   "photo": "https://ssl.cdn-redfin.com/photo/177/islphoto/989/genIslnoResize.1357989_0.webp",
+   "lat": 35.93918,
+   "lon": -84.214349,
+   "hoa": 0,
+   "hoaKnown": true,
+   "domSource": 71,
+   "source": "Knoxville MLS",
+   "geo": "parcel",
+   "county": "Knox",
+   "ppa": 204756,
+   "miles": 16.5,
+   "drive": 27,
+   "groceryMi": 1.6,
+   "groceryMin": 3,
+   "groceryName": "Food City",
+   "status": "active",
+   "bandIdx": 4,
+   "color": "#8C3B3B",
+   "bandLabel": "$17k+",
+   "missCount": 0,
+   "firstSeen": "2026-10-06",
+   "priceHistory": [
+    {
+     "date": "2026-10-06",
+     "price": 239900
+    },
+    {
+     "date": "2026-10-13",
+     "price": 239899
+    },
+    {
+     "date": "2026-10-28",
+     "price": 239898
+    },
+    {
+     "date": "2026-12-01",
+     "price": 239897
+    },
+    {
+     "date": "2026-12-16",
+     "price": 229327
+    }
+   ],
+   "img": "photos/rf206132668.webp",
+   "parcel": {},
+   "water": {
+    "streams": [],
+    "lakes": [],
+    "how": "near pin",
+    "stream": false
+   },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 19.0,
+   "cityMin": 16,
+   "cityName": "Farragut",
+   "cityPop": 25579,
+   "slope": 1.7,
+   "elev": 328,
+   "relief": 38,
+   "shopRoad": 6.9,
+   "shopMin": 6,
+   "shopName": "Food City",
+   "shopCity": "Knox",
+   "shopMi": 1.6,
+   "driveRoad": 31.1,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
+   "townName": "Farragut",
+   "townPop": 25579,
+   "townKind": "town",
+   "townMi": 5.1,
+   "hospitalMi": 4.8,
+   "clinicMi": 2.8,
+   "pharmacyMi": 3.9,
+   "hardwareMi": 3.7,
+   "farmMi": 7.5,
+   "fuelMi": 3.2,
+   "restaurants10": 225,
+   "schools10": 63,
+   "fuel5": 26,
+   "convenience": 4,
+   "convenienceLabel": "convenient",
+   "_convShop": 6,
+   "_convV": 3,
+   "daysListed": 71
   },
   {
    "id": "rf163455851",
@@ -32315,7 +32590,7 @@
    "lon": -83.959295,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 13,
+   "domSource": 14,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -32380,7 +32655,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 13
+   "daysListed": 14
   },
   {
    "id": "rf87918462",
@@ -32396,7 +32671,7 @@
    "lon": -83.799457,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 211,
+   "domSource": 212,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -32473,7 +32748,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 211
+   "daysListed": 212
   },
   {
    "id": "rf87470499",
@@ -32489,7 +32764,7 @@
    "lon": -83.956768,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 40,
+   "domSource": 41,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -32554,7 +32829,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 40
+   "daysListed": 41
   },
   {
    "id": "rf194832519",
@@ -32570,7 +32845,7 @@
    "lon": -83.277471,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 264,
+   "domSource": 265,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Grainger",
@@ -32656,7 +32931,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 264
+   "daysListed": 265
   },
   {
    "id": "rf102084004",
@@ -32672,7 +32947,7 @@
    "lon": -83.921178,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 106,
+   "domSource": 107,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -32748,7 +33023,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 106
+   "daysListed": 107
   },
   {
    "id": "rf207198253",
@@ -32764,7 +33039,7 @@
    "lon": -84.142993,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 14,
+   "domSource": 15,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Campbell",
@@ -32841,100 +33116,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 14
-  },
-  {
-   "id": "rf206132668",
-   "mls": "1357989",
-   "acres": 1.12,
-   "price": 239897,
-   "address": "Williams Bend Rd Lot 2",
-   "town": "Hardin Valley",
-   "zip": "37932",
-   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-2/home/206132668",
-   "photo": "https://ssl.cdn-redfin.com/photo/177/islphoto/989/genIslnoResize.1357989_0.webp",
-   "lat": 35.93918,
-   "lon": -84.214349,
-   "hoa": 0,
-   "hoaKnown": true,
-   "domSource": 70,
-   "source": "Knoxville MLS",
-   "geo": "parcel",
-   "county": "Knox",
-   "ppa": 214194,
-   "miles": 16.5,
-   "drive": 27,
-   "groceryMi": 1.6,
-   "groceryMin": 3,
-   "groceryName": "Food City",
-   "status": "active",
-   "bandIdx": 4,
-   "color": "#8C3B3B",
-   "bandLabel": "$17k+",
-   "missCount": 0,
-   "firstSeen": "2026-10-06",
-   "priceHistory": [
-    {
-     "date": "2026-10-06",
-     "price": 239900
-    },
-    {
-     "date": "2026-10-13",
-     "price": 239899
-    },
-    {
-     "date": "2026-10-28",
-     "price": 239898
-    },
-    {
-     "date": "2026-12-01",
-     "price": 239897
-    }
-   ],
-   "img": "photos/rf206132668.webp",
-   "parcel": {},
-   "water": {
-    "streams": [],
-    "lakes": [],
-    "how": "near pin",
-    "stream": false
-   },
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
-   "cityRoad": 19.0,
-   "cityMin": 16,
-   "cityName": "Farragut",
-   "cityPop": 25579,
-   "slope": 1.7,
-   "elev": 328,
-   "relief": 38,
-   "shopRoad": 6.9,
-   "shopMin": 6,
-   "shopName": "Food City",
-   "shopCity": "Knox",
-   "shopMi": 1.6,
-   "driveRoad": 31.1,
-   "driveReal": true,
-   "lastSeen": "2026-12-16",
-   "townName": "Farragut",
-   "townPop": 25579,
-   "townKind": "town",
-   "townMi": 5.1,
-   "hospitalMi": 4.8,
-   "clinicMi": 2.8,
-   "pharmacyMi": 3.9,
-   "hardwareMi": 3.7,
-   "farmMi": 7.5,
-   "fuelMi": 3.2,
-   "restaurants10": 225,
-   "schools10": 63,
-   "fuel5": 26,
-   "convenience": 4,
-   "convenienceLabel": "convenient",
-   "_convShop": 6,
-   "_convV": 3,
-   "daysListed": 70
+   "daysListed": 15
   },
   {
    "id": "rf87555398",
@@ -32950,7 +33132,7 @@
    "lon": -84.160969,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 109,
+   "domSource": 110,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -33028,7 +33210,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 109
+   "daysListed": 110
   },
   {
    "id": "rf62989544",
@@ -33044,7 +33226,7 @@
    "lon": -83.959348,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 105,
+   "domSource": 106,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -33109,7 +33291,104 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 105
+   "daysListed": 106
+  },
+  {
+   "id": "rf206132524",
+   "mls": "1357986",
+   "acres": 1.04,
+   "price": 229327,
+   "address": "Williams Bend Rd Lot 1",
+   "town": "Hardin Valley",
+   "zip": "37932",
+   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-1/home/206132524",
+   "photo": "https://ssl.cdn-redfin.com/photo/177/islphoto/986/genIslnoResize.1357986_0.webp",
+   "lat": 35.939672,
+   "lon": -84.214499,
+   "hoa": 0,
+   "hoaKnown": true,
+   "domSource": 71,
+   "source": "Knoxville MLS",
+   "geo": "parcel",
+   "county": "Knox",
+   "ppa": 220507,
+   "miles": 16.5,
+   "drive": 27,
+   "groceryMi": 1.7,
+   "groceryMin": 3,
+   "groceryName": "Food City",
+   "status": "active",
+   "bandIdx": 4,
+   "color": "#8C3B3B",
+   "bandLabel": "$17k+",
+   "missCount": 0,
+   "firstSeen": "2026-10-06",
+   "priceHistory": [
+    {
+     "date": "2026-10-06",
+     "price": 239900
+    },
+    {
+     "date": "2026-10-13",
+     "price": 239899
+    },
+    {
+     "date": "2026-10-28",
+     "price": 239898
+    },
+    {
+     "date": "2026-12-01",
+     "price": 239897
+    },
+    {
+     "date": "2026-12-16",
+     "price": 229327
+    }
+   ],
+   "img": "photos/rf206132524.webp",
+   "parcel": {},
+   "water": {
+    "streams": [],
+    "lakes": [],
+    "how": "near pin",
+    "stream": false
+   },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 19.1,
+   "cityMin": 16,
+   "cityName": "Farragut",
+   "cityPop": 25579,
+   "slope": 3.1,
+   "elev": 328,
+   "relief": 38,
+   "shopRoad": 7.0,
+   "shopMin": 6,
+   "shopName": "Food City",
+   "shopCity": "Knox",
+   "shopMi": 1.7,
+   "driveRoad": 31.2,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
+   "townName": "Farragut",
+   "townPop": 25579,
+   "townKind": "town",
+   "townMi": 5.1,
+   "hospitalMi": 4.8,
+   "clinicMi": 2.8,
+   "pharmacyMi": 3.9,
+   "hardwareMi": 3.7,
+   "farmMi": 7.5,
+   "fuelMi": 3.2,
+   "restaurants10": 224,
+   "schools10": 63,
+   "fuel5": 26,
+   "convenience": 4,
+   "convenienceLabel": "convenient",
+   "_convShop": 6,
+   "_convV": 3,
+   "daysListed": 71
   },
   {
    "id": "rf62964145",
@@ -33125,7 +33404,7 @@
    "lon": -84.506372,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 174,
+   "domSource": 175,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -33197,7 +33476,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 174
+   "daysListed": 175
   },
   {
    "id": "rf87139939",
@@ -33213,7 +33492,7 @@
    "lon": -84.274003,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 139,
+   "domSource": 140,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -33295,7 +33574,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 139
+   "daysListed": 140
   },
   {
    "id": "rf205592512",
@@ -33311,7 +33590,7 @@
    "lon": -83.901803,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 49,
+   "domSource": 50,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -33376,7 +33655,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 49
+   "daysListed": 50
   },
   {
    "id": "rf62858760",
@@ -33392,7 +33671,7 @@
    "lon": -84.151426,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 144,
+   "domSource": 145,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Anderson",
@@ -33473,7 +33752,7 @@
    "convenienceLabel": "workable",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 144
+   "daysListed": 145
   },
   {
    "id": "rf163489208",
@@ -33489,7 +33768,7 @@
    "lon": -84.058608,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 299,
+   "domSource": 300,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -33565,100 +33844,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 299
-  },
-  {
-   "id": "rf206132524",
-   "mls": "1357986",
-   "acres": 1.04,
-   "price": 239897,
-   "address": "Williams Bend Rd Lot 1",
-   "town": "Hardin Valley",
-   "zip": "37932",
-   "url": "https://www.redfin.com/TN/Hardin-Valley/Williams-Bend-Rd-37932/unit-1/home/206132524",
-   "photo": "https://ssl.cdn-redfin.com/photo/177/islphoto/986/genIslnoResize.1357986_0.webp",
-   "lat": 35.939672,
-   "lon": -84.214499,
-   "hoa": 0,
-   "hoaKnown": true,
-   "domSource": 70,
-   "source": "Knoxville MLS",
-   "geo": "parcel",
-   "county": "Knox",
-   "ppa": 230670,
-   "miles": 16.5,
-   "drive": 27,
-   "groceryMi": 1.7,
-   "groceryMin": 3,
-   "groceryName": "Food City",
-   "status": "active",
-   "bandIdx": 4,
-   "color": "#8C3B3B",
-   "bandLabel": "$17k+",
-   "missCount": 0,
-   "firstSeen": "2026-10-06",
-   "priceHistory": [
-    {
-     "date": "2026-10-06",
-     "price": 239900
-    },
-    {
-     "date": "2026-10-13",
-     "price": 239899
-    },
-    {
-     "date": "2026-10-28",
-     "price": 239898
-    },
-    {
-     "date": "2026-12-01",
-     "price": 239897
-    }
-   ],
-   "img": "photos/rf206132524.webp",
-   "parcel": {},
-   "water": {
-    "streams": [],
-    "lakes": [],
-    "how": "near pin",
-    "stream": false
-   },
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
-   "cityRoad": 19.1,
-   "cityMin": 16,
-   "cityName": "Farragut",
-   "cityPop": 25579,
-   "slope": 3.1,
-   "elev": 328,
-   "relief": 38,
-   "shopRoad": 7.0,
-   "shopMin": 6,
-   "shopName": "Food City",
-   "shopCity": "Knox",
-   "shopMi": 1.7,
-   "driveRoad": 31.2,
-   "driveReal": true,
-   "lastSeen": "2026-12-16",
-   "townName": "Farragut",
-   "townPop": 25579,
-   "townKind": "town",
-   "townMi": 5.1,
-   "hospitalMi": 4.8,
-   "clinicMi": 2.8,
-   "pharmacyMi": 3.9,
-   "hardwareMi": 3.7,
-   "farmMi": 7.5,
-   "fuelMi": 3.2,
-   "restaurants10": 224,
-   "schools10": 63,
-   "fuel5": 26,
-   "convenience": 4,
-   "convenienceLabel": "convenient",
-   "_convShop": 6,
-   "_convV": 3,
-   "daysListed": 70
+   "daysListed": 300
   },
   {
    "id": "rf163385610",
@@ -33674,7 +33860,7 @@
    "lon": -84.223815,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 70,
+   "domSource": 71,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -33743,7 +33929,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 70
+   "daysListed": 71
   },
   {
    "id": "rf102956496",
@@ -33759,7 +33945,7 @@
    "lon": -83.955024,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 43,
+   "domSource": 44,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -33824,7 +34010,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 43
+   "daysListed": 44
   },
   {
    "id": "rf163606422",
@@ -33840,7 +34026,7 @@
    "lon": -83.94373,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 32,
+   "domSource": 33,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -33913,7 +34099,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 32
+   "daysListed": 33
   },
   {
    "id": "rf203501268",
@@ -33929,7 +34115,7 @@
    "lon": -84.272491,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 139,
+   "domSource": 140,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -34012,7 +34198,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 139
+   "daysListed": 140
   },
   {
    "id": "rf196812070",
@@ -34028,7 +34214,7 @@
    "lon": -83.765883,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 111,
+   "domSource": 112,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Union",
@@ -34115,7 +34301,7 @@
    "convenienceLabel": "quiet",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 111
+   "daysListed": 112
   },
   {
    "id": "rf62968987",
@@ -34131,7 +34317,7 @@
    "lon": -84.052001,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 70,
+   "domSource": 71,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -34196,7 +34382,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 70
+   "daysListed": 71
   },
   {
    "id": "rf207375267",
@@ -34234,24 +34420,7 @@
      "price": 45000
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 11.5,
-   "driveReal": true,
-   "shopRoad": 5.8,
-   "shopMin": 5,
-   "shopName": "Kroger",
-   "shopCity": "Knoxville",
-   "shopMi": 1.0,
-   "cityRoad": 11.6,
-   "cityMin": 10,
-   "cityName": "Knoxville",
-   "cityPop": 190740,
-   "slope": 2.5,
-   "elev": 317,
-   "relief": 24,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf207375267.webp",
    "parcel": {},
    "water": {
     "streams": [],
@@ -34259,6 +34428,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 11.6,
+   "cityMin": 10,
+   "cityName": "Knoxville",
+   "cityPop": 190740,
+   "slope": 2.5,
+   "elev": 317,
+   "relief": 24,
+   "shopRoad": 5.8,
+   "shopMin": 5,
+   "shopName": "Kroger",
+   "shopCity": "Knoxville",
+   "shopMi": 1.0,
+   "driveRoad": 11.5,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Knoxville",
    "townPop": 190740,
    "townKind": "city",
@@ -34276,7 +34463,6 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "img": "photos/rf207375267.webp",
    "daysListed": 1
   },
   {
@@ -34293,7 +34479,7 @@
    "lon": -83.597821,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 71,
+   "domSource": 72,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -34365,7 +34551,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 71
+   "daysListed": 72
   },
   {
    "id": "rf102926045",
@@ -34381,7 +34567,7 @@
    "lon": -84.122994,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 36,
+   "domSource": 37,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -34455,7 +34641,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 36
+   "daysListed": 37
   },
   {
    "id": "rf205592449",
@@ -34471,7 +34657,7 @@
    "lon": -83.902332,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 49,
+   "domSource": 50,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -34536,7 +34722,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 49
+   "daysListed": 50
   },
   {
    "id": "rf111414884",
@@ -34552,7 +34738,7 @@
    "lon": -83.512258,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 18,
+   "domSource": 19,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -34629,7 +34815,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 18
+   "daysListed": 19
   },
   {
    "id": "rf111080575",
@@ -34645,7 +34831,7 @@
    "lon": -83.465931,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 26,
+   "domSource": 27,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Sevier",
@@ -34722,7 +34908,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 26
+   "daysListed": 27
   },
   {
    "id": "rf205592477",
@@ -34738,7 +34924,7 @@
    "lon": -83.902149,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 49,
+   "domSource": 50,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -34803,7 +34989,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 49
+   "daysListed": 50
   },
   {
    "id": "rf186509091",
@@ -34819,7 +35005,7 @@
    "lon": -83.343644,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 736,
+   "domSource": 737,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Grainger",
@@ -34903,7 +35089,7 @@
    "convenienceLabel": "workable",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 736
+   "daysListed": 737
   },
   {
    "id": "rf87472626",
@@ -34919,7 +35105,7 @@
    "lon": -83.868141,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 54,
+   "domSource": 55,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -34984,7 +35170,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 54
+   "daysListed": 55
   },
   {
    "id": "rf104312197",
@@ -35000,7 +35186,7 @@
    "lon": -84.344101,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 168,
+   "domSource": 169,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -35082,7 +35268,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 168
+   "daysListed": 169
   },
   {
    "id": "rf163375224",
@@ -35120,24 +35306,7 @@
      "price": 49000
     }
    ],
-   "lastSeen": "2026-12-16",
-   "driveRoad": 11.4,
-   "driveReal": true,
-   "shopRoad": 5.7,
-   "shopMin": 5,
-   "shopName": "Kroger",
-   "shopCity": "Knoxville",
-   "shopMi": 1.0,
-   "cityRoad": 11.5,
-   "cityMin": 10,
-   "cityName": "Knoxville",
-   "cityPop": 190740,
-   "slope": 3.5,
-   "elev": 317,
-   "relief": 28,
-   "flood": "none",
-   "floodZone": "X",
-   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "img": "photos/rf163375224.webp",
    "parcel": {},
    "water": {
     "streams": [],
@@ -35145,6 +35314,24 @@
     "how": "near pin",
     "stream": false
    },
+   "flood": "none",
+   "floodZone": "X",
+   "floodSub": "AREA OF MINIMAL FLOOD HAZARD",
+   "cityRoad": 11.5,
+   "cityMin": 10,
+   "cityName": "Knoxville",
+   "cityPop": 190740,
+   "slope": 3.5,
+   "elev": 317,
+   "relief": 28,
+   "shopRoad": 5.7,
+   "shopMin": 5,
+   "shopName": "Kroger",
+   "shopCity": "Knoxville",
+   "shopMi": 1.0,
+   "driveRoad": 11.4,
+   "driveReal": true,
+   "lastSeen": "2026-12-16",
    "townName": "Knoxville",
    "townPop": 190740,
    "townKind": "city",
@@ -35162,7 +35349,6 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "img": "photos/rf163375224.webp",
    "daysListed": 1
   },
   {
@@ -35179,7 +35365,7 @@
    "lon": -83.954136,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 158,
+   "domSource": 159,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -35253,7 +35439,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 158
+   "daysListed": 159
   },
   {
    "id": "rf200828352",
@@ -35269,7 +35455,7 @@
    "lon": -84.343559,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 72,
+   "domSource": 73,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -35341,7 +35527,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 11,
    "_convV": 3,
-   "daysListed": 72
+   "daysListed": 73
   },
   {
    "id": "rf87195964",
@@ -35357,7 +35543,7 @@
    "lon": -83.891024,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 265,
+   "domSource": 266,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -35436,7 +35622,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 265
+   "daysListed": 266
   },
   {
    "id": "rf113115028",
@@ -35452,7 +35638,7 @@
    "lon": -83.955738,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 115,
+   "domSource": 116,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -35528,7 +35714,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 115
+   "daysListed": 116
   },
   {
    "id": "rf202538675",
@@ -35544,7 +35730,7 @@
    "lon": -83.534317,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 10,
+   "domSource": 11,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -35616,7 +35802,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 10
+   "daysListed": 11
   },
   {
    "id": "rf111376333",
@@ -35632,7 +35818,7 @@
    "lon": -83.464219,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 70,
+   "domSource": 71,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -35709,7 +35895,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 10,
    "_convV": 3,
-   "daysListed": 70
+   "daysListed": 71
   },
   {
    "id": "rf205592492",
@@ -35725,7 +35911,7 @@
    "lon": -83.901992,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 49,
+   "domSource": 50,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -35790,7 +35976,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 49
+   "daysListed": 50
   },
   {
    "id": "rf105486434",
@@ -35806,7 +35992,7 @@
    "lon": -83.873568,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 144,
+   "domSource": 145,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -35875,7 +36061,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 144
+   "daysListed": 145
   },
   {
    "id": "rf163577764",
@@ -35891,7 +36077,7 @@
    "lon": -83.941896,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 2,
+   "domSource": 3,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -35956,7 +36142,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 2
+   "daysListed": 3
   },
   {
    "id": "rf198294483",
@@ -35972,7 +36158,7 @@
    "lon": -83.99076,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 444,
+   "domSource": 445,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -36051,7 +36237,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 444
+   "daysListed": 445
   },
   {
    "id": "rf87142894",
@@ -36067,7 +36253,7 @@
    "lon": -84.241389,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 26,
+   "domSource": 27,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -36139,7 +36325,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 26
+   "daysListed": 27
   },
   {
    "id": "rf184724038",
@@ -36155,7 +36341,7 @@
    "lon": -83.293586,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 293,
+   "domSource": 294,
    "source": "LAAR",
    "geo": "parcel",
    "county": "Jefferson",
@@ -36228,7 +36414,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 293
+   "daysListed": 294
   },
   {
    "id": "rf163443124",
@@ -36244,7 +36430,7 @@
    "lon": -83.941752,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 2,
+   "domSource": 3,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -36309,7 +36495,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 2
+   "daysListed": 3
   },
   {
    "id": "rf205704323",
@@ -36325,7 +36511,7 @@
    "lon": -83.511522,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 80,
+   "domSource": 81,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -36397,7 +36583,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 7,
    "_convV": 3,
-   "daysListed": 80
+   "daysListed": 81
   },
   {
    "id": "cld8cca0e4ea",
@@ -36503,7 +36689,7 @@
    "lon": -84.541294,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 209,
+   "domSource": 210,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -36597,7 +36783,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 209
+   "daysListed": 210
   },
   {
    "id": "rf87468567",
@@ -36613,7 +36799,7 @@
    "lon": -84.190593,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 320,
+   "domSource": 321,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -36689,7 +36875,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 6,
    "_convV": 3,
-   "daysListed": 320
+   "daysListed": 321
   },
   {
    "id": "rf103356846",
@@ -36705,7 +36891,7 @@
    "lon": -84.263722,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 158,
+   "domSource": 159,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Monroe",
@@ -36787,7 +36973,7 @@
    "convenienceLabel": "workable",
    "_convShop": 9,
    "_convV": 3,
-   "daysListed": 158
+   "daysListed": 159
   },
   {
    "id": "rf163443125",
@@ -36803,7 +36989,7 @@
    "lon": -83.941596,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 2,
+   "domSource": 3,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -36868,7 +37054,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 2
+   "daysListed": 3
   },
   {
    "id": "rf189413355",
@@ -36884,7 +37070,7 @@
    "lon": -84.408629,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 134,
+   "domSource": 135,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Loudon",
@@ -36970,7 +37156,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 15,
    "_convV": 3,
-   "daysListed": 134
+   "daysListed": 135
   },
   {
    "id": "rf62838722",
@@ -36986,7 +37172,7 @@
    "lon": -83.893531,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 175,
+   "domSource": 176,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -37056,7 +37242,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 175
+   "daysListed": 176
   },
   {
    "id": "rf189413485",
@@ -37072,7 +37258,7 @@
    "lon": -84.417314,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 194,
+   "domSource": 195,
    "source": "ForSaleByOwner.com",
    "geo": "parcel",
    "county": "Loudon",
@@ -37144,7 +37330,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 194
+   "daysListed": 195
   },
   {
    "id": "rf163374003",
@@ -37160,7 +37346,7 @@
    "lon": -83.906523,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 89,
+   "domSource": 90,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -37225,7 +37411,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 89
+   "daysListed": 90
   },
   {
    "id": "rf111089444",
@@ -37241,7 +37427,7 @@
    "lon": -83.635573,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 5,
+   "domSource": 6,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -37313,7 +37499,7 @@
    "convenienceLabel": "convenient",
    "_convShop": 8,
    "_convV": 3,
-   "daysListed": 5
+   "daysListed": 6
   },
   {
    "id": "cl26ca3538a5",
@@ -37424,7 +37610,7 @@
    "lon": -84.174212,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 84,
+   "domSource": 85,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -37493,7 +37679,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 84
+   "daysListed": 85
   },
   {
    "id": "rf188357754",
@@ -37509,7 +37695,7 @@
    "lon": -84.174602,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 84,
+   "domSource": 85,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -37578,7 +37764,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 84
+   "daysListed": 85
   },
   {
    "id": "rf202759142",
@@ -37594,7 +37780,7 @@
    "lon": -83.964953,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 156,
+   "domSource": 157,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Blount",
@@ -37672,7 +37858,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 4,
    "_convV": 3,
-   "daysListed": 156
+   "daysListed": 157
   },
   {
    "id": "rf163468771",
@@ -37688,7 +37874,7 @@
    "lon": -83.998336,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 95,
+   "domSource": 96,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -37768,7 +37954,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 95
+   "daysListed": 96
   },
   {
    "id": "rf87530382",
@@ -37784,7 +37970,7 @@
    "lon": -84.447021,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 250,
+   "domSource": 251,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Roane",
@@ -37871,7 +38057,7 @@
    "convenienceLabel": "workable",
    "_convShop": 14,
    "_convV": 3,
-   "daysListed": 250
+   "daysListed": 251
   },
   {
    "id": "rf163383426",
@@ -37887,7 +38073,7 @@
    "lon": -83.97515,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 89,
+   "domSource": 90,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -37952,7 +38138,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 2,
    "_convV": 3,
-   "daysListed": 89
+   "daysListed": 90
   },
   {
    "id": "rf163590738",
@@ -37968,7 +38154,7 @@
    "lon": -83.998981,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 197,
+   "domSource": 198,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Knox",
@@ -38039,7 +38225,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 3,
    "_convV": 3,
-   "daysListed": 197
+   "daysListed": 198
   },
   {
    "id": "rf205569694",
@@ -38055,7 +38241,7 @@
    "lon": -83.501001,
    "hoa": 0,
    "hoaKnown": true,
-   "domSource": 90,
+   "domSource": 91,
    "source": "Knoxville MLS",
    "geo": "parcel",
    "county": "Sevier",
@@ -38131,7 +38317,7 @@
    "convenienceLabel": "very convenient",
    "_convShop": 5,
    "_convV": 3,
-   "daysListed": 90
+   "daysListed": 91
   }
  ]
 }
