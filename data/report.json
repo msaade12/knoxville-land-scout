@@ -1,125 +1,104 @@
 {
- "generated": "2026-12-15T10:47:17+00:00",
- "date": "2026-12-15",
- "count": 415,
- "confirmed": 404,
+ "generated": "2026-12-16T06:31:54+00:00",
+ "date": "2026-12-16",
+ "count": 414,
+ "confirmed": 411,
  "new": [
   {
-   "id": "rf163589714",
-   "acres": 0.42,
-   "price": 79900,
-   "ppa": 190238,
+   "id": "rf207375267",
+   "acres": 0.17,
+   "price": 45000,
+   "ppa": 264706,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Westland-Dr-37923/home/163589714"
+   "url": "https://www.redfin.com/TN/Knoxville/3516-Meg-Dr-37914/home/207375267"
   },
   {
-   "id": "rf207362253",
-   "acres": 0.54,
-   "price": 59900,
-   "ppa": 110926,
+   "id": "rf163375224",
+   "acres": 0.17,
+   "price": 49000,
+   "ppa": 288235,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Sunrose-Rd-37914/home/163375224"
+  },
+  {
+   "id": "rf207311040",
+   "acres": 0.38,
+   "price": 45000,
+   "ppa": 118421,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22802/home/207311040"
+  },
+  {
+   "id": "rf207306719",
+   "acres": 0.55,
+   "price": 45000,
+   "ppa": 81818,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22801/home/207306719"
+  },
+  {
+   "id": "rf193513081",
+   "acres": 5.0,
+   "price": 199900,
+   "ppa": 39980,
    "town": "Maryville",
    "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/4720-Pea-Ridge-Rd-37804/home/207362253"
+   "url": "https://www.redfin.com/TN/Maryville/4217-Highway-411-37801/home/193513081"
   },
   {
-   "id": "rf207366810",
-   "acres": 4.5,
-   "price": 91000,
-   "ppa": 20222,
-   "town": "Clinton",
+   "id": "rf207378614",
+   "acres": 5.5,
+   "price": 250000,
+   "ppa": 45455,
+   "town": "Maryville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Maryville/108-Binfield-Rd-37801/home/207378614"
+  },
+  {
+   "id": "rf62855376",
+   "acres": 5.77,
+   "price": 244900,
+   "ppa": 42444,
+   "town": "Andersonville",
    "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Clinton/126-Offutt-Rd-37716/home/207366810"
+   "url": "https://www.redfin.com/TN/Andersonville/River-Rd-37705/home/62855376"
   },
   {
-   "id": "rf194328172",
-   "acres": 3.7,
-   "price": 89900,
-   "ppa": 24297,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Indian-Creek-Rd-37725/home/194328172"
-  },
-  {
-   "id": "cl3b1881b66c",
-   "acres": 0.99,
-   "price": 89999,
-   "ppa": 90908,
-   "town": "Loudon",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/loudon-land-099-acres-eagle-nest-dr/skVElgr48RGPuaw5Ct5X4g"
-  },
-  {
-   "id": "clb0121274ef",
-   "acres": 1.37,
-   "price": 33745,
-   "ppa": 24631,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.craigslist.org/view/d/knoxville-137-acres-unrestricted-land/tBJQzT25xKvuMEDBpUcbbN"
+   "id": "rf198696554",
+   "acres": 1.1,
+   "price": 89000,
+   "ppa": 80909,
+   "town": "Madisonville",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Madisonville/E-Crestview-Dr-37354/home/198696554"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf102972584",
-   "from": 94900,
-   "to": 89900,
-   "delta": -5000,
-   "acres": 0.59,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/400-Bays-Mountain-Rd-37920/home/102972584"
-  },
-  {
-   "id": "rf202550028",
-   "from": 195000,
-   "to": 180000,
-   "delta": -15000,
-   "acres": 10.0,
-   "town": "Philadelphia",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Philadelphia/231-Loudon-Rd-37846/unit-231/home/202550028"
-  }
- ],
- "priceIncreases": [
-  {
-   "id": "rf87497248",
-   "from": 17700,
-   "to": 23850,
-   "delta": 6150,
-   "acres": 0.85,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/S-Sudenny-Ln-37766/home/87497248"
-  }
- ],
- "unconfirmed": [
-  {
-   "id": "rf190544580",
-   "acres": 10.72,
-   "price": 199900,
+   "id": "rf206985617",
+   "from": 250000,
+   "to": 225000,
+   "delta": -25000,
+   "acres": 5.05,
    "town": "Dandridge",
    "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/2534-Muddy-Hollow-Rd-37725/home/190544580",
-   "missCount": 2
-  },
+   "url": "https://www.redfin.com/TN/Dandridge/1094-Old-Newport-Hwy-37725/home/206985617"
+  }
+ ],
+ "priceIncreases": [],
+ "unconfirmed": [
   {
-   "id": "rf206672066",
-   "acres": 1.2,
-   "price": 89900,
-   "town": "Jefferson City",
+   "id": "rf124589807",
+   "acres": 0.49,
+   "price": 9950,
+   "town": "Dandridge",
    "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R3-Crooke-Rd-37760/home/206672066",
-   "missCount": 2
-  },
-  {
-   "id": "rf206672323",
-   "acres": 1.11,
-   "price": 89900,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R2-Crooke-Rd-37760/home/206672323",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Dandridge/Hensley-Hollow-Rd-37725/home/124589807",
+   "missCount": 1
   },
   {
    "id": "cl1a18805840",
@@ -128,15 +107,6 @@
    "town": "Loudon",
    "county": "Roane",
    "url": "https://www.craigslist.org/view/d/loudon-land-099-acres-eagle-nest-dr/bG5kF9Lj8RGwDYrt_Nnzkg",
-   "missCount": 1
-  },
-  {
-   "id": "cl503d127b06",
-   "acres": 1.41,
-   "price": 129999,
-   "town": "Loudon",
-   "county": "Loudon",
-   "url": "https://www.craigslist.org/view/d/loudon-land-141-acres-wood-duck-ln/mqtMhNfS8RG3gMYqZ9TcFg",
    "missCount": 2
   },
   {
@@ -146,7 +116,41 @@
    "town": "Lenoir City",
    "county": "Loudon",
    "url": "https://www.redfin.com/TN/Lenoir-City/Town-Creek-Rd-E-37772/home/206617145",
-   "missCount": 1
+   "missCount": 2
+  }
+ ],
+ "retired": [
+  {
+   "id": "rf190544580",
+   "acres": 10.72,
+   "price": 199900,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/2534-Muddy-Hollow-Rd-37725/home/190544580"
+  },
+  {
+   "id": "rf206672066",
+   "acres": 1.2,
+   "price": 89900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R3-Crooke-Rd-37760/home/206672066"
+  },
+  {
+   "id": "rf206672323",
+   "acres": 1.11,
+   "price": 89900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/Lot2R2-Crooke-Rd-37760/home/206672323"
+  },
+  {
+   "id": "cl503d127b06",
+   "acres": 1.41,
+   "price": 129999,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.craigslist.org/view/d/loudon-land-141-acres-wood-duck-ln/mqtMhNfS8RG3gMYqZ9TcFg"
   },
   {
    "id": "rf206978975",
@@ -154,8 +158,7 @@
    "price": 99900,
    "town": "Jefferson City",
    "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R-76-acre/home/206978975",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R-76-acre/home/206978975"
   },
   {
    "id": "rf206979773",
@@ -163,8 +166,7 @@
    "price": 99900,
    "town": "Jefferson City",
    "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R1/home/206979773",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Jefferson-City/214-Crook-RD-37760/unit-2R1/home/206979773"
   },
   {
    "id": "rf207091528",
@@ -172,8 +174,7 @@
    "price": 24900,
    "town": "Rockwood",
    "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/736-S-Kingston-Ave-37854/home/207091528",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Rockwood/736-S-Kingston-Ave-37854/home/207091528"
   },
   {
    "id": "rf207091527",
@@ -181,8 +182,7 @@
    "price": 24900,
    "town": "Rockwood",
    "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/726-S-Kingston-Ave-37854/home/207091527",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Rockwood/726-S-Kingston-Ave-37854/home/207091527"
   },
   {
    "id": "cl4c5ab6898e",
@@ -190,153 +190,11 @@
    "price": 140000,
    "town": "Pigeon Forge",
    "county": "Sevier",
-   "url": "https://www.craigslist.org/view/d/pigeon-forge-land-022-acres-lot/IhMeMOjS8RGjEv3cYb8geg",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf63003770",
-   "acres": 0.45,
-   "price": 75000,
-   "town": "Jacksboro",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/Jacksboro/Main-St-37757/home/63003770"
+   "url": "https://www.craigslist.org/view/d/pigeon-forge-land-022-acres-lot/IhMeMOjS8RGjEv3cYb8geg"
   }
  ],
  "gone": [],
- "tooFar": [
-  {
-   "id": "rf207362477",
-   "acres": 1.07,
-   "price": 50000,
-   "town": "Tallassee",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Tallassee/Circle-South-37878/home/207362477",
-   "drive": 56,
-   "shopMin": 33
-  },
-  {
-   "id": "rf207362274",
-   "acres": 1.13,
-   "price": 50000,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/Circle-South-37804/home/207362274",
-   "drive": 56,
-   "shopMin": 33
-  },
-  {
-   "id": "rf62883495",
-   "acres": 5.94,
-   "price": 167000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/1091-Fairview-Rd-37385/home/62883495",
-   "drive": 77,
-   "shopMin": 22
-  },
-  {
-   "id": "rf194153020",
-   "acres": 5.07,
-   "price": 89000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/107-Cherokee-Path-37385/home/194153020",
-   "drive": 84,
-   "shopMin": 28
-  },
-  {
-   "id": "rf194153022",
-   "acres": 5.06,
-   "price": 89000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/109-Cherokee-Path-37385/home/194153022",
-   "drive": 84,
-   "shopMin": 28
-  },
-  {
-   "id": "rf194153021",
-   "acres": 5.09,
-   "price": 109000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/108-Cherokee-Path-37385/home/194153021",
-   "drive": 84,
-   "shopMin": 29
-  },
-  {
-   "id": "rf194153018",
-   "acres": 5.0,
-   "price": 89000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/105-Cherokee-Path-37385/home/194153018",
-   "drive": 84,
-   "shopMin": 29
-  },
-  {
-   "id": "rf194153016",
-   "acres": 5.04,
-   "price": 89000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/103-Cherokee-Path-37385/home/194153016",
-   "drive": 85,
-   "shopMin": 29
-  },
-  {
-   "id": "rf194153014",
-   "acres": 5.0,
-   "price": 69000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/101-Cherokee-Path-37385/home/194153014",
-   "drive": 84,
-   "shopMin": 29
-  },
-  {
-   "id": "rf87493856",
-   "acres": 3.73,
-   "price": 150000,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/Mariner-Point-Rd-37766/home/87493856",
-   "drive": 63,
-   "shopMin": 24
-  },
-  {
-   "id": "rf104524723",
-   "acres": 1.26,
-   "price": 65000,
-   "town": "La Follette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/La-Follette/Cove-Pointe-Rd-37766/home/104524723",
-   "drive": 70,
-   "shopMin": 31
-  },
-  {
-   "id": "rf207373682",
-   "acres": 10.88,
-   "price": 136000,
-   "town": "Sunbright",
-   "county": "Morgan",
-   "url": "https://www.redfin.com/TN/Sunbright/Lot-2-Burrville-Rd-37872/home/207373682",
-   "drive": 73,
-   "shopMin": 35
-  },
-  {
-   "id": "rf105452170",
-   "acres": 0.92,
-   "price": 12900,
-   "town": "Oakdale",
-   "county": "Morgan",
-   "url": "https://www.redfin.com/TN/Oakdale/Lee-Cox-Rd-37829/home/105452170",
-   "drive": 69,
-   "shopMin": 30
-  }
- ],
+ "tooFar": [],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
