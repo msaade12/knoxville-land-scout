@@ -11456,5 +11456,17 @@
   "detail": "69 min to Knoxville",
   "on": "2026-12-15",
   "town": "Oakdale"
+ },
+ "rf124699750": {
+  "reason": "too far",
+  "detail": "18 min to Food City, Newport",
+  "on": "2026-12-18",
+  "town": "Dandridge"
+ },
+ "rf87495103": {
+  "reason": "too far",
+  "detail": "18 min to Walmart, Clinton",
+  "on": "2026-12-18",
+  "town": "Lake City"
  }
 }

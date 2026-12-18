@@ -1,80 +1,60 @@
 {
- "generated": "2026-12-17T18:23:49+00:00",
- "date": "2026-12-17",
- "count": 417,
- "confirmed": 414,
+ "generated": "2026-12-18T18:07:26+00:00",
+ "date": "2026-12-18",
+ "count": 420,
+ "confirmed": 418,
  "new": [
   {
-   "id": "rf207406909",
-   "acres": 0.49,
-   "price": 64900,
-   "ppa": 132449,
+   "id": "rf207425064",
+   "acres": 0.38,
+   "price": 68000,
+   "ppa": 178947,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/6437-Shetland-Dr-37920/home/207406909"
+   "url": "https://www.redfin.com/TN/Knoxville/E-Red-Bud-Rd-37920/unit-0/home/207425064"
   },
   {
-   "id": "rf207406864",
-   "acres": 0.53,
-   "price": 64900,
-   "ppa": 122453,
+   "id": "rf203472641",
+   "acres": 0.76,
+   "price": 62000,
+   "ppa": 81579,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/6433-Shetland-Dr-37920/home/207406864"
+   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-2/home/203472641"
   },
   {
-   "id": "rf124614898",
-   "acres": 1.33,
-   "price": 119000,
-   "ppa": 89474,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/Undisclosed-address-37760/home/124614898"
+   "id": "rf203146151",
+   "acres": 0.76,
+   "price": 62000,
+   "ppa": 81579,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151"
+  },
+  {
+   "id": "rf87152316",
+   "acres": 2.33,
+   "price": 64900,
+   "ppa": 27854,
+   "town": "Philadelphia",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Philadelphia/Rausin-Rd-37846/home/87152316"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf124723143",
-   "from": 225000,
-   "to": 223000,
-   "delta": -2000,
-   "acres": 10.94,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/E-Old-Andrew-Johnson-Hwy-37760/home/124723143"
-  },
-  {
-   "id": "rf203198370",
-   "from": 110900,
-   "to": 108900,
-   "delta": -2000,
-   "acres": 12.36,
-   "town": "Jefferson City",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Jefferson-City/O-Battle-Rdg-37760/home/203198370"
-  },
-  {
-   "id": "rf202668825",
-   "from": 33000,
-   "to": 29500,
-   "delta": -3500,
-   "acres": 0.74,
-   "town": "Kingston",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Kingston/Lot-2-Malea-LN-37763/home/202668825"
+   "id": "rf62858760",
+   "from": 69900,
+   "to": 59900,
+   "delta": -10000,
+   "acres": 0.31,
+   "town": "Lake City",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Lake-City/106-Wiley-Cemetery-Ln-37769/home/62858760"
   }
  ],
  "priceIncreases": [],
  "unconfirmed": [
-  {
-   "id": "rf124589807",
-   "acres": 0.49,
-   "price": 9950,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Hensley-Hollow-Rd-37725/home/124589807",
-   "missCount": 2
-  },
   {
    "id": "rf103871194",
    "acres": 1.37,
@@ -82,7 +62,7 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/1431-Mountain-View-Rd-37854/home/103871194",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf205692533",
@@ -91,29 +71,42 @@
    "town": "Sevierville",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Sevierville/S-B-Ogle-LN-37863/home/205692533",
-   "missCount": 1
+   "missCount": 2
   }
  ],
  "retired": [
   {
-   "id": "cl1a18805840",
-   "acres": 0.99,
-   "price": 89950,
-   "town": "Loudon",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/loudon-land-099-acres-eagle-nest-dr/bG5kF9Lj8RGwDYrt_Nnzkg"
-  },
-  {
-   "id": "rf206617145",
-   "acres": 1.33,
-   "price": 149999,
-   "town": "Lenoir City",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Lenoir-City/Town-Creek-Rd-E-37772/home/206617145"
+   "id": "rf124589807",
+   "acres": 0.49,
+   "price": 9950,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Hensley-Hollow-Rd-37725/home/124589807"
   }
  ],
  "gone": [],
- "tooFar": [],
+ "tooFar": [
+  {
+   "id": "rf124699750",
+   "acres": 2.99,
+   "price": 239900,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/3139-Caywood-Rd-37725/home/124699750",
+   "drive": 50,
+   "shopMin": 18
+  },
+  {
+   "id": "rf87495103",
+   "acres": 0.9,
+   "price": 59900,
+   "town": "Lake City",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/Lake-City/Della-Ln-37769/home/87495103",
+   "drive": 38,
+   "shopMin": 18
+  }
+ ],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
