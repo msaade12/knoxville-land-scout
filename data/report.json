@@ -1,68 +1,30 @@
 {
- "generated": "2026-12-18T18:07:26+00:00",
- "date": "2026-12-18",
- "count": 420,
- "confirmed": 418,
+ "generated": "2026-12-19T17:36:25+00:00",
+ "date": "2026-12-19",
+ "count": 419,
+ "confirmed": 419,
  "new": [
   {
-   "id": "rf207425064",
-   "acres": 0.38,
-   "price": 68000,
-   "ppa": 178947,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/E-Red-Bud-Rd-37920/unit-0/home/207425064"
-  },
-  {
-   "id": "rf203472641",
-   "acres": 0.76,
-   "price": 62000,
-   "ppa": 81579,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-2/home/203472641"
-  },
-  {
-   "id": "rf203146151",
-   "acres": 0.76,
-   "price": 62000,
-   "ppa": 81579,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151"
-  },
-  {
-   "id": "rf87152316",
-   "acres": 2.33,
-   "price": 64900,
-   "ppa": 27854,
-   "town": "Philadelphia",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Philadelphia/Rausin-Rd-37846/home/87152316"
+   "id": "rf111147443",
+   "acres": 0.75,
+   "price": 70000,
+   "ppa": 93333,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/Courtney-Ln-37876/home/111147443"
   }
  ],
- "priceCuts": [
-  {
-   "id": "rf62858760",
-   "from": 69900,
-   "to": 59900,
-   "delta": -10000,
-   "acres": 0.31,
-   "town": "Lake City",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Lake-City/106-Wiley-Cemetery-Ln-37769/home/62858760"
-  }
- ],
+ "priceCuts": [],
  "priceIncreases": [],
- "unconfirmed": [
+ "unconfirmed": [],
+ "retired": [
   {
    "id": "rf103871194",
    "acres": 1.37,
    "price": 40000,
    "town": "Rockwood",
    "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/1431-Mountain-View-Rd-37854/home/103871194",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Rockwood/1431-Mountain-View-Rd-37854/home/103871194"
   },
   {
    "id": "rf205692533",
@@ -70,41 +32,30 @@
    "price": 62000,
    "town": "Sevierville",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/S-B-Ogle-LN-37863/home/205692533",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf124589807",
-   "acres": 0.49,
-   "price": 9950,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Hensley-Hollow-Rd-37725/home/124589807"
+   "url": "https://www.redfin.com/TN/Sevierville/S-B-Ogle-LN-37863/home/205692533"
   }
  ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf124699750",
-   "acres": 2.99,
-   "price": 239900,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/3139-Caywood-Rd-37725/home/124699750",
-   "drive": 50,
+   "id": "rf62933718",
+   "acres": 5.0,
+   "price": 115000,
+   "town": "Townsend",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Townsend/Mountain-Retreat-Rd-37882/home/62933718",
+   "drive": 43,
    "shopMin": 18
   },
   {
-   "id": "rf87495103",
-   "acres": 0.9,
-   "price": 59900,
-   "town": "Lake City",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/Lake-City/Della-Ln-37769/home/87495103",
-   "drive": 38,
-   "shopMin": 18
+   "id": "rf103365189",
+   "acres": 6.0,
+   "price": 75000,
+   "town": "Tellico Plains",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Tellico-Plains/Utah-Rd-37385/home/103365189",
+   "drive": 87,
+   "shopMin": 31
   }
  ],
  "tooSteep": [],

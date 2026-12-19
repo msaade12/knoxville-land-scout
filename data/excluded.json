@@ -11468,5 +11468,17 @@
   "detail": "18 min to Walmart, Clinton",
   "on": "2026-12-18",
   "town": "Lake City"
+ },
+ "rf62933718": {
+  "reason": "too far",
+  "detail": "18 min to Food City, Maryville",
+  "on": "2026-12-19",
+  "town": "Townsend"
+ },
+ "rf103365189": {
+  "reason": "too far",
+  "detail": "87 min to Knoxville",
+  "on": "2026-12-19",
+  "town": "Tellico Plains"
  }
 }
