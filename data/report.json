@@ -1,63 +1,25 @@
 {
- "generated": "2026-12-19T17:36:25+00:00",
- "date": "2026-12-19",
- "count": 419,
- "confirmed": 419,
+ "generated": "2026-12-20T17:43:53+00:00",
+ "date": "2026-12-20",
+ "count": 420,
+ "confirmed": 420,
  "new": [
   {
-   "id": "rf111147443",
-   "acres": 0.75,
-   "price": 70000,
-   "ppa": 93333,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Courtney-Ln-37876/home/111147443"
+   "id": "rf207440772",
+   "acres": 0.73,
+   "price": 45000,
+   "ppa": 61644,
+   "town": "White Pine",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/White-Pine/73-Ac-Landover-Way-37890/home/207440772"
   }
  ],
  "priceCuts": [],
  "priceIncreases": [],
  "unconfirmed": [],
- "retired": [
-  {
-   "id": "rf103871194",
-   "acres": 1.37,
-   "price": 40000,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/1431-Mountain-View-Rd-37854/home/103871194"
-  },
-  {
-   "id": "rf205692533",
-   "acres": 0.71,
-   "price": 62000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/S-B-Ogle-LN-37863/home/205692533"
-  }
- ],
+ "retired": [],
  "gone": [],
- "tooFar": [
-  {
-   "id": "rf62933718",
-   "acres": 5.0,
-   "price": 115000,
-   "town": "Townsend",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Townsend/Mountain-Retreat-Rd-37882/home/62933718",
-   "drive": 43,
-   "shopMin": 18
-  },
-  {
-   "id": "rf103365189",
-   "acres": 6.0,
-   "price": 75000,
-   "town": "Tellico Plains",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Tellico-Plains/Utah-Rd-37385/home/103365189",
-   "drive": 87,
-   "shopMin": 31
-  }
- ],
+ "tooFar": [],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
