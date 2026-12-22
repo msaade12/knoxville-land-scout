@@ -11480,5 +11480,17 @@
   "detail": "87 min to Knoxville",
   "on": "2026-12-19",
   "town": "Tellico Plains"
+ },
+ "rf118991960": {
+  "reason": "too far",
+  "detail": "16 min to Food City, Blaine",
+  "on": "2026-12-22",
+  "town": "Rutledge"
+ },
+ "rf195576995": {
+  "reason": "too far",
+  "detail": "65 min to Knoxville",
+  "on": "2026-12-22",
+  "town": "Lancing"
  }
 }

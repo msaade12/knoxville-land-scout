@@ -1,82 +1,78 @@
 {
- "generated": "2026-12-21T21:39:50+00:00",
- "date": "2026-12-21",
- "count": 422,
- "confirmed": 415,
+ "generated": "2026-12-22T19:54:59+00:00",
+ "date": "2026-12-22",
+ "count": 426,
+ "confirmed": 413,
  "new": [
   {
-   "id": "rf87134068",
-   "acres": 0.46,
-   "price": 85000,
-   "ppa": 184783,
-   "town": "Lenoir City",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Lenoir-City/Davis-Dr-37772/home/87134068"
-  },
-  {
-   "id": "rf179651513",
-   "acres": 5.18,
-   "price": 225000,
-   "ppa": 43436,
+   "id": "rf163179976",
+   "acres": 0.5,
+   "price": 99900,
+   "ppa": 199800,
    "town": "New Market",
    "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/New-Market/Pleasant-View-Cemetery-37820/home/179651513"
+   "url": "https://www.redfin.com/TN/New-Market/1739-Westward-Rd-37820/home/163179976"
+  },
+  {
+   "id": "rf207457770",
+   "acres": 6.22,
+   "price": 99000,
+   "ppa": 15916,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/Unknown-37874/unit-5/home/207457770"
+  },
+  {
+   "id": "rf207452453",
+   "acres": 1.05,
+   "price": 38200,
+   "ppa": 36381,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/29-Edgewood-Dr-37874/home/207452453"
+  },
+  {
+   "id": "rf63003770",
+   "acres": 0.45,
+   "price": 75000,
+   "ppa": 166667,
+   "town": "Jacksboro",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/Jacksboro/Main-St-37757/home/63003770"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf163526942",
-   "from": 64900,
-   "to": 59900,
-   "delta": -5000,
-   "acres": 0.43,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/3111-Sycamore-View-Ct-37921/home/163526942"
-  },
-  {
-   "id": "rf163367925",
-   "from": 32500,
-   "to": 32000,
-   "delta": -500,
-   "acres": 0.53,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Culpepper-Rd-37917/home/163367925"
-  },
-  {
-   "id": "rf205388500",
-   "from": 180000,
-   "to": 169000,
-   "delta": -11000,
-   "acres": 1.54,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Kimborough-Dr-37922/home/205388500"
-  },
-  {
-   "id": "rf87492170",
-   "from": 115000,
-   "to": 110000,
-   "delta": -5000,
-   "acres": 3.66,
-   "town": "La Follette",
+   "id": "rf87497248",
+   "from": 23850,
+   "to": 17700,
+   "delta": -6150,
+   "acres": 0.38,
+   "town": "Lafollette",
    "county": "Campbell",
-   "url": "https://www.redfin.com/TN/La-Follette/901-W-Kentucky-Ave-37766/home/87492170"
-  },
-  {
-   "id": "rf204682617",
-   "from": 59900,
-   "to": 55000,
-   "delta": -4900,
-   "acres": 2.72,
-   "town": "Harriman",
-   "county": "Morgan",
-   "url": "https://www.redfin.com/TN/Harriman/313-Green-Ridge-PL-37748/home/204682617"
+   "url": "https://www.redfin.com/TN/LaFollette/S-Sudenny-Ln-37766/home/87497248"
   }
  ],
  "priceIncreases": [],
  "unconfirmed": [
+  {
+   "id": "rf207402769",
+   "acres": 8.11,
+   "price": 74900,
+   "town": "Rutledge",
+   "county": "Grainger",
+   "url": "https://www.redfin.com/TN/Rutledge/Dunville-Gap-Rd-37861/unit-067-004-01/home/207402769",
+   "missCount": 1
+  },
+  {
+   "id": "rf87523666",
+   "acres": 1.35,
+   "price": 27900,
+   "town": "Harriman",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Harriman/261-Harding-Rd-37748/home/87523666",
+   "missCount": 1
+  },
   {
    "id": "rf191304878",
    "acres": 1.7,
@@ -84,6 +80,15 @@
    "town": "Rutledge",
    "county": "Grainger",
    "url": "https://www.redfin.com/TN/Rutledge/6-Scenic-View-Dr-37861/home/191304878",
+   "missCount": 2
+  },
+  {
+   "id": "rf196999870",
+   "acres": 1.05,
+   "price": 38200,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/115-N-Point-Rd-37874/home/196999870",
    "missCount": 1
   },
   {
@@ -93,7 +98,7 @@
    "town": "Lenoir City",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Lenoir-City/Buttermilk-Rd-W-37771/home/103871248",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf207306719",
@@ -102,7 +107,7 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/Hammer-Rd-37924/unit-22801/home/207306719",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf163481811",
@@ -111,6 +116,15 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/Brown-Rd-37920/home/163481811",
+   "missCount": 2
+  },
+  {
+   "id": "rf173309331",
+   "acres": 1.94,
+   "price": 189900,
+   "town": "Friendsville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Friendsville/3781-Freels-Rd-37737/home/173309331",
    "missCount": 1
   },
   {
@@ -120,7 +134,7 @@
    "town": "Maryville",
    "county": "Blount",
    "url": "https://www.redfin.com/TN/Maryville/4720-Pea-Ridge-Rd-37804/home/207362253",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf206739849",
@@ -129,21 +143,60 @@
    "town": "Jefferson City",
    "county": "Jefferson",
    "url": "https://www.redfin.com/TN/Jefferson-City/E-Mountcastle-St-37760/home/206739849",
+   "missCount": 2
+  },
+  {
+   "id": "rf163479341",
+   "acres": 0.32,
+   "price": 47425,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/1201-Chestnut-St-37920/home/163479341",
    "missCount": 1
   },
   {
-   "id": "rf207020203",
-   "acres": 0.5,
-   "price": 65000,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/548-Little-Valley-Rd-37807/home/207020203",
+   "id": "rf87134068",
+   "acres": 0.46,
+   "price": 85000,
+   "town": "Lenoir City",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Lenoir-City/Davis-Dr-37772/home/87134068",
+   "missCount": 1
+  },
+  {
+   "id": "rf111089444",
+   "acres": 0.48,
+   "price": 219500,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/1924-Waldens-Creek-Rd-37862/home/111089444",
    "missCount": 1
   }
  ],
  "retired": [],
  "gone": [],
- "tooFar": [],
+ "tooFar": [
+  {
+   "id": "rf118991960",
+   "acres": 8.11,
+   "price": 74900,
+   "town": "Rutledge",
+   "county": "Grainger",
+   "url": "https://www.redfin.com/TN/Rutledge/Dunville-Gap-Rd-37861/home/118991960",
+   "drive": 35,
+   "shopMin": 16
+  },
+  {
+   "id": "rf195576995",
+   "acres": 33.87,
+   "price": 199950,
+   "town": "Lancing",
+   "county": "Morgan",
+   "url": "https://www.redfin.com/TN/Lancing/0-Nashville-HWY-37770/home/195576995",
+   "drive": 65,
+   "shopMin": 29
+  }
+ ],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
