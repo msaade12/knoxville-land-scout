@@ -11492,5 +11492,41 @@
   "detail": "65 min to Knoxville",
   "on": "2026-12-22",
   "town": "Lancing"
+ },
+ "rf207473018": {
+  "reason": "too far",
+  "detail": "62 min to Knoxville",
+  "on": "2026-12-24",
+  "town": "Sharps Chapel"
+ },
+ "rf62976011": {
+  "reason": "too far",
+  "detail": "22 min to Food City, Maynardville City Limits",
+  "on": "2026-12-24",
+  "town": "Sharps Chapel"
+ },
+ "rf111280436": {
+  "reason": "too far",
+  "detail": "17 min to Food City, Gatlinburg",
+  "on": "2026-12-24",
+  "town": "Gatlinburg"
+ },
+ "rf63022017": {
+  "reason": "too far",
+  "detail": "18 min to Publix, Pigeon Forge",
+  "on": "2026-12-24",
+  "town": "Sevierville"
+ },
+ "rf103872571": {
+  "reason": "too far",
+  "detail": "63 min to Knoxville",
+  "on": "2026-12-24",
+  "town": "Rockwood"
+ },
+ "rf207472668": {
+  "reason": "too far",
+  "detail": "68 min to Knoxville",
+  "on": "2026-12-24",
+  "town": "Speedwell"
  }
 }
