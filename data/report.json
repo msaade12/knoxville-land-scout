@@ -1,159 +1,12 @@
 {
- "generated": "2026-12-24T19:30:57+00:00",
- "date": "2026-12-24",
- "count": 428,
- "confirmed": 419,
- "new": [
-  {
-   "id": "rf207477416",
-   "acres": 1.05,
-   "price": 249900,
-   "ppa": 238000,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/Proffitt-Springs-Rd-37801/home/207477416"
-  },
-  {
-   "id": "rf87705883",
-   "acres": 0.41,
-   "price": 42000,
-   "ppa": 102439,
-   "town": "Oliver Springs",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Oliver-Springs/Oliver-Dr-37840/home/87705883"
-  },
-  {
-   "id": "rf103002490",
-   "acres": 6.87,
-   "price": 200000,
-   "ppa": 29112,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Maynardville-Ln-37807/home/103002490"
-  },
-  {
-   "id": "rf87922032",
-   "acres": 10.62,
-   "price": 125000,
-   "ppa": 11770,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/1423-Highway-61-W-37807/home/87922032"
-  },
-  {
-   "id": "rf207474195",
-   "acres": 0.97,
-   "price": 79900,
-   "ppa": 82371,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Lot-11-Cherokee-Dr-37725/unit-11/home/207474195"
-  },
-  {
-   "id": "rf188740438",
-   "acres": 1.05,
-   "price": 64900,
-   "ppa": 61810,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Lot-12-Cherokee-Dr-37725/home/188740438"
-  },
-  {
-   "id": "rf207473729",
-   "acres": 2.02,
-   "price": 164900,
-   "ppa": 81634,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Lots-11-12-Cherokee-Dr-37725/home/207473729"
-  },
-  {
-   "id": "rf124535406",
-   "acres": 2.75,
-   "price": 209900,
-   "ppa": 76327,
-   "town": "Talbott",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Talbott/Willow-Garden-37877/home/124535406"
-  },
-  {
-   "id": "rf207473969",
-   "acres": 0.42,
-   "price": 27900,
-   "ppa": 66429,
-   "town": "Gatlinburg",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Gatlinburg/Oak-Valley-Lot-4-Manis-Hollow-Rd-37738/home/207473969"
-  },
-  {
-   "id": "rf207471757",
-   "acres": 3.14,
-   "price": 56900,
-   "ppa": 18121,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/459-Bob-Hollow-Rd-37876/home/207471757"
-  },
-  {
-   "id": "rf194152244",
-   "acres": 7.7,
-   "price": 137500,
-   "ppa": 17857,
-   "town": "Buchanan",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Unknown/Clark-Ln-Unknown/home/194152244"
-  }
- ],
- "priceCuts": [
-  {
-   "id": "rf163372758",
-   "from": 21500,
-   "to": 15000,
-   "delta": -6500,
-   "acres": 0.16,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Massachusetts-Ave-37921/home/163372758"
-  }
- ],
+ "generated": "2026-12-25T19:17:43+00:00",
+ "date": "2026-12-25",
+ "count": 424,
+ "confirmed": 418,
+ "new": [],
+ "priceCuts": [],
  "priceIncreases": [],
  "unconfirmed": [
-  {
-   "id": "rf103003647",
-   "acres": 0.63,
-   "price": 19980,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Williams-Dr-37807/home/103003647",
-   "missCount": 2
-  },
-  {
-   "id": "rf207040772",
-   "acres": 1.09,
-   "price": 49998,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/1040-U-S-25W-37725/unit-2/home/207040772",
-   "missCount": 2
-  },
-  {
-   "id": "cl3b1881b66c",
-   "acres": 0.99,
-   "price": 89999,
-   "town": "Loudon",
-   "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/loudon-land-099-acres-eagle-nest-dr/skVElgr48RGPuaw5Ct5X4g",
-   "missCount": 2
-  },
-  {
-   "id": "rf163560086",
-   "acres": 0.5,
-   "price": 55000,
-   "town": "Corryton",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Corryton/Rutledge-Pike-37721/home/163560086",
-   "missCount": 2
-  },
   {
    "id": "rf207091529",
    "acres": 0.29,
@@ -161,7 +14,7 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/120-Tarwater-St-37854/home/207091529",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf163610280",
@@ -170,7 +23,7 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/722-Leconte-Dr-37915/home/163610280",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf207091558",
@@ -179,7 +32,7 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/766-S-Kingston-Ave-37854/home/207091558",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf207091542",
@@ -188,7 +41,7 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/756-S-Kingston-Ave-37854/home/207091542",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf207091541",
@@ -197,130 +50,54 @@
    "town": "Rockwood",
    "county": "Roane",
    "url": "https://www.redfin.com/TN/Rockwood/746-S-Kingston-Ave-37854/home/207091541",
+   "missCount": 2
+  },
+  {
+   "id": "rf62858760",
+   "acres": 0.31,
+   "price": 59900,
+   "town": "Lake City",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Lake-City/106-Wiley-Cemetery-Ln-37769/home/62858760",
    "missCount": 1
   }
  ],
  "retired": [
   {
-   "id": "rf207402769",
-   "acres": 8.11,
-   "price": 74900,
-   "town": "Rutledge",
-   "county": "Grainger",
-   "url": "https://www.redfin.com/TN/Rutledge/Dunville-Gap-Rd-37861/unit-067-004-01/home/207402769"
+   "id": "rf103003647",
+   "acres": 0.63,
+   "price": 19980,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/Williams-Dr-37807/home/103003647"
   },
   {
-   "id": "rf87523666",
-   "acres": 1.35,
-   "price": 27900,
-   "town": "Harriman",
+   "id": "rf207040772",
+   "acres": 1.09,
+   "price": 49998,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/1040-U-S-25W-37725/unit-2/home/207040772"
+  },
+  {
+   "id": "cl3b1881b66c",
+   "acres": 0.99,
+   "price": 89999,
+   "town": "Loudon",
    "county": "Roane",
-   "url": "https://www.redfin.com/TN/Harriman/261-Harding-Rd-37748/home/87523666"
+   "url": "https://www.craigslist.org/view/d/loudon-land-099-acres-eagle-nest-dr/skVElgr48RGPuaw5Ct5X4g"
   },
   {
-   "id": "rf196999870",
-   "acres": 1.05,
-   "price": 38200,
-   "town": "Sweetwater",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/115-N-Point-Rd-37874/home/196999870"
-  },
-  {
-   "id": "rf173309331",
-   "acres": 1.94,
-   "price": 189900,
-   "town": "Friendsville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Friendsville/3781-Freels-Rd-37737/home/173309331"
-  },
-  {
-   "id": "rf163479341",
-   "acres": 0.32,
-   "price": 47425,
-   "town": "Knoxville",
+   "id": "rf163560086",
+   "acres": 0.5,
+   "price": 55000,
+   "town": "Corryton",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/1201-Chestnut-St-37920/home/163479341"
-  },
-  {
-   "id": "rf87134068",
-   "acres": 0.46,
-   "price": 85000,
-   "town": "Lenoir City",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Lenoir-City/Davis-Dr-37772/home/87134068"
-  },
-  {
-   "id": "rf111089444",
-   "acres": 0.48,
-   "price": 219500,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/1924-Waldens-Creek-Rd-37862/home/111089444"
+   "url": "https://www.redfin.com/TN/Corryton/Rutledge-Pike-37721/home/163560086"
   }
  ],
  "gone": [],
- "tooFar": [
-  {
-   "id": "rf207473018",
-   "acres": 1.99,
-   "price": 155000,
-   "town": "Sharps Chapel",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Sharps-Chapel/Old-Leadmine-Bend-Rd-37866/unit-199AC/home/207473018",
-   "drive": 62,
-   "shopMin": 28
-  },
-  {
-   "id": "rf62976011",
-   "acres": 1.81,
-   "price": 49500,
-   "town": "Sharps Chapel",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Sharps-Chapel/Sourwood-Ln-37866/home/62976011",
-   "drive": 56,
-   "shopMin": 22
-  },
-  {
-   "id": "rf111280436",
-   "acres": 2.75,
-   "price": 149900,
-   "town": "Gatlinburg",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Gatlinburg/Cumberland-Way-37738/home/111280436",
-   "drive": 57,
-   "shopMin": 17
-  },
-  {
-   "id": "rf63022017",
-   "acres": 5.28,
-   "price": 165000,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/Sunset-Rd-37862/home/63022017",
-   "drive": 50,
-   "shopMin": 18
-  },
-  {
-   "id": "rf103872571",
-   "acres": 1.04,
-   "price": 55000,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/Bluegreen-Way-37854/home/103872571",
-   "drive": 63,
-   "shopMin": 19
-  },
-  {
-   "id": "rf207472668",
-   "acres": 6.3,
-   "price": 49990,
-   "town": "Speedwell",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/Speedwell/S-S-Marlowe-Ln-37870/home/207472668",
-   "drive": 68,
-   "shopMin": 28
-  }
- ],
+ "tooFar": [],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
