@@ -1,56 +1,41 @@
 {
- "generated": "2026-12-25T19:17:43+00:00",
- "date": "2026-12-25",
- "count": 424,
- "confirmed": 418,
+ "generated": "2026-12-26T18:01:51+00:00",
+ "date": "2026-12-26",
+ "count": 419,
+ "confirmed": 417,
  "new": [],
- "priceCuts": [],
+ "priceCuts": [
+  {
+   "id": "rf124723143",
+   "from": 223000,
+   "to": 221000,
+   "delta": -2000,
+   "acres": 10.94,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/E-Old-Andrew-Johnson-Hwy-37760/home/124723143"
+  },
+  {
+   "id": "rf203198370",
+   "from": 108900,
+   "to": 106900,
+   "delta": -2000,
+   "acres": 12.36,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/O-Battle-Rdg-37760/home/203198370"
+  }
+ ],
  "priceIncreases": [],
  "unconfirmed": [
   {
-   "id": "rf207091529",
-   "acres": 0.29,
-   "price": 34900,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/120-Tarwater-St-37854/home/207091529",
-   "missCount": 2
-  },
-  {
-   "id": "rf163610280",
-   "acres": 0.74,
-   "price": 89500,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/722-Leconte-Dr-37915/home/163610280",
-   "missCount": 2
-  },
-  {
-   "id": "rf207091558",
-   "acres": 0.18,
-   "price": 24900,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/766-S-Kingston-Ave-37854/home/207091558",
-   "missCount": 2
-  },
-  {
-   "id": "rf207091542",
-   "acres": 0.18,
-   "price": 24900,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/756-S-Kingston-Ave-37854/home/207091542",
-   "missCount": 2
-  },
-  {
-   "id": "rf207091541",
-   "acres": 0.18,
-   "price": 26900,
-   "town": "Rockwood",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Rockwood/746-S-Kingston-Ave-37854/home/207091541",
-   "missCount": 2
+   "id": "rf207366810",
+   "acres": 4.5,
+   "price": 91000,
+   "town": "Clinton",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Clinton/126-Offutt-Rd-37716/home/207366810",
+   "missCount": 1
   },
   {
    "id": "rf62858760",
@@ -59,41 +44,49 @@
    "town": "Lake City",
    "county": "Anderson",
    "url": "https://www.redfin.com/TN/Lake-City/106-Wiley-Cemetery-Ln-37769/home/62858760",
-   "missCount": 1
+   "missCount": 2
   }
  ],
  "retired": [
   {
-   "id": "rf103003647",
-   "acres": 0.63,
-   "price": 19980,
-   "town": "Maynardville",
-   "county": "Union",
-   "url": "https://www.redfin.com/TN/Maynardville/Williams-Dr-37807/home/103003647"
-  },
-  {
-   "id": "rf207040772",
-   "acres": 1.09,
-   "price": 49998,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/1040-U-S-25W-37725/unit-2/home/207040772"
-  },
-  {
-   "id": "cl3b1881b66c",
-   "acres": 0.99,
-   "price": 89999,
-   "town": "Loudon",
+   "id": "rf207091529",
+   "acres": 0.29,
+   "price": 34900,
+   "town": "Rockwood",
    "county": "Roane",
-   "url": "https://www.craigslist.org/view/d/loudon-land-099-acres-eagle-nest-dr/skVElgr48RGPuaw5Ct5X4g"
+   "url": "https://www.redfin.com/TN/Rockwood/120-Tarwater-St-37854/home/207091529"
   },
   {
-   "id": "rf163560086",
-   "acres": 0.5,
-   "price": 55000,
-   "town": "Corryton",
+   "id": "rf163610280",
+   "acres": 0.74,
+   "price": 89500,
+   "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Corryton/Rutledge-Pike-37721/home/163560086"
+   "url": "https://www.redfin.com/TN/Knoxville/722-Leconte-Dr-37915/home/163610280"
+  },
+  {
+   "id": "rf207091558",
+   "acres": 0.18,
+   "price": 24900,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/766-S-Kingston-Ave-37854/home/207091558"
+  },
+  {
+   "id": "rf207091542",
+   "acres": 0.18,
+   "price": 24900,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/756-S-Kingston-Ave-37854/home/207091542"
+  },
+  {
+   "id": "rf207091541",
+   "acres": 0.18,
+   "price": 26900,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/746-S-Kingston-Ave-37854/home/207091541"
   }
  ],
  "gone": [],
