@@ -11528,5 +11528,29 @@
   "detail": "68 min to Knoxville",
   "on": "2026-12-24",
   "town": "Speedwell"
+ },
+ "rf189138421": {
+  "reason": "too far",
+  "detail": "17 min to Walmart, Maryville",
+  "on": "2026-12-28",
+  "town": "Greenback"
+ },
+ "rf103875052": {
+  "reason": "too far",
+  "detail": "35 min to Food City, Lenoir City",
+  "on": "2026-12-28",
+  "town": "Kingston"
+ },
+ "rf103875049": {
+  "reason": "too far",
+  "detail": "35 min to Food City, Lenoir City",
+  "on": "2026-12-28",
+  "town": "Kingston"
+ },
+ "rf207495372": {
+  "reason": "too far",
+  "detail": "35 min to Food City, Lenoir City",
+  "on": "2026-12-28",
+  "town": "Kingston"
  }
 }

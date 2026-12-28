@@ -1,44 +1,123 @@
 {
- "generated": "2026-12-27T18:28:00+00:00",
- "date": "2026-12-27",
- "count": 419,
- "confirmed": 418,
+ "generated": "2026-12-28T23:24:56+00:00",
+ "date": "2026-12-28",
+ "count": 420,
+ "confirmed": 417,
  "new": [
   {
-   "id": "rf87169758",
-   "acres": 0.9,
-   "price": 59900,
-   "ppa": 66556,
-   "town": "Maryville",
-   "county": "Blount",
-   "url": "https://www.redfin.com/TN/Maryville/4210-Pea-Ridge-Rd-37804/home/87169758"
+   "id": "rf124490931",
+   "acres": 19.6,
+   "price": 119900,
+   "ppa": 6117,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Muddy-Hollow-Rd-37725/home/124490931"
+  },
+  {
+   "id": "rf207494493",
+   "acres": 2.12,
+   "price": 174900,
+   "ppa": 82500,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/3141-Engle-Town-Rd-37862/home/207494493"
   }
  ],
- "priceCuts": [],
+ "priceCuts": [
+  {
+   "id": "rf206921681",
+   "from": 40000,
+   "to": 35000,
+   "delta": -5000,
+   "acres": 0.75,
+   "town": "Rocky Top",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Rocky-Top/501-Briceville-Hwy-37769/home/206921681"
+  }
+ ],
  "priceIncreases": [],
  "unconfirmed": [
+  {
+   "id": "rf206362989",
+   "acres": 2.46,
+   "price": 85000,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/5-Forkner-Chapel-Rd-37874/home/206362989",
+   "missCount": 1
+  },
+  {
+   "id": "rf163446032",
+   "acres": 0.44,
+   "price": 48000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/2917-Brooks-Ave-37914/home/163446032",
+   "missCount": 1
+  },
+  {
+   "id": "rf163455851",
+   "acres": 0.17,
+   "price": 35000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Richmond-Ave-37921/home/163455851",
+   "missCount": 1
+  }
+ ],
+ "retired": [
   {
    "id": "rf207366810",
    "acres": 4.5,
    "price": 91000,
    "town": "Clinton",
    "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Clinton/126-Offutt-Rd-37716/home/207366810",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf62858760",
-   "acres": 0.31,
-   "price": 59900,
-   "town": "Lake City",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Lake-City/106-Wiley-Cemetery-Ln-37769/home/62858760"
+   "url": "https://www.redfin.com/TN/Clinton/126-Offutt-Rd-37716/home/207366810"
   }
  ],
  "gone": [],
- "tooFar": [],
+ "tooFar": [
+  {
+   "id": "rf189138421",
+   "acres": 0.75,
+   "price": 139900,
+   "town": "Greenback",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Greenback/1005-Herbert-Dr-37742/home/189138421",
+   "drive": 46,
+   "shopMin": 17
+  },
+  {
+   "id": "rf103875052",
+   "acres": 0.47,
+   "price": 25000,
+   "town": "Kingston",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Kingston/Willow-Dr-37763/home/103875052",
+   "drive": 57,
+   "shopMin": 35
+  },
+  {
+   "id": "rf103875049",
+   "acres": 0.47,
+   "price": 25000,
+   "town": "Kingston",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Kingston/Willow-Dr-37763/home/103875049",
+   "drive": 57,
+   "shopMin": 35
+  },
+  {
+   "id": "rf207495372",
+   "acres": 0.47,
+   "price": 25000,
+   "town": "Kingston",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Kingston/22-Willow-Dr-37763/home/207495372",
+   "drive": 58,
+   "shopMin": 35
+  }
+ ],
  "tooSteep": [],
  "rejected": [],
  "baseline": false
