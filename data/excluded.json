@@ -11552,5 +11552,11 @@
   "detail": "35 min to Food City, Lenoir City",
   "on": "2026-12-28",
   "town": "Kingston"
+ },
+ "cldca40c5a53": {
+  "reason": "too far",
+  "detail": "24 min to Walmart, Newport",
+  "on": "2026-12-29",
+  "town": "Cosby"
  }
 }

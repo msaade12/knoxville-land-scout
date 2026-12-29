@@ -1,38 +1,66 @@
 {
- "generated": "2026-12-28T23:24:56+00:00",
- "date": "2026-12-28",
- "count": 420,
- "confirmed": 417,
+ "generated": "2026-12-29T20:51:01+00:00",
+ "date": "2026-12-29",
+ "count": 424,
+ "confirmed": 419,
  "new": [
   {
-   "id": "rf124490931",
-   "acres": 19.6,
-   "price": 119900,
-   "ppa": 6117,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Muddy-Hollow-Rd-37725/home/124490931"
+   "id": "rf62858760",
+   "acres": 0.31,
+   "price": 59900,
+   "ppa": 193226,
+   "town": "Lake City",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Lake-City/106-Wiley-Cemetery-Ln-37769/home/62858760"
   },
   {
-   "id": "rf207494493",
-   "acres": 2.12,
-   "price": 174900,
-   "ppa": 82500,
-   "town": "Sevierville",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Sevierville/3141-Engle-Town-Rd-37862/home/207494493"
+   "id": "rf190608527",
+   "acres": 0.44,
+   "price": 39500,
+   "ppa": 89773,
+   "town": "Madisonville",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Madisonville/1269-Jackson-Dr-37354/home/190608527"
+  },
+  {
+   "id": "rf201776930",
+   "acres": 1.73,
+   "price": 39900,
+   "ppa": 23064,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/Elm-St-37874/home/201776930"
+  },
+  {
+   "id": "wta8f3bf2669",
+   "acres": 20.0,
+   "price": 85000,
+   "ppa": 4250,
+   "town": "Clinton",
+   "county": "Anderson",
+   "url": "https://www.whitetailproperties.com/hunting-land/tennessee/anderson/anderson-co-tn-5"
   }
  ],
  "priceCuts": [
   {
-   "id": "rf206921681",
-   "from": 40000,
-   "to": 35000,
-   "delta": -5000,
-   "acres": 0.75,
-   "town": "Rocky Top",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Rocky-Top/501-Briceville-Hwy-37769/home/206921681"
+   "id": "rf103002490",
+   "from": 200000,
+   "to": 90000,
+   "delta": -110000,
+   "acres": 6.87,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/Maynardville-Ln-37807/home/103002490"
+  },
+  {
+   "id": "rf87525870",
+   "from": 23000,
+   "to": 22000,
+   "delta": -1000,
+   "acres": 0.73,
+   "town": "Rockwood",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Rockwood/Lenoir-Ave-S-37854/home/87525870"
   }
  ],
  "priceIncreases": [],
@@ -44,6 +72,15 @@
    "town": "Sweetwater",
    "county": "Monroe",
    "url": "https://www.redfin.com/TN/Sweetwater/5-Forkner-Chapel-Rd-37874/home/206362989",
+   "missCount": 2
+  },
+  {
+   "id": "rf206927146",
+   "acres": 5.0,
+   "price": 249900,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Loudon/Lot-1-Sugarlimb-Rd-37774/home/206927146",
    "missCount": 1
   },
   {
@@ -53,7 +90,7 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/2917-Brooks-Ave-37914/home/163446032",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf163455851",
@@ -62,60 +99,30 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/Richmond-Ave-37921/home/163455851",
+   "missCount": 2
+  },
+  {
+   "id": "cl26ca3538a5",
+   "acres": 0.3,
+   "price": 154900,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.craigslist.org/view/d/loudon-land-03-acres-chestnut-ln/3gqfwX7f8RGF3IcMhqmFoA",
    "missCount": 1
   }
  ],
- "retired": [
-  {
-   "id": "rf207366810",
-   "acres": 4.5,
-   "price": 91000,
-   "town": "Clinton",
-   "county": "Anderson",
-   "url": "https://www.redfin.com/TN/Clinton/126-Offutt-Rd-37716/home/207366810"
-  }
- ],
+ "retired": [],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf189138421",
-   "acres": 0.75,
-   "price": 139900,
-   "town": "Greenback",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Greenback/1005-Herbert-Dr-37742/home/189138421",
-   "drive": 46,
-   "shopMin": 17
-  },
-  {
-   "id": "rf103875052",
-   "acres": 0.47,
-   "price": 25000,
-   "town": "Kingston",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Kingston/Willow-Dr-37763/home/103875052",
-   "drive": 57,
-   "shopMin": 35
-  },
-  {
-   "id": "rf103875049",
-   "acres": 0.47,
-   "price": 25000,
-   "town": "Kingston",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Kingston/Willow-Dr-37763/home/103875049",
-   "drive": 57,
-   "shopMin": 35
-  },
-  {
-   "id": "rf207495372",
-   "acres": 0.47,
-   "price": 25000,
-   "town": "Kingston",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Kingston/22-Willow-Dr-37763/home/207495372",
-   "drive": 58,
-   "shopMin": 35
+   "id": "cldca40c5a53",
+   "acres": 12.0,
+   "price": 249900,
+   "town": "Cosby",
+   "county": "Sevier",
+   "url": "https://www.craigslist.org/view/d/cosby-12-acres-old-cabin-1400-month-no/sGBv2TmEueWcfAL3m9V4JF",
+   "drive": 55,
+   "shopMin": 24
   }
  ],
  "tooSteep": [],
