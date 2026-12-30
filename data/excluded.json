@@ -11558,5 +11558,11 @@
   "detail": "24 min to Walmart, Newport",
   "on": "2026-12-29",
   "town": "Cosby"
+ },
+ "rf63019196": {
+  "reason": "too far",
+  "detail": "65 min to Knoxville",
+  "on": "2026-12-30",
+  "town": "Lafollette"
  }
 }
