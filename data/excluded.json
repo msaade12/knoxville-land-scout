@@ -11564,5 +11564,11 @@
   "detail": "65 min to Knoxville",
   "on": "2026-12-30",
   "town": "Lafollette"
+ },
+ "rf111267340": {
+  "reason": "too far",
+  "detail": "62 min to Knoxville",
+  "on": "2026-12-31",
+  "town": "Gatlinburg"
  }
 }

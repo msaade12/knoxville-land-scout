@@ -1,56 +1,21 @@
 {
- "generated": "2026-12-30T20:17:41+00:00",
- "date": "2026-12-30",
- "count": 426,
- "confirmed": 419,
- "new": [
+ "generated": "2026-12-31T20:30:51+00:00",
+ "date": "2026-12-31",
+ "count": 424,
+ "confirmed": 417,
+ "new": [],
+ "priceCuts": [
   {
-   "id": "rf62846997",
-   "acres": 0.4,
-   "price": 89900,
-   "ppa": 224750,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4412-Washington-Pike-37917/home/62846997"
-  },
-  {
-   "id": "rf207509882",
-   "acres": 0.4,
-   "price": 89900,
-   "ppa": 224750,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4412-Lot-2-Washington-Pike-37917/home/207509882"
-  },
-  {
-   "id": "rf207509869",
-   "acres": 0.4,
-   "price": 89900,
-   "ppa": 224750,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/2416-1-2-Washington-Pike-37917/home/207509869"
-  },
-  {
-   "id": "rf207508838",
-   "acres": 1.19,
-   "price": 84900,
-   "ppa": 71345,
-   "town": "Dandridge",
-   "county": "Jefferson",
-   "url": "https://www.redfin.com/TN/Dandridge/Lot-13-Gaut-Rd-37725/home/207508838"
-  },
-  {
-   "id": "rf207504890",
-   "acres": 3.08,
-   "price": 55000,
-   "ppa": 17857,
-   "town": "Harriman",
-   "county": "Roane",
-   "url": "https://www.redfin.com/TN/Harriman/Circle-37748/home/207504890"
+   "id": "rf103359890",
+   "from": 249900,
+   "to": 239900,
+   "delta": -10000,
+   "acres": 3.91,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/2733-New-Highway-68-37874/home/103359890"
   }
  ],
- "priceCuts": [],
  "priceIncreases": [],
  "unconfirmed": [
   {
@@ -60,6 +25,15 @@
    "town": "Clinton",
    "county": "Anderson",
    "url": "https://www.whitetailproperties.com/hunting-land/tennessee/anderson/anderson-co-tn-5",
+   "missCount": 2
+  },
+  {
+   "id": "rf203564137",
+   "acres": 7.82,
+   "price": 115000,
+   "town": "Sweetwater",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Sweetwater/6-Randolph-Fridley-Rd-37874/unit-6/home/203564137",
    "missCount": 1
   },
   {
@@ -69,15 +43,6 @@
    "town": "Sweetwater",
    "county": "Monroe",
    "url": "https://www.redfin.com/TN/Sweetwater/137-Watt-Rd-37874/home/103357012",
-   "missCount": 1
-  },
-  {
-   "id": "rf206927146",
-   "acres": 5.0,
-   "price": 249900,
-   "town": "Loudon",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Loudon/Lot-1-Sugarlimb-Rd-37774/home/206927146",
    "missCount": 2
   },
   {
@@ -87,7 +52,7 @@
    "town": "Seymour",
    "county": "Sevier",
    "url": "https://www.redfin.com/TN/Seymour/Mountain-Grove-Ln-37865/home/62978374",
-   "missCount": 1
+   "missCount": 2
   },
   {
    "id": "rf203146151",
@@ -96,6 +61,15 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151",
+   "missCount": 2
+  },
+  {
+   "id": "rf174289545",
+   "acres": 0.8,
+   "price": 79400,
+   "town": "Kodak",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Kodak/Lot-15-Sunrise-Blvd-37764/home/174289545",
    "missCount": 1
   },
   {
@@ -105,7 +79,17 @@
    "town": "Knoxville",
    "county": "Knox",
    "url": "https://www.redfin.com/TN/Knoxville/3516-Meg-Dr-37914/home/207375267",
-   "missCount": 1
+   "missCount": 2
+  }
+ ],
+ "retired": [
+  {
+   "id": "rf206927146",
+   "acres": 5.0,
+   "price": 249900,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Loudon/Lot-1-Sugarlimb-Rd-37774/home/206927146"
   },
   {
    "id": "cl26ca3538a5",
@@ -113,47 +97,20 @@
    "price": 154900,
    "town": "Loudon",
    "county": "Loudon",
-   "url": "https://www.craigslist.org/view/d/loudon-land-03-acres-chestnut-ln/3gqfwX7f8RGF3IcMhqmFoA",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf206362989",
-   "acres": 2.46,
-   "price": 85000,
-   "town": "Sweetwater",
-   "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/5-Forkner-Chapel-Rd-37874/home/206362989"
-  },
-  {
-   "id": "rf163446032",
-   "acres": 0.44,
-   "price": 48000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/2917-Brooks-Ave-37914/home/163446032"
-  },
-  {
-   "id": "rf163455851",
-   "acres": 0.17,
-   "price": 35000,
-   "town": "Knoxville",
-   "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/Richmond-Ave-37921/home/163455851"
+   "url": "https://www.craigslist.org/view/d/loudon-land-03-acres-chestnut-ln/3gqfwX7f8RGF3IcMhqmFoA"
   }
  ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf63019196",
-   "acres": 0.72,
-   "price": 25900,
-   "town": "Lafollette",
-   "county": "Campbell",
-   "url": "https://www.redfin.com/TN/LaFollette/Shanghai-Landing-Rd-37766/home/63019196",
-   "drive": 65,
-   "shopMin": 26
+   "id": "rf111267340",
+   "acres": 7.0,
+   "price": 250000,
+   "town": "Gatlinburg",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Gatlinburg/134-Wildwood-Way-37738/home/111267340",
+   "drive": 62,
+   "shopMin": 14
   }
  ],
  "tooSteep": [],
