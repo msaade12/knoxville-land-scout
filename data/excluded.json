@@ -11570,5 +11570,23 @@
   "detail": "62 min to Knoxville",
   "on": "2026-12-31",
   "town": "Gatlinburg"
+ },
+ "rf207531653": {
+  "reason": "too far",
+  "detail": "25 min to Kroger, Knoxville",
+  "on": "2027-01-01",
+  "town": "Louisville"
+ },
+ "rf63010247": {
+  "reason": "too far",
+  "detail": "20 min to Food City, Jefferson City",
+  "on": "2027-01-01",
+  "town": "Rutledge"
+ },
+ "rf201878725": {
+  "reason": "too far",
+  "detail": "28 min to Walmart, Newport",
+  "on": "2027-01-01",
+  "town": "Sevierville"
  }
 }

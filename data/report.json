@@ -1,31 +1,97 @@
 {
- "generated": "2026-12-31T20:30:51+00:00",
- "date": "2026-12-31",
- "count": 424,
- "confirmed": 417,
- "new": [],
+ "generated": "2027-01-01T20:50:53+00:00",
+ "date": "2027-01-01",
+ "count": 422,
+ "confirmed": 384,
+ "new": [
+  {
+   "id": "rf102938302",
+   "acres": 0.85,
+   "price": 99900,
+   "ppa": 117529,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/5204-Murphy-Rd-37918/home/102938302"
+  },
+  {
+   "id": "rf102943676",
+   "acres": 1.16,
+   "price": 179900,
+   "ppa": 155086,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Keck-Rd-37912/home/102943676"
+  },
+  {
+   "id": "rf191472270",
+   "acres": 4.55,
+   "price": 60000,
+   "ppa": 13187,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/TBD-Burchfield-Rd-37725/home/191472270"
+  }
+ ],
  "priceCuts": [
   {
-   "id": "rf103359890",
-   "from": 249900,
-   "to": 239900,
-   "delta": -10000,
-   "acres": 3.91,
+   "id": "rf87569373",
+   "from": 22500,
+   "to": 21500,
+   "delta": -1000,
+   "acres": 0.3,
+   "town": "Lake City",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Lake-City/3058-Lake-City-Hwy-37769/home/87569373"
+  },
+  {
+   "id": "rf103002490",
+   "from": 90000,
+   "to": 75000,
+   "delta": -15000,
+   "acres": 6.87,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/Maynardville-Ln-37807/home/103002490"
+  },
+  {
+   "id": "rf203564150",
+   "from": 140000,
+   "to": 109900,
+   "delta": -30100,
+   "acres": 8.62,
    "town": "Sweetwater",
    "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/2733-New-Highway-68-37874/home/103359890"
+   "url": "https://www.redfin.com/TN/Sweetwater/5-Randolph-Fridley-Rd-37874/home/203564150"
   }
  ],
  "priceIncreases": [],
  "unconfirmed": [
   {
-   "id": "wta8f3bf2669",
-   "acres": 20.0,
-   "price": 85000,
-   "town": "Clinton",
-   "county": "Anderson",
-   "url": "https://www.whitetailproperties.com/hunting-land/tennessee/anderson/anderson-co-tn-5",
-   "missCount": 2
+   "id": "rf196243886",
+   "acres": 3.42,
+   "price": 38200,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-15-Woodland-Creek-DR-37725/home/196243886",
+   "missCount": 1
+  },
+  {
+   "id": "rf196243825",
+   "acres": 12.09,
+   "price": 149900,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-4-Woodland-Creek-DR-37725/home/196243825",
+   "missCount": 1
+  },
+  {
+   "id": "rf200797824",
+   "acres": 5.5,
+   "price": 79900,
+   "town": "Ten Mile",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Ten-Mile/5-5-Acres-Pleasant-Hill-Rd-37880/unit-1/home/200797824",
+   "missCount": 1
   },
   {
    "id": "rf203564137",
@@ -34,7 +100,323 @@
    "town": "Sweetwater",
    "county": "Monroe",
    "url": "https://www.redfin.com/TN/Sweetwater/6-Randolph-Fridley-Rd-37874/unit-6/home/203564137",
+   "missCount": 2
+  },
+  {
+   "id": "rf196243882",
+   "acres": 2.14,
+   "price": 33900,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-14-Woodland-Creek-DR-37725/home/196243882",
    "missCount": 1
+  },
+  {
+   "id": "rf163361323",
+   "acres": 6.0,
+   "price": 107000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/1152-Rifle-Range-Dr-37918/home/163361323",
+   "missCount": 1
+  },
+  {
+   "id": "rf146135710",
+   "acres": 8.27,
+   "price": 149000,
+   "town": "Clinton",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Clinton/211-Jason-Hovater-Way-37716/home/146135710",
+   "missCount": 1
+  },
+  {
+   "id": "rf63022666",
+   "acres": 9.4,
+   "price": 181900,
+   "town": "Luttrell",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Luttrell/Keystown-Rd-37779/home/63022666",
+   "missCount": 1
+  },
+  {
+   "id": "rf196243951",
+   "acres": 1.55,
+   "price": 33900,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-17-Woodland-Creek-DR-37725/home/196243951",
+   "missCount": 1
+  },
+  {
+   "id": "rf101642562",
+   "acres": 5.05,
+   "price": 124500,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/4907-Parva-Dr-37914/home/101642562",
+   "missCount": 1
+  },
+  {
+   "id": "rf202551905",
+   "acres": 1.07,
+   "price": 30000,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/560-Low-Valley-Rd-37725/home/202551905",
+   "missCount": 1
+  },
+  {
+   "id": "rf202551851",
+   "acres": 1.03,
+   "price": 30000,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/564-Low-Valley-Rd-37725/home/202551851",
+   "missCount": 1
+  },
+  {
+   "id": "rf104531664",
+   "acres": 5.1,
+   "price": 189000,
+   "town": "Lafollette",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/LaFollette/Old-Middlesboro-Hwy-37766/home/104531664",
+   "missCount": 1
+  },
+  {
+   "id": "rf199891832",
+   "acres": 6.19,
+   "price": 239900,
+   "town": "Oakdale",
+   "county": "Morgan",
+   "url": "https://www.redfin.com/TN/Oakdale/247-Copperhead-Rd-37829/home/199891832",
+   "missCount": 1
+  },
+  {
+   "id": "rf202668825",
+   "acres": 0.74,
+   "price": 29500,
+   "town": "Kingston",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Kingston/Lot-2-Malea-LN-37763/home/202668825",
+   "missCount": 1
+  },
+  {
+   "id": "rf87534593",
+   "acres": 1.5,
+   "price": 65500,
+   "town": "Oakdale",
+   "county": "Morgan",
+   "url": "https://www.redfin.com/TN/Oakdale/125-Reynolds-Rd-37829/home/87534593",
+   "missCount": 1
+  },
+  {
+   "id": "rf205394532",
+   "acres": 2.13,
+   "price": 99900,
+   "town": "Sevierville",
+   "county": "Sevier",
+   "url": "https://www.redfin.com/TN/Sevierville/Joyner-Hills-Ln-37876/unit-Tract-1/home/205394532",
+   "missCount": 1
+  },
+  {
+   "id": "rf104532208",
+   "acres": 0.56,
+   "price": 29900,
+   "town": "Jacksboro",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/Jacksboro/McDeerman-Rd-37757/home/104532208",
+   "missCount": 1
+  },
+  {
+   "id": "rf104531047",
+   "acres": 0.55,
+   "price": 29900,
+   "town": "Jacksboro",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/Jacksboro/McDeerman-Rd-37757/home/104531047",
+   "missCount": 1
+  },
+  {
+   "id": "rf174440465",
+   "acres": 1.31,
+   "price": 75000,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-15-Waterstone-Dr-37725/home/174440465",
+   "missCount": 1
+  },
+  {
+   "id": "rf104531046",
+   "acres": 0.49,
+   "price": 29900,
+   "town": "Jacksboro",
+   "county": "Campbell",
+   "url": "https://www.redfin.com/TN/Jacksboro/McDeerman-Rd-37757/home/104531046",
+   "missCount": 1
+  },
+  {
+   "id": "rf191768831",
+   "acres": 0.99,
+   "price": 69900,
+   "town": "Jefferson City",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Jefferson-City/Lot-5-Constitution-Dr-37760/home/191768831",
+   "missCount": 1
+  },
+  {
+   "id": "rf189413736",
+   "acres": 1.21,
+   "price": 90000,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Loudon/3010-Old-Dogwood-Trl-37774/home/189413736",
+   "missCount": 1
+  },
+  {
+   "id": "rf206197728",
+   "acres": 0.9,
+   "price": 75000,
+   "town": "Dandridge",
+   "county": "Jefferson",
+   "url": "https://www.redfin.com/TN/Dandridge/Lot-9-37725/home/206197728",
+   "missCount": 1
+  },
+  {
+   "id": "rf170014546",
+   "acres": 1.19,
+   "price": 100000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/Richmond-Ave-37921/home/170014546",
+   "missCount": 1
+  },
+  {
+   "id": "rf62971287",
+   "acres": 0.46,
+   "price": 39900,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Loudon/161-Trail-View-Dr-37774/home/62971287",
+   "missCount": 1
+  },
+  {
+   "id": "rf163414151",
+   "acres": 0.46,
+   "price": 40000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/6753-Langston-Dr-37918/home/163414151",
+   "missCount": 1
+  },
+  {
+   "id": "rf193224080",
+   "acres": 1.37,
+   "price": 127500,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Unknown/4732-Brown-Gap-Rd-Unknown/home/193224080",
+   "missCount": 1
+  },
+  {
+   "id": "rf87563698",
+   "acres": 0.71,
+   "price": 75000,
+   "town": "Andersonville",
+   "county": "Anderson",
+   "url": "https://www.redfin.com/TN/Andersonville/Trillium-Dr-37705/home/87563698",
+   "missCount": 1
+  },
+  {
+   "id": "rf188373985",
+   "acres": 1.13,
+   "price": 125000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/5208-E-Sunset-Rd-37914/home/188373985",
+   "missCount": 1
+  },
+  {
+   "id": "rf207020203",
+   "acres": 0.5,
+   "price": 65000,
+   "town": "Maynardville",
+   "county": "Union",
+   "url": "https://www.redfin.com/TN/Maynardville/548-Little-Valley-Rd-37807/home/207020203",
+   "missCount": 1
+  },
+  {
+   "id": "rf163367816",
+   "acres": 0.19,
+   "price": 25000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/1018-Cedarwood-St-37914/home/163367816",
+   "missCount": 1
+  },
+  {
+   "id": "rf87502228",
+   "acres": 1.57,
+   "price": 215000,
+   "town": "Madisonville",
+   "county": "Monroe",
+   "url": "https://www.redfin.com/TN/Madisonville/Oak-Place-37354/home/87502228",
+   "missCount": 1
+  },
+  {
+   "id": "rf163414147",
+   "acres": 0.46,
+   "price": 85000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/6801-Langston-Dr-37918/home/163414147",
+   "missCount": 1
+  },
+  {
+   "id": "rf62964145",
+   "acres": 0.68,
+   "price": 150000,
+   "town": "Harriman",
+   "county": "Roane",
+   "url": "https://www.redfin.com/TN/Harriman/104-Azalea-Cir-37748/home/62964145",
+   "missCount": 1
+  },
+  {
+   "id": "rf186509091",
+   "acres": 0.55,
+   "price": 154900,
+   "town": "Bean Station",
+   "county": "Grainger",
+   "url": "https://www.redfin.com/TN/Bean-Station/39-Logans-Blf-37708/home/186509091",
+   "missCount": 1
+  },
+  {
+   "id": "rf189413355",
+   "acres": 0.32,
+   "price": 134900,
+   "town": "Loudon",
+   "county": "Loudon",
+   "url": "https://www.redfin.com/TN/Loudon/2920-Chestnut-Ln-37774/home/189413355",
+   "missCount": 1
+  },
+  {
+   "id": "rf163383426",
+   "acres": 0.21,
+   "price": 200000,
+   "town": "Knoxville",
+   "county": "Knox",
+   "url": "https://www.redfin.com/TN/Knoxville/238-Sequoyah-Gardens-Way-37919/home/163383426",
+   "missCount": 1
+  }
+ ],
+ "retired": [
+  {
+   "id": "wta8f3bf2669",
+   "acres": 20.0,
+   "price": 85000,
+   "town": "Clinton",
+   "county": "Anderson",
+   "url": "https://www.whitetailproperties.com/hunting-land/tennessee/anderson/anderson-co-tn-5"
   },
   {
    "id": "rf103357012",
@@ -42,8 +424,7 @@
    "price": 145000,
    "town": "Sweetwater",
    "county": "Monroe",
-   "url": "https://www.redfin.com/TN/Sweetwater/137-Watt-Rd-37874/home/103357012",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Sweetwater/137-Watt-Rd-37874/home/103357012"
   },
   {
    "id": "rf62978374",
@@ -51,8 +432,7 @@
    "price": 38500,
    "town": "Seymour",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Seymour/Mountain-Grove-Ln-37865/home/62978374",
-   "missCount": 2
+   "url": "https://www.redfin.com/TN/Seymour/Mountain-Grove-Ln-37865/home/62978374"
   },
   {
    "id": "rf203146151",
@@ -60,17 +440,7 @@
    "price": 62000,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151",
-   "missCount": 2
-  },
-  {
-   "id": "rf174289545",
-   "acres": 0.8,
-   "price": 79400,
-   "town": "Kodak",
-   "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Kodak/Lot-15-Sunrise-Blvd-37764/home/174289545",
-   "missCount": 1
+   "url": "https://www.redfin.com/TN/Knoxville/4921-Wise-Hills-Rd-37920/unit-1/home/203146151"
   },
   {
    "id": "rf207375267",
@@ -78,39 +448,40 @@
    "price": 45000,
    "town": "Knoxville",
    "county": "Knox",
-   "url": "https://www.redfin.com/TN/Knoxville/3516-Meg-Dr-37914/home/207375267",
-   "missCount": 2
-  }
- ],
- "retired": [
-  {
-   "id": "rf206927146",
-   "acres": 5.0,
-   "price": 249900,
-   "town": "Loudon",
-   "county": "Loudon",
-   "url": "https://www.redfin.com/TN/Loudon/Lot-1-Sugarlimb-Rd-37774/home/206927146"
-  },
-  {
-   "id": "cl26ca3538a5",
-   "acres": 0.3,
-   "price": 154900,
-   "town": "Loudon",
-   "county": "Loudon",
-   "url": "https://www.craigslist.org/view/d/loudon-land-03-acres-chestnut-ln/3gqfwX7f8RGF3IcMhqmFoA"
+   "url": "https://www.redfin.com/TN/Knoxville/3516-Meg-Dr-37914/home/207375267"
   }
  ],
  "gone": [],
  "tooFar": [
   {
-   "id": "rf111267340",
-   "acres": 7.0,
-   "price": 250000,
-   "town": "Gatlinburg",
+   "id": "rf207531653",
+   "acres": 0.11,
+   "price": 29900,
+   "town": "Louisville",
+   "county": "Blount",
+   "url": "https://www.redfin.com/TN/Louisville/Lot-43-Haven-Hill-Rd-37777/home/207531653",
+   "drive": 41,
+   "shopMin": 25
+  },
+  {
+   "id": "rf63010247",
+   "acres": 1.98,
+   "price": 59500,
+   "town": "Rutledge",
+   "county": "Grainger",
+   "url": "https://www.redfin.com/TN/Rutledge/Lakeshore-Dr-37861/home/63010247",
+   "drive": 46,
+   "shopMin": 20
+  },
+  {
+   "id": "rf201878725",
+   "acres": 5.05,
+   "price": 99900,
+   "town": "Sevierville",
    "county": "Sevier",
-   "url": "https://www.redfin.com/TN/Gatlinburg/134-Wildwood-Way-37738/home/111267340",
-   "drive": 62,
-   "shopMin": 14
+   "url": "https://www.redfin.com/TN/Sevierville/Bryant-Hollow-Way-37876/unit-066-03200/home/201878725",
+   "drive": 57,
+   "shopMin": 28
   }
  ],
  "tooSteep": [],
